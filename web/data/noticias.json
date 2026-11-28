@@ -1,7 +1,7 @@
 {
-  "generado_en": "2026-11-27T19:34:50.739821+00:00",
-  "total_revisadas": 302,
-  "total_relevantes": 31,
+  "generado_en": "2026-11-28T18:20:54.516888+00:00",
+  "total_revisadas": 303,
+  "total_relevantes": 34,
   "noticias": [
     {
       "id": "ce27938ac26b",
@@ -11,7 +11,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:44.474104+00:00",
+      "fecha": "2026-11-28T18:20:49.568288+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -27,7 +27,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:44.474068+00:00",
+      "fecha": "2026-11-28T18:20:49.568256+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -36,62 +36,30 @@
       ]
     },
     {
-      "id": "2689627d3b38",
-      "titulo": "¿Riña por acoso o guerra entre Clan del Golfo y Los Chatas? Las hipótesis detrás de la masacre y la racha de 9 muertes en Barbosa",
+      "id": "aed3482a5768",
+      "titulo": "“Un acto de barbarie”: así calificó De la Espriella el ataque con dron terrorista en iglesia de Valle del Cauca",
       "resumen": "",
-      "url": "https://elcolombiano.com/antioquia/rina-acoso-guerra-clan-del-golfo-chatas-hipotesis-masacre-muertes-barbosa-DD44031938",
+      "url": "https://elcolombiano.com/colombia/atentado-terrorista-dron-iglesia-dagua-abelardo-espriella-declaracion-acto-barbarie-MB44103168",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:43.406069+00:00",
+      "fecha": "2026-11-28T18:20:48.953955+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "clan del golfo"
+        "ataque con dron"
       ]
     },
     {
-      "id": "f0082080f86c",
-      "titulo": "Dron con explosivos que tendría como objetivo una estación de Policía cayó sobre el techo de una iglesia en Valle del Cauca",
+      "id": "0c4514495ed0",
+      "titulo": "Hallan sin vida a Anyi Jácome tras 101 días secuestrada por el ELN en Norte de Santander",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/dron-con-explosivos-cae-techo-iglesia-valle-del-cauca-MI44088105",
+      "url": "https://elcolombiano.com/colombia/anyi-jacome-hallada-sin-vida-tras-secuestro-eln-norte-santander-FB44105752",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:43.405920+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "explosivos"
-      ]
-    },
-    {
-      "id": "34e239386032",
-      "titulo": "Toma del Palacio de Justicia: CIDH revisará si indultos al M-19 impidieron juzgar a sus dirigentes",
-      "resumen": "",
-      "url": "https://elcolombiano.com/colombia/cidh-palacio-justicia-m19-muerte-tres-policias-IJ44091944",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-11-27T19:34:43.405866+00:00",
-      "temas": [
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "cidh"
-      ]
-    },
-    {
-      "id": "a94ffed44e0d",
-      "titulo": "Hallan sin vida a Anyi Jácome, secuestrada por el ELN en Norte de Santander",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/hallan-sin-vida-a-anyi-jacome-secuestrada-por-el-eln-en-norte-de-santander/202652/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-11-27T19:34:43.006206+00:00",
+      "fecha": "2026-11-28T18:20:48.953931+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -100,14 +68,62 @@
       ]
     },
     {
-      "id": "95930d37e82a",
-      "titulo": "Frustran un atentado terrorista en el Meta. Autoridades capturan a dos personas",
+      "id": "62b51823552d",
+      "titulo": "Video | Revelan primeras imágenes del secuestro en el Éxito de Cartagena que terminó con un delincuente abatido",
       "resumen": "",
-      "url": "https://semana.com/nacion/regionales/articulo/frustran-un-atentado-terrorista-en-el-meta-autoridades-capturan-a-dos-personas/202605/",
+      "url": "https://elcolombiano.com/colombia/video-revelan-primeras-imagenes-secuestro-exito-cartagena-delincuente-abatido-CD44125430",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
+      "region": "nacional",
+      "fecha": "2026-11-28T18:20:48.953878+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "secuestro"
+      ]
+    },
+    {
+      "id": "437cc658afdf",
+      "titulo": "Otro ataque con explosivos contra subestación de Policía en Cúcuta: De la Espriella anunció más operativos",
+      "resumen": "",
+      "url": "https://elcolombiano.com/colombia/ataque-explosivos-subestacion-policia-cucuta-agua-clara-de-la-espriella-operativos-BJ44189778",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
+      "region": "nacional",
+      "fecha": "2026-11-28T18:20:48.953698+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "explosivos"
+      ]
+    },
+    {
+      "id": "3084c83ec769",
+      "titulo": "Exclusivo: el Clan del Golfo se queda con el 92% del oro ilegal, logrando ganancias que superan los $10 billones",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/exclusivo-el-clan-del-golfo-se-queda-con-el-92-del-oro-ilegal-logrando-ganancias-que-superan-los-10-billones/202614/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:43.006200+00:00",
+      "fecha": "2026-11-28T18:20:48.722110+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "clan del golfo"
+      ]
+    },
+    {
+      "id": "de6132ec11fe",
+      "titulo": "Atentado en Villavicencio destruyó parte de la memoria cultural de esa ciudad: esto es lo que ya no está",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/atentado-en-villavicencio-destruyo-parte-de-la-memoria-cultural-de-esa-ciudad-esto-es-lo-que-ya-no-esta/202632/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-11-28T18:20:48.722079+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -116,35 +132,67 @@
       ]
     },
     {
-      "id": "cbfc436526d3",
-      "titulo": "Hermana de Anyi Jácome desmiente relación con cabecilla de las disidencias: reveló por qué terminó vinculada al caso",
+      "id": "acc9f9e7c16f",
+      "titulo": "Exclusivo: SEMANA conoció el informe de la negociadora de la Policía en el secuestro del Éxito de Cartagena",
       "resumen": "",
-      "url": "https://semana.com/nacion/cucuta/articulo/hermana-de-anyi-jacome-desmiente-relacion-con-cabecilla-de-las-disidencias-revelo-por-que-termino-vinculada-al-caso/202640/",
+      "url": "https://semana.com/nacion/articulo/exclusivo-negociadora-de-la-policia-en-secuestro-del-exito-de-cartagena-hablo-de-los-momentos-mas-dramaticos-del-rescate/202649/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:43.006119+00:00",
+      "fecha": "2026-11-28T18:20:48.722045+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "disidencias"
+        "secuestro"
       ]
     },
     {
-      "id": "f6cd14efc31a",
-      "titulo": "Sorprendente hallazgo de arsenal y “libros de adoctrinamiento” del Clan del Golfo en Antioquia: también se encontró una menor",
+      "id": "3944930f616d",
+      "titulo": "Abelardo De La Espriella condena nuevo ataque con explosivos contra la Policía en Norte de Santander: “No nos van a intimidar”",
       "resumen": "",
-      "url": "https://semana.com/nacion/medellin/articulo/sorprendente-hallazgo-de-arsenal-y-libros-de-adoctrinamiento-del-clan-del-golfo-en-antioquia-tambien-se-encontro-una-menor/202616/",
+      "url": "https://semana.com/nacion/articulo/abelardo-de-la-espriella-condena-nuevo-ataque-con-explosivos-contra-la-policia-en-norte-de-santander-no-nos-van-a-intimidar/202654/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:43.006052+00:00",
+      "fecha": "2026-11-28T18:20:48.721989+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "explosivos"
+      ]
+    },
+    {
+      "id": "3510d07901b7",
+      "titulo": "Ejército desmantela central de comunicaciones del Clan del Golfo con tecnología antidrones en Anorí, Antioquia",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/ejercito-desmantela-central-de-comunicaciones-del-clan-del-golfo-con-tecnologia-antidrones-en-anori-antioquia/202609/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-11-28T18:20:48.721965+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "clan del golfo"
+      ]
+    },
+    {
+      "id": "3d7b0ddf8435",
+      "titulo": "Capturan a 5 integrantes de las disidencias de las Farc en Pasto: incautaron drones, explosivos e impresoras 3D",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/capturan-a-cinco-integrantes-de-las-disidencias-de-las-farc-en-pasto-incautaron-drones-explosivos-e-impresoras-3d/202636/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-11-28T18:20:48.721930+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
       ]
     },
     {
@@ -155,7 +203,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:42.811341+00:00",
+      "fecha": "2026-11-28T18:20:48.435133+00:00",
       "temas": [
         "DDHH"
       ],
@@ -171,7 +219,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:42.811338+00:00",
+      "fecha": "2026-11-28T18:20:48.435129+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -187,7 +235,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:42.811317+00:00",
+      "fecha": "2026-11-28T18:20:48.435104+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -203,7 +251,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:42.811314+00:00",
+      "fecha": "2026-11-28T18:20:48.435101+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -219,7 +267,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:42.811311+00:00",
+      "fecha": "2026-11-28T18:20:48.435097+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -235,7 +283,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:42.811277+00:00",
+      "fecha": "2026-11-28T18:20:48.435062+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -251,7 +299,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:42.811274+00:00",
+      "fecha": "2026-11-28T18:20:48.435058+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -267,7 +315,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:42.811265+00:00",
+      "fecha": "2026-11-28T18:20:48.435047+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -283,12 +331,28 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-27T19:34:42.811256+00:00",
+      "fecha": "2026-11-28T18:20:48.435037+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "acuerdo de paz"
+      ]
+    },
+    {
+      "id": "17d4ec7671d1",
+      "titulo": "Hallan en Pasto centro de fabricación de drones y explosivos con impresoras 3D de las disidencias",
+      "resumen": "En tres allanamientos, la Policía capturó a cinco presuntos integrantes del frente Urías Rondón de las disidencias de ‘Iván Mordisco’.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/hallan-en-pasto-centro-de-fabricacion-de-drones-y-explosivos-con-impresoras-3d-de-las-disidencias-3605168",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-11-28T16:20:20+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
       ]
     },
     {
@@ -299,7 +363,7 @@
       "fuente": "El Tiempo",
       "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
-      "fecha": "2026-11-27T13:26:10+00:00",
+      "fecha": "2026-11-28T02:02:35+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -401,22 +465,6 @@
       ],
       "palabras_clave": [
         "farc"
-      ]
-    },
-    {
-      "id": "60597e2c8a39",
-      "titulo": "Amnistía acusa a Israel de imponer medidas que obstaculizan los nacimientos en Gaza",
-      "resumen": "En un informe dedicado a las mujeres y niñas gazatíes, la ONG de defensa de los derechos humanos afirma que las restricciones impuestas por Israel han impedido que las palestinas conciban o lleven a término sus embarazos Leer",
-      "url": "https://www.elmundo.es/internacional/2026/11/25/6b069780e9cf4a77418b4592.html",
-      "fuente": "El Mundo",
-      "seccion": "Internacional (España)",
-      "region": "internacional",
-      "fecha": "2026-11-25T08:14:37+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "derechos humanos"
       ]
     },
     {
