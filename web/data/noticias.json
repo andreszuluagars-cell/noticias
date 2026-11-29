@@ -1,24 +1,8 @@
 {
-  "generado_en": "2026-11-28T18:20:54.516888+00:00",
-  "total_revisadas": 303,
-  "total_relevantes": 34,
+  "generado_en": "2026-11-29T18:49:04.576329+00:00",
+  "total_revisadas": 317,
+  "total_relevantes": 38,
   "noticias": [
-    {
-      "id": "ce27938ac26b",
-      "titulo": "Ataque con drones explosivos contra el Departamento de Policía de Norte de Santander: el primero de este tipo en una ciudad capital",
-      "resumen": "",
-      "url": "https://laopinion.co/judicial/ataque-con-drones-explosivos-contra-el-departamento-de-policia-de-norte-de-santander-el",
-      "fuente": "La Opinión",
-      "seccion": "Judicial",
-      "region": "nacional",
-      "fecha": "2026-11-28T18:20:49.568288+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "explosivos"
-      ]
-    },
     {
       "id": "dacf26919049",
       "titulo": "¿Drones o tatucos? Las incógnitas del atentado contra la Fuerza Pública que dejó tres civiles heridos en Cúcuta",
@@ -27,7 +11,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:49.568256+00:00",
+      "fecha": "2026-11-29T18:49:00.477759+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -43,7 +27,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.953955+00:00",
+      "fecha": "2026-11-29T18:49:00.111851+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -59,7 +43,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.953931+00:00",
+      "fecha": "2026-11-29T18:49:00.111821+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -75,7 +59,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.953878+00:00",
+      "fecha": "2026-11-29T18:49:00.111760+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -91,7 +75,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.953698+00:00",
+      "fecha": "2026-11-29T18:49:00.111527+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -100,51 +84,19 @@
       ]
     },
     {
-      "id": "3084c83ec769",
-      "titulo": "Exclusivo: el Clan del Golfo se queda con el 92% del oro ilegal, logrando ganancias que superan los $10 billones",
+      "id": "9597bf19dc0b",
+      "titulo": "Ejército desmanteló central de comunicaciones del Clan del Golfo en Anorí, Antioquia: alias Pinky logró huir",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/exclusivo-el-clan-del-golfo-se-queda-con-el-92-del-oro-ilegal-logrando-ganancias-que-superan-los-10-billones/202614/",
-      "fuente": "Semana",
-      "seccion": "Nación",
+      "url": "https://elcolombiano.com/antioquia/ejercito-desmantelo-central-de-comunicaciones-clan-del-golfo-anori-OI44194280",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.722110+00:00",
+      "fecha": "2026-11-29T18:49:00.111474+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "clan del golfo"
-      ]
-    },
-    {
-      "id": "de6132ec11fe",
-      "titulo": "Atentado en Villavicencio destruyó parte de la memoria cultural de esa ciudad: esto es lo que ya no está",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/atentado-en-villavicencio-destruyo-parte-de-la-memoria-cultural-de-esa-ciudad-esto-es-lo-que-ya-no-esta/202632/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.722079+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "acc9f9e7c16f",
-      "titulo": "Exclusivo: SEMANA conoció el informe de la negociadora de la Policía en el secuestro del Éxito de Cartagena",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/exclusivo-negociadora-de-la-policia-en-secuestro-del-exito-de-cartagena-hablo-de-los-momentos-mas-dramaticos-del-rescate/202649/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.722045+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "secuestro"
       ]
     },
     {
@@ -155,7 +107,7 @@
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.721989+00:00",
+      "fecha": "2026-11-29T18:48:59.956546+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -171,7 +123,7 @@
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.721965+00:00",
+      "fecha": "2026-11-29T18:48:59.956513+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -187,7 +139,55 @@
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.721930+00:00",
+      "fecha": "2026-11-29T18:48:59.956461+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "d843c64e449a",
+      "titulo": "Así era la emisora de $75 millones con la que disidencias de Iván Mordisco buscaban intimidar a comunidades en Argelia, Cauca",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/asi-era-la-emisora-de-75-millones-con-la-que-disidencias-de-ivan-mordisco-buscaban-intimidar-a-comunidades-en-argelia-cauca/202606/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-11-29T18:48:59.956405+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "ded34b0f6723",
+      "titulo": "Policía descarta atentado contra algún funcionario tras intento de robo de una camioneta de la UNP en Bogotá",
+      "resumen": "",
+      "url": "https://semana.com/nacion/bogota/articulo/policia-descarta-atentado-contra-algun-funcionario-tras-intento-de-robo-de-una-camioneta-de-la-unp-en-bogota/202657/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-11-29T18:48:59.956383+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "857d9cdb61ef",
+      "titulo": "Capturan a cinco integrantes del frente Franco Benavides de las disidencias de las Farc",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/capturan-a-cinco-integrantes-del-frente-franco-benavides-de-las-disidencias-de-las-farc/202602/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-11-29T18:48:59.956288+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -203,7 +203,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.435133+00:00",
+      "fecha": "2026-11-29T18:48:59.681487+00:00",
       "temas": [
         "DDHH"
       ],
@@ -219,7 +219,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.435129+00:00",
+      "fecha": "2026-11-29T18:48:59.681483+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -235,7 +235,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.435104+00:00",
+      "fecha": "2026-11-29T18:48:59.681451+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -251,7 +251,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.435101+00:00",
+      "fecha": "2026-11-29T18:48:59.681442+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -267,7 +267,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.435097+00:00",
+      "fecha": "2026-11-29T18:48:59.681437+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -283,7 +283,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.435062+00:00",
+      "fecha": "2026-11-29T18:48:59.681392+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -299,7 +299,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.435058+00:00",
+      "fecha": "2026-11-29T18:48:59.681386+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -315,7 +315,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.435047+00:00",
+      "fecha": "2026-11-29T18:48:59.681370+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -331,12 +331,108 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-28T18:20:48.435037+00:00",
+      "fecha": "2026-11-29T18:48:59.681359+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "acuerdo de paz"
+      ]
+    },
+    {
+      "id": "2426478b6d63",
+      "titulo": "Abelardo de la Espriella ordenó evaluar obligaciones de antiguos líderes de las Farc-EP frente a la reparación de víctimas: “No acepto esa posición”",
+      "resumen": "El presidente de Colombia dijo en Barranquilla que evaluará los compromisos pendientes de antiguos comandantes de la guerrilla relacionados con la reparación del conflicto armado",
+      "url": "https://www.infobae.com/colombia/2026/11/29/abelardo-de-la-espriella-ordeno-evaluar-obligaciones-de-antiguos-lideres-de-las-farc-ep-frente-a-la-reparacion-de-victimas-no-acepto-esa-posicion/",
+      "fuente": "Infobae",
+      "seccion": "Mundo (Argentina)",
+      "region": "internacional",
+      "fecha": "2026-11-29T18:45:25+00:00",
+      "temas": [
+        "Internacional"
+      ],
+      "palabras_clave": [
+        "conflicto armado"
+      ]
+    },
+    {
+      "id": "fe19203908ea",
+      "titulo": "Presidente Abelardo De La Espriella cuestionó incumplimientos en la entrega de bienes de las Farc para reparar a las víctimas",
+      "resumen": "Se calcula menos de 50 mil millones de pesos efectivamente entregados, de bienes anunciados por más de un billón de pesos.",
+      "url": "https://www.eltiempo.com/politica/proceso-de-paz/presidente-abelardo-de-la-espriella-cuestiono-incumplimientos-en-la-entrega-de-bienes-de-las-farc-para-reparar-a-las-victimas-3605340",
+      "fuente": "El Tiempo",
+      "seccion": "Política / Proceso de paz",
+      "region": "nacional",
+      "fecha": "2026-11-29T16:51:42+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "farc"
+      ]
+    },
+    {
+      "id": "71802ca75c82",
+      "titulo": "‘La verdad del caso Palacio de Justicia está pésimamente contada’: hermano de policía asesinado durante el holocausto",
+      "resumen": "Habla Raúl Talero, hermano del mayor Héctor Talero, quien fue asesinado en el acto de recuperación y cuyo caso, ahora, es estudiado por la CIDH.",
+      "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/la-verdad-del-caso-palacio-de-justicia-esta-pesimamente-contada-hermano-de-policia-asesinado-durante-el-holocausto-3605232",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-11-29T14:39:24+00:00",
+      "temas": [
+        "DDHH"
+      ],
+      "palabras_clave": [
+        "cidh"
+      ]
+    },
+    {
+      "id": "1a429ddce629",
+      "titulo": "Terrorismo, la respuesta de los violentos a la ofensiva del Estado: la única salida es fortalecer la inteligencia y la investigación criminal",
+      "resumen": "El atentado con carro bomba en Villavicencio y los ataques a la infraestructura eléctrica en el suroccidente alertan sobre la magnitud del desafío.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/terrorismo-la-respuesta-de-los-violentos-a-la-ofensiva-del-estado-la-unica-salida-es-fortalecer-la-inteligencia-y-la-investigacion-criminal-3605195",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-11-29T05:01:00+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "fb3daccf1764",
+      "titulo": "'Queremos que la Fuerza Pública devuelva a la gente la sensación de seguridad': Rafalea Cortés, gobernadora del Meta",
+      "resumen": "La mandataria regional se refirió al atentado terrorista con carro bomba en el centro de Villavicencio.",
+      "url": "https://www.eltiempo.com/justicia/investigacion/queremos-que-la-fuerza-publica-devuelva-a-la-gente-la-sensacion-de-seguridad-rafalea-cortes-gobernadora-del-meta-3605257",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-11-29T05:01:00+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "b21ccb49bc78",
+      "titulo": "‘Esperamos recuperarnos para que se vea el centro alegre otra vez’: vigilante de la Gobernación del Meta tras violento atentado en Villavicencio",
+      "resumen": "De las 24 personas que resultaron heridas, hay 15 que fueron dadas de alta.",
+      "url": "https://www.eltiempo.com/justicia/servicios/esperamos-recuperarnos-para-que-se-vea-el-centro-alegre-otra-vez-vigilante-de-la-gobernacion-del-meta-tras-violento-atentado-en-villavicencio-3605017",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-11-29T05:01:00+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
       ]
     },
     {
@@ -385,22 +481,6 @@
       ],
       "palabras_clave": [
         "genocidio"
-      ]
-    },
-    {
-      "id": "0311d2b9ea8c",
-      "titulo": "Ejército destruyó tres laboratorios de coca e intervino una mina ilegal en Nariño",
-      "resumen": "Tropas adelantaron 4 operaciones en Tumaco y Santa Bárbara de Iscuandé, que dejaron pérdidas superiores a los $ 423 millones a los grupos armados.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/ejercito-destruyo-tres-laboratorios-de-coca-e-intervino-una-mina-ilegal-en-narino-3604632",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-11-26T20:09:43+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "grupos armados"
       ]
     },
     {
@@ -460,22 +540,6 @@
       "seccion": "Política / Proceso de paz",
       "region": "nacional",
       "fecha": "2026-11-25T11:05:34+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "farc"
-      ]
-    },
-    {
-      "id": "9063009862de",
-      "titulo": "Partido Comunes, una apuesta política que no logró consolidarse: historia y ocaso en diez años tras la firma del Acuerdo de Paz",
-      "resumen": "La colectividad con la que los excombatientes de las Farc entraron a la política nacional perdió su personería jurídica en 2026.",
-      "url": "https://www.eltiempo.com/politica/proceso-de-paz/partido-comunes-una-apuesta-politica-que-no-logro-consolidarse-historia-y-ocaso-en-diez-anos-tras-la-firma-del-acuerdo-de-paz-3602876",
-      "fuente": "El Tiempo",
-      "seccion": "Política / Proceso de paz",
-      "region": "nacional",
-      "fecha": "2026-11-24T14:46:27+00:00",
       "temas": [
         "Conflicto armado"
       ],
