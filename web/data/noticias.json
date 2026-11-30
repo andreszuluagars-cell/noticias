@@ -1,22 +1,38 @@
 {
-  "generado_en": "2026-11-29T18:49:04.576329+00:00",
-  "total_revisadas": 317,
-  "total_relevantes": 38,
+  "generado_en": "2026-11-30T23:31:18.866668+00:00",
+  "total_revisadas": 316,
+  "total_relevantes": 37,
   "noticias": [
     {
-      "id": "dacf26919049",
-      "titulo": "¿Drones o tatucos? Las incógnitas del atentado contra la Fuerza Pública que dejó tres civiles heridos en Cúcuta",
+      "id": "a1aa8e9c1b3d",
+      "titulo": "Angie Jácome, la mujer que había sido secuestrada por el Eln, apareció asesinada en Ábrego",
       "resumen": "",
-      "url": "https://laopinion.co/judicial/drones-o-tatucos-las-incognitas-del-atentado-contra-la-fuerza-publica-que-dejo-tres",
+      "url": "https://laopinion.co/judicial/angie-jacome-la-mujer-que-habia-sido-secuestrada-por-el-eln-aparecio-asesinada-en-abrego",
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-11-29T18:49:00.477759+00:00",
+      "fecha": "2026-11-30T23:31:14.736643+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "atentado"
+        "eln"
+      ]
+    },
+    {
+      "id": "d4d36ad1439c",
+      "titulo": "El drama de Angie: la 'víctima invisible' de un secuestro múltiple, hallada muerta en Ábrego",
+      "resumen": "",
+      "url": "https://laopinion.co/judicial/el-drama-de-angie-la-victima-invisible-de-un-secuestro-multiple-hallada-muerta-en-abrego",
+      "fuente": "La Opinión",
+      "seccion": "Judicial",
+      "region": "nacional",
+      "fecha": "2026-11-30T23:31:14.736625+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "secuestro"
       ]
     },
     {
@@ -27,7 +43,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-11-29T18:49:00.111851+00:00",
+      "fecha": "2026-11-30T23:31:14.320952+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -43,7 +59,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-11-29T18:49:00.111821+00:00",
+      "fecha": "2026-11-30T23:31:14.320923+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -59,7 +75,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-11-29T18:49:00.111760+00:00",
+      "fecha": "2026-11-30T23:31:14.320863+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -75,7 +91,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-11-29T18:49:00.111527+00:00",
+      "fecha": "2026-11-30T23:31:14.320647+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -91,7 +107,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-11-29T18:49:00.111474+00:00",
+      "fecha": "2026-11-30T23:31:14.320604+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -100,46 +116,62 @@
       ]
     },
     {
-      "id": "3944930f616d",
-      "titulo": "Abelardo De La Espriella condena nuevo ataque con explosivos contra la Policía en Norte de Santander: “No nos van a intimidar”",
+      "id": "9880e5aa03db",
+      "titulo": "Secuestro masivo en Cartagena: a la cárcel los dos capturados tras la toma de rehenes en almacén Éxito",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/abelardo-de-la-espriella-condena-nuevo-ataque-con-explosivos-contra-la-policia-en-norte-de-santander-no-nos-van-a-intimidar/202654/",
+      "url": "https://semana.com/nacion/articulo/secuestro-masivo-en-cartagena-a-la-carcel-los-dos-capturados-tras-la-toma-de-rehenes-en-almacen-exito/202653/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-11-29T18:48:59.956546+00:00",
+      "fecha": "2026-11-30T23:31:14.194842+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "explosivos"
+        "secuestro"
       ]
     },
     {
-      "id": "3510d07901b7",
-      "titulo": "Ejército desmantela central de comunicaciones del Clan del Golfo con tecnología antidrones en Anorí, Antioquia",
+      "id": "78e6f2f689ea",
+      "titulo": "Fuerte discusión entre magistrados de la JEP y un delegado del Ministerio del Interior: “No venga con cuentos”",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/ejercito-desmantela-central-de-comunicaciones-del-clan-del-golfo-con-tecnologia-antidrones-en-anori-antioquia/202609/",
+      "url": "https://semana.com/nacion/articulo/fuerte-discusion-entre-magistrados-de-la-jep-y-un-delegado-del-ministerio-del-interior-no-venga-con-cuentos/202620/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-11-29T18:48:59.956513+00:00",
+      "fecha": "2026-11-30T23:31:14.194808+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "clan del golfo"
+        "jep"
       ]
     },
     {
-      "id": "3d7b0ddf8435",
-      "titulo": "Capturan a 5 integrantes de las disidencias de las Farc en Pasto: incautaron drones, explosivos e impresoras 3D",
+      "id": "99f7d04fbddc",
+      "titulo": "Se eleva a tres el número de militares asesinados tras ataque con drones a base del Ejército en el sur de Bolívar",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/capturan-a-cinco-integrantes-de-las-disidencias-de-las-farc-en-pasto-incautaron-drones-explosivos-e-impresoras-3d/202636/",
+      "url": "https://semana.com/nacion/articulo/se-eleva-a-tres-el-numero-de-militares-asesinados-tras-ataque-con-drones-a-base-del-ejercito-en-el-sur-de-bolivar/202617/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-11-29T18:48:59.956461+00:00",
+      "fecha": "2026-11-30T23:31:14.194665+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "ataque con drones"
+      ]
+    },
+    {
+      "id": "0f8dbdc1287a",
+      "titulo": "Señalado cabecilla de las disidencias habría ordenado 20 asesinatos en Nariño: siete líderes indígenas, entre las víctimas",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/senalado-cabecilla-de-las-disidencias-habria-ordenado-20-asesinatos-en-narino-siete-lideres-indigenas-entre-las-victimas/202600/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-11-30T23:31:14.194608+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -148,83 +180,35 @@
       ]
     },
     {
-      "id": "d843c64e449a",
-      "titulo": "Así era la emisora de $75 millones con la que disidencias de Iván Mordisco buscaban intimidar a comunidades en Argelia, Cauca",
+      "id": "5ff57ff8536b",
+      "titulo": "La JEP advierte nuevamente por recorte de presupuesto. “Hay preocupación por las víctimas”",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/asi-era-la-emisora-de-75-millones-con-la-que-disidencias-de-ivan-mordisco-buscaban-intimidar-a-comunidades-en-argelia-cauca/202606/",
+      "url": "https://semana.com/nacion/articulo/la-jep-advierte-nuevamente-por-recorte-de-presupuesto-hay-preocupacion-por-las-victimas/202606/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-11-29T18:48:59.956405+00:00",
+      "fecha": "2026-11-30T23:31:14.194595+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "jep"
+      ]
+    },
+    {
+      "id": "21b411d4d875",
+      "titulo": "Ejército verifica video en que reaparece alias Pescao, cabecilla de disidencias que habría sobrevivido a un bombardeo",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/ejercito-verifica-video-en-que-reaparece-alias-pescao-cabecilla-de-disidencias-que-habria-sobrevivido-a-un-bombardeo/202605/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-11-30T23:31:14.194555+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "disidencias"
-      ]
-    },
-    {
-      "id": "ded34b0f6723",
-      "titulo": "Policía descarta atentado contra algún funcionario tras intento de robo de una camioneta de la UNP en Bogotá",
-      "resumen": "",
-      "url": "https://semana.com/nacion/bogota/articulo/policia-descarta-atentado-contra-algun-funcionario-tras-intento-de-robo-de-una-camioneta-de-la-unp-en-bogota/202657/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-11-29T18:48:59.956383+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "857d9cdb61ef",
-      "titulo": "Capturan a cinco integrantes del frente Franco Benavides de las disidencias de las Farc",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/capturan-a-cinco-integrantes-del-frente-franco-benavides-de-las-disidencias-de-las-farc/202602/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-11-29T18:48:59.956288+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "disidencias"
-      ]
-    },
-    {
-      "id": "0d2c119e3385",
-      "titulo": "97 historias de víctimas del conflicto y un solo escenario para pedir paz",
-      "resumen": "",
-      "url": "https://www.elespectador.com/bogota/97-historias-de-victimas-del-conflicto-y-un-solo-escenario-para-pedir-paz/",
-      "fuente": "El Espectador",
-      "seccion": "Colombia+20",
-      "region": "nacional",
-      "fecha": "2026-11-29T18:48:59.681487+00:00",
-      "temas": [
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "victimas del conflicto"
-      ]
-    },
-    {
-      "id": "863113d85edd",
-      "titulo": "“Denunciamos el reclutamiento intracomunitario de indígenas”: Claudia Carrión, de la ONIC",
-      "resumen": "",
-      "url": "https://www.elespectador.com/colombia-20/denunciamos-el-reclutamiento-intracomunitario-de-indigenas-claudia-carrion-de-la-onic/",
-      "fuente": "El Espectador",
-      "seccion": "Colombia+20",
-      "region": "nacional",
-      "fecha": "2026-11-29T18:48:59.681483+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "reclutamiento"
       ]
     },
     {
@@ -235,7 +219,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-29T18:48:59.681451+00:00",
+      "fecha": "2026-11-30T23:31:13.863991+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -251,7 +235,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-29T18:48:59.681442+00:00",
+      "fecha": "2026-11-30T23:31:13.863986+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -267,7 +251,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-29T18:48:59.681437+00:00",
+      "fecha": "2026-11-30T23:31:13.863982+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -283,7 +267,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-29T18:48:59.681392+00:00",
+      "fecha": "2026-11-30T23:31:13.863960+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -299,7 +283,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-29T18:48:59.681386+00:00",
+      "fecha": "2026-11-30T23:31:13.863933+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -315,7 +299,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-29T18:48:59.681370+00:00",
+      "fecha": "2026-11-30T23:31:13.863922+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -331,7 +315,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-11-29T18:48:59.681359+00:00",
+      "fecha": "2026-11-30T23:31:13.863907+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -340,19 +324,149 @@
       ]
     },
     {
-      "id": "2426478b6d63",
-      "titulo": "Abelardo de la Espriella ordenó evaluar obligaciones de antiguos líderes de las Farc-EP frente a la reparación de víctimas: “No acepto esa posición”",
-      "resumen": "El presidente de Colombia dijo en Barranquilla que evaluará los compromisos pendientes de antiguos comandantes de la guerrilla relacionados con la reparación del conflicto armado",
-      "url": "https://www.infobae.com/colombia/2026/11/29/abelardo-de-la-espriella-ordeno-evaluar-obligaciones-de-antiguos-lideres-de-las-farc-ep-frente-a-la-reparacion-de-victimas-no-acepto-esa-posicion/",
-      "fuente": "Infobae",
-      "seccion": "Mundo (Argentina)",
+      "id": "db8e8c6a5303",
+      "titulo": "Imputaron a alias Majiño, cabecilla de las disidencias de 'Mordisco', por al menos 20 homicidios cometidos en Nariño",
+      "resumen": "El ente acusador judicializó a Michael Taicus por su presunta responsabilidad en una ola de violencia contra líderes indígenas.",
+      "url": "https://www.eltiempo.com/justicia/delitos/imputaron-a-alias-majino-cabecilla-de-las-disidencias-de-mordisco-por-al-menos-20-homicidios-cometidos-en-narino-3605702",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-11-30T22:29:12+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "6323e6866e2d",
+      "titulo": "Colombia tendrá una ‘Colección de la Infamia’ con los rostros y crímenes de los responsables de la violencia",
+      "resumen": "El Centro Nacional de Memoria Histórica abrió una convocatoria para recopilar datos que permitan documentar los crímenes cometidos por grupos armados.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/colombia-tendra-una-coleccion-de-la-infamia-con-los-rostros-y-crimenes-de-los-responsables-de-la-violencia-3605693",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-11-30T22:02:29+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "grupos armados"
+      ]
+    },
+    {
+      "id": "975a1dbd574c",
+      "titulo": "Magistrados de la JEP y viceministro del Interior, Federico Arellano, protagonizan cruce por recortes presupuestales: 'No venga con cuentos'",
+      "resumen": "El cruce ocurrió en una audiencia en la que se abordaban asuntos relacionados con la protección de las víctimas de desaparición forzada.",
+      "url": "https://www.eltiempo.com/justicia/jep-colombia/magistrados-de-la-jep-y-viceministro-del-interior-federico-arellano-protagonizan-cruce-por-recortes-presupuestales-no-venga-con-cuentos-3605634",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-11-30T20:11:31+00:00",
+      "temas": [
+        "Conflicto armado",
+        "DDHH"
+      ],
+      "palabras_clave": [
+        "desaparicion forzada",
+        "jep"
+      ]
+    },
+    {
+      "id": "1b5c8c6525b6",
+      "titulo": "Ana Peyró Llopis, elegida primera juez española del Tribunal Penal Internacional",
+      "resumen": "El Ministerio de Asuntos Exteriores considera que la elección refleja el compromiso de España con la justicia penal internacional Leer",
+      "url": "https://www.elmundo.es/internacional/2026/11/30/6b0dc9aee85ececf078b45b3.html",
+      "fuente": "El Mundo",
+      "seccion": "Internacional (España)",
       "region": "internacional",
-      "fecha": "2026-11-29T18:45:25+00:00",
+      "fecha": "2026-11-30T19:41:30+00:00",
       "temas": [
         "Internacional"
       ],
       "palabras_clave": [
-        "conflicto armado"
+        "tribunal penal internacional"
+      ]
+    },
+    {
+      "id": "d99ea30b7931",
+      "titulo": "El computador que dejó alias Pinky en su huida y las pistas sobre las finanzas del ‘clan del Golfo’ en Antioquia",
+      "resumen": "Tras la captura de alias Primo Gay, el Ejército concentra sus esfuerzos en dar con el paradero de otro de los cabecillas de esa organización.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/el-computador-que-dejo-alias-pinky-en-su-huida-y-las-pistas-sobre-las-finanzas-del-clan-del-golfo-en-antioquia-3605629",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-11-30T19:40:51+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "clan del golfo"
+      ]
+    },
+    {
+      "id": "f50f763ab065",
+      "titulo": "Oro, poder y traiciones: la guerra interna del ‘clan del Golfo’ detrás del asesinato de alias Fantasma",
+      "resumen": "La muerte del cabecilla pone al descubierto el poder de un narcotraficante de bajo perfil que tendría injerencia en las decisiones de ‘Chiquito Malo’.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/oro-poder-y-traiciones-la-guerra-interna-del-clan-del-golfo-detras-del-asesinato-de-alias-fantasma-3605568",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-11-30T16:24:41+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "clan del golfo"
+      ]
+    },
+    {
+      "id": "6c99a7a6ac6f",
+      "titulo": "Ataque con drones contra base militar en el sur de Bolívar deja un suboficial asesinado y seis soldados heridos",
+      "resumen": "El hecho se registró en jurisdicción del municipio de Montecristo. Se investiga qué grupo cometió el ataque.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/ataque-con-drones-contra-base-militar-en-el-sur-de-bolivar-deja-un-suboficial-asesinado-y-seis-soldados-heridos-3605529",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-11-30T14:45:35+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "ataque con drones"
+      ]
+    },
+    {
+      "id": "fb6086bc4196",
+      "titulo": "Hallan explosivos entre cultivos de plátano y caminos veredales en el cañón del Micay, Cauca",
+      "resumen": "El Ejército destruyó 13 artefactos que pertenecerían a la estructura Carlos Patiño, al servicio de alias Iván Mordisco.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/hallan-explosivos-entre-cultivos-de-platano-y-caminos-veredales-en-el-canon-del-micay-cauca-3605507",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-11-30T13:56:21+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "explosivos"
+      ]
+    },
+    {
+      "id": "2ea70dc27fdc",
+      "titulo": "Duterte \"utilizó a policías y sicarios\" para matar",
+      "resumen": "El ex presidente filipino se ha convertido este lunes en el primer dirigente asiático juzgado por la Corte Penal Internacional. Su cruzada antidroga dejó miles de muertos, entre ellos el español Diego Bello Lafuente Leer",
+      "url": "https://www.elmundo.es/internacional/2026/11/30/6b0cc17afc6c83a0038b4599.html",
+      "fuente": "El Mundo",
+      "seccion": "Internacional (España)",
+      "region": "internacional",
+      "fecha": "2026-11-30T13:40:27+00:00",
+      "temas": [
+        "Internacional"
+      ],
+      "palabras_clave": [
+        "corte penal internacional"
       ]
     },
     {
@@ -369,118 +483,6 @@
       ],
       "palabras_clave": [
         "farc"
-      ]
-    },
-    {
-      "id": "71802ca75c82",
-      "titulo": "‘La verdad del caso Palacio de Justicia está pésimamente contada’: hermano de policía asesinado durante el holocausto",
-      "resumen": "Habla Raúl Talero, hermano del mayor Héctor Talero, quien fue asesinado en el acto de recuperación y cuyo caso, ahora, es estudiado por la CIDH.",
-      "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/la-verdad-del-caso-palacio-de-justicia-esta-pesimamente-contada-hermano-de-policia-asesinado-durante-el-holocausto-3605232",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-11-29T14:39:24+00:00",
-      "temas": [
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "cidh"
-      ]
-    },
-    {
-      "id": "1a429ddce629",
-      "titulo": "Terrorismo, la respuesta de los violentos a la ofensiva del Estado: la única salida es fortalecer la inteligencia y la investigación criminal",
-      "resumen": "El atentado con carro bomba en Villavicencio y los ataques a la infraestructura eléctrica en el suroccidente alertan sobre la magnitud del desafío.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/terrorismo-la-respuesta-de-los-violentos-a-la-ofensiva-del-estado-la-unica-salida-es-fortalecer-la-inteligencia-y-la-investigacion-criminal-3605195",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-11-29T05:01:00+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "fb3daccf1764",
-      "titulo": "'Queremos que la Fuerza Pública devuelva a la gente la sensación de seguridad': Rafalea Cortés, gobernadora del Meta",
-      "resumen": "La mandataria regional se refirió al atentado terrorista con carro bomba en el centro de Villavicencio.",
-      "url": "https://www.eltiempo.com/justicia/investigacion/queremos-que-la-fuerza-publica-devuelva-a-la-gente-la-sensacion-de-seguridad-rafalea-cortes-gobernadora-del-meta-3605257",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-11-29T05:01:00+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "b21ccb49bc78",
-      "titulo": "‘Esperamos recuperarnos para que se vea el centro alegre otra vez’: vigilante de la Gobernación del Meta tras violento atentado en Villavicencio",
-      "resumen": "De las 24 personas que resultaron heridas, hay 15 que fueron dadas de alta.",
-      "url": "https://www.eltiempo.com/justicia/servicios/esperamos-recuperarnos-para-que-se-vea-el-centro-alegre-otra-vez-vigilante-de-la-gobernacion-del-meta-tras-violento-atentado-en-villavicencio-3605017",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-11-29T05:01:00+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "17d4ec7671d1",
-      "titulo": "Hallan en Pasto centro de fabricación de drones y explosivos con impresoras 3D de las disidencias",
-      "resumen": "En tres allanamientos, la Policía capturó a cinco presuntos integrantes del frente Urías Rondón de las disidencias de ‘Iván Mordisco’.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/hallan-en-pasto-centro-de-fabricacion-de-drones-y-explosivos-con-impresoras-3d-de-las-disidencias-3605168",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-11-28T16:20:20+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "disidencias"
-      ]
-    },
-    {
-      "id": "6435de530449",
-      "titulo": "La historia no contada del comando élite que intervino en el secuestro de 76 personas en el Éxito de Cartagena",
-      "resumen": "Desde la llamada que recibió en Sibaté hasta la liberación de los rehenes, un oficial del Copes contó a EL TIEMPO cómo fue el despliegue del grupo.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/la-historia-no-contada-del-comando-elite-que-intervino-en-el-secuestro-de-76-personas-en-el-exito-de-cartagena-3604813",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-11-28T02:02:35+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "secuestro"
-      ]
-    },
-    {
-      "id": "3de1e3406d44",
-      "titulo": "El Gobierno de Costa Rica niega la entrada al país a la relatora de la ONU que acusa a Israel de genocidio",
-      "resumen": "La presidenta costarricense, Laura Fernández, es una estrecha aliada de su homólogo estadounidense Donald Trump, y desde mayo -cuando asumió el poder- mantiene acercamientos con Israel Leer",
-      "url": "https://www.elmundo.es/internacional/2026/11/27/6b09258bfdddff6c288b45b5.html",
-      "fuente": "El Mundo",
-      "seccion": "Internacional (España)",
-      "region": "internacional",
-      "fecha": "2026-11-27T07:03:31+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "genocidio"
       ]
     },
     {
@@ -556,22 +558,6 @@
       "seccion": "Política / Proceso de paz",
       "region": "nacional",
       "fecha": "2026-11-24T14:44:47+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "farc"
-      ]
-    },
-    {
-      "id": "68a0699f7c8a",
-      "titulo": "Entre rehacer sus vidas y resistir a las dificultades: diez años después, el 80 por ciento de los firmantes siguen comprometidos con la paz",
-      "resumen": "Casi 11.000 excombatientes de las antiguas Farc siguen en su proceso de reincorporación. Estos son los reclamos por deudas del Estado.",
-      "url": "https://www.eltiempo.com/politica/proceso-de-paz/entre-rehacer-sus-vidas-y-resistir-a-las-dificultades-diez-anos-despues-el-80-por-ciento-de-los-firmantes-siguen-comprometidos-con-la-paz-3601555",
-      "fuente": "El Tiempo",
-      "seccion": "Política / Proceso de paz",
-      "region": "nacional",
-      "fecha": "2026-11-24T14:40:33+00:00",
       "temas": [
         "Conflicto armado"
       ],
