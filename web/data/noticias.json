@@ -1,56 +1,8 @@
 {
-  "generado_en": "2026-12-02T08:09:36.743367+00:00",
+  "generado_en": "2026-12-03T12:46:45.486243+00:00",
   "total_revisadas": 316,
-  "total_relevantes": 37,
+  "total_relevantes": 35,
   "noticias": [
-    {
-      "id": "0aff9dcd9aec",
-      "titulo": "“Una oda a Hezbollah”.Civiles asesinados, pueblos arrasados y ataques a periodistas: la ONU acusa a Israel de crímenes de guerra en el Líbano",
-      "resumen": "",
-      "url": "https://lanacion.com.ar/el-mundo/la-onu-acusa-a-israel-de-crimenes-de-guerra-en-el-libano-y-advierte-sobre-posibles-crimenes-de-lesa-nid01122026/",
-      "fuente": "La Nación",
-      "seccion": "El Mundo (Argentina)",
-      "region": "internacional",
-      "fecha": "2026-12-02T08:09:34.346579+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "crimenes de guerra"
-      ]
-    },
-    {
-      "id": "a1aa8e9c1b3d",
-      "titulo": "Angie Jácome, la mujer que había sido secuestrada por el Eln, apareció asesinada en Ábrego",
-      "resumen": "",
-      "url": "https://laopinion.co/judicial/angie-jacome-la-mujer-que-habia-sido-secuestrada-por-el-eln-aparecio-asesinada-en-abrego",
-      "fuente": "La Opinión",
-      "seccion": "Judicial",
-      "region": "nacional",
-      "fecha": "2026-12-02T08:09:31.834377+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "eln"
-      ]
-    },
-    {
-      "id": "d4d36ad1439c",
-      "titulo": "El drama de Angie: la 'víctima invisible' de un secuestro múltiple, hallada muerta en Ábrego",
-      "resumen": "",
-      "url": "https://laopinion.co/judicial/el-drama-de-angie-la-victima-invisible-de-un-secuestro-multiple-hallada-muerta-en-abrego",
-      "fuente": "La Opinión",
-      "seccion": "Judicial",
-      "region": "nacional",
-      "fecha": "2026-12-02T08:09:31.834361+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "secuestro"
-      ]
-    },
     {
       "id": "fe2013de372a",
       "titulo": "¿Fue una trampa del Eln a la Policía? Un homicidio fue el señuelo para un atentado explosivo en Los Patios",
@@ -59,7 +11,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-02T08:09:31.834319+00:00",
+      "fecha": "2026-12-03T12:46:40.126680+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -75,7 +27,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-02T08:09:31.834300+00:00",
+      "fecha": "2026-12-03T12:46:40.126659+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -84,14 +36,30 @@
       ]
     },
     {
-      "id": "3eae38fd4f18",
-      "titulo": "“No venga con cuentos, ustedes no vienen aquí a evaluarnos”: así fue la parada de los magistrados de la JEP al viceministro del Interior",
+      "id": "857ffad50208",
+      "titulo": "Después de 26 días, murió soldado que resultó herido en un ataque con drones en Tibú",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/no-venga-con-cuentos-ustedes-no-vienen-aqui-a-evaluarnos-asi-fue-la-parada-de-los-magistrados-de-la-jep-al-viceministro-del-interior-CK44282099",
+      "url": "https://laopinion.co/judicial/despues-de-26-dias-murio-soldado-que-resulto-herido-en-un-ataque-con-drones-en-tibu",
+      "fuente": "La Opinión",
+      "seccion": "Judicial",
+      "region": "nacional",
+      "fecha": "2026-12-03T12:46:40.126554+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "ataque con drones"
+      ]
+    },
+    {
+      "id": "eaae8203f74f",
+      "titulo": "¿Qué es cierto y qué no de los reclamos del Gobierno a la JEP?",
+      "resumen": "",
+      "url": "https://elcolombiano.com/colombia/jep-que-es-cierto-y-que-no-de-los-reclamos-del-gobierno-contra-la-jurisdiccion-especial-EB44328693",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-02T08:09:30.924714+00:00",
+      "fecha": "2026-12-03T12:46:38.969109+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -100,87 +68,149 @@
       ]
     },
     {
-      "id": "6a2500c07f51",
-      "titulo": "Ataque con drones del ELN ya deja tres militares muertos en el sur de Bolívar: Gobierno anuncia ofensiva",
+      "id": "73d32d96fd69",
+      "titulo": "Así fue el rescate del alcalde de Rosas (Cauca) después de tres horas de secuestro: la comunidad lo ayudó",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/ataque-drones-eln-base-militar-san-lucas-montecristo-bolivar-MK44281836",
+      "url": "https://elcolombiano.com/colombia/secuestro-cauca-alcalde-rosas-rescate-ejercito-JA44334049",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-02T08:09:30.924683+00:00",
+      "fecha": "2026-12-03T12:46:38.969077+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "eln"
+        "secuestro"
       ]
     },
     {
-      "id": "f0803169cc2a",
-      "titulo": "Condenan a tres integrantes del ELN a 16 años de prisión por reclutamiento de menores",
+      "id": "0a5871468c82",
+      "titulo": "El rastro borrado del secuestro en Éxito de Cartagena: Fiscalía indaga la eliminación de videos de la zona que serían clave",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/eln-gabino-pablo-beltran-antonio-garcia-condena-reclutamiento-menores-KL44292484",
+      "url": "https://elcolombiano.com/colombia/fiscalia-indaga-eliminacion-videos-zona-clave-secuestro-exito-cartagena-EF44360141",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-02T08:09:30.924621+00:00",
-      "temas": [
-        "Conflicto armado",
-        "DIH"
-      ],
-      "palabras_clave": [
-        "eln",
-        "reclutamiento de menores"
-      ]
-    },
-    {
-      "id": "449c4394561e",
-      "titulo": "Choque en la Corte Constitucional por los “superpoderes” de la JEP; magistrados cuestionan",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/choque-en-la-corte-constitucional-por-los-superpoderes-de-la-jep-magistrados-cuestionan/202606/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-02T08:09:30.623524+00:00",
+      "fecha": "2026-12-03T12:46:38.968954+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "jep"
+        "secuestro"
       ]
     },
     {
-      "id": "a11ad4bd0535",
-      "titulo": "Disidencias de las Farc atacaron al Ejército en pleno parque central de Suárez, Cauca: un militar fue asesinado",
+      "id": "218ca5102fe3",
+      "titulo": "Destruyen en Yondó una pista clandestina presuntamente usada por el Clan del Golfo y el ELN para sacar cocaína, oro y armas hacia Centroamérica",
       "resumen": "",
-      "url": "https://semana.com/nacion/cali/articulo/disidencias-de-las-farc-atacaron-al-ejercito-en-pleno-parque-central-de-suarez-cauca-un-militar-fue-asesinado/202641/",
-      "fuente": "Semana",
-      "seccion": "Nación",
+      "url": "https://elcolombiano.com/antioquia/yondo-pista-clandestina-clan-del-golfo-eln-cocaina-oro-y-armas-GL44381676",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-02T08:09:30.623491+00:00",
+      "fecha": "2026-12-03T12:46:38.968858+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "disidencias"
+        "clan del golfo"
       ]
     },
     {
-      "id": "3dc9b4c386e2",
-      "titulo": "La JEP anunció “medidas correccionales” contra Ministerio de Minas por no presentarse en la audiencia sobre desaparición forzada",
+      "id": "17f689d3d827",
+      "titulo": "El centro de entrenamiento que ocultó una millonaria fortuna de los paramilitares en Antioquia",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/la-jep-anuncio-medidas-correccionales-contra-ministerio-de-minas-por-no-presentarse-en-la-audiencia-sobre-desaparicion-forzada/202633/",
+      "url": "https://semana.com/nacion/articulo/el-centro-de-entrenamiento-que-oculto-una-millonaria-fortuna-de-los-paramilitares-en-antioquia/202614/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-02T08:09:30.623448+00:00",
+      "fecha": "2026-12-03T12:46:38.599134+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "paramilitares"
+      ]
+    },
+    {
+      "id": "8b282f9aa887",
+      "titulo": "JEP vinculó a tres exmilitares por omisiones ante las incursiones de grupos paramilitares",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/jep-vinculo-a-tres-exmilitares-por-omisiones-ante-las-incursiones-de-grupos-paramilitares/202647/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-03T12:46:38.599074+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "paramilitares"
+      ]
+    },
+    {
+      "id": "ee79f0847f11",
+      "titulo": "Peaje de Chachagüí, en Nariño, fue destruido en un atentado con explosivos",
+      "resumen": "",
+      "url": "https://semana.com/nacion/cali/articulo/peaje-de-chachagui-en-narino-fue-destruido-en-un-atentado-con-explosivos/202623/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-03T12:46:38.598995+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "33f3d42d445a",
+      "titulo": "Fuertes combates entre el Ejército y disidencias de las Farc tras recuperación de menores reclutados en Cauca",
+      "resumen": "",
+      "url": "https://semana.com/nacion/cali/articulo/fuertes-combates-entre-el-ejercito-y-disidencias-de-las-farc-tras-recuperacion-de-menores-reclutados-en-cauca/202634/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-03T12:46:38.598969+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "combates"
+      ]
+    },
+    {
+      "id": "9f19d3809159",
+      "titulo": "Por atentado en peaje de Chachagüí, Abelardo De La Espriella ordena la salida de oficiales “por falta de previsión”",
+      "resumen": "",
+      "url": "https://semana.com/nacion/cali/articulo/por-atentado-en-peaje-de-chachagui-abelardo-de-la-espriella-ordena-la-salida-de-oficiales-por-falta-de-prevision/202627/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-03T12:46:38.598954+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "687c6072dcb6",
+      "titulo": "Ataque con drones a una casa en Tibú cobra la vida de líder social y deja heridos a tres de sus familiares, entre ellos un niño",
+      "resumen": "",
+      "url": "https://semana.com/nacion/cucuta/articulo/ataque-con-drones-a-una-casa-en-tibu-cobra-la-vida-de-lider-social-y-deja-heridos-a-tres-de-sus-familiares-entre-ellos-un-nino/202639/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-03T12:46:38.598923+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
       ],
       "palabras_clave": [
-        "desaparicion forzada",
-        "jep"
+        "ataque con drones",
+        "lider social"
       ]
     },
     {
@@ -191,7 +221,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-02T08:09:30.162379+00:00",
+      "fecha": "2026-12-03T12:46:38.128397+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -207,7 +237,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-02T08:09:30.162374+00:00",
+      "fecha": "2026-12-03T12:46:38.128389+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -223,7 +253,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-02T08:09:30.162370+00:00",
+      "fecha": "2026-12-03T12:46:38.128384+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -239,7 +269,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-02T08:09:30.162345+00:00",
+      "fecha": "2026-12-03T12:46:38.128358+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -255,7 +285,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-02T08:09:30.162320+00:00",
+      "fecha": "2026-12-03T12:46:38.128327+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -271,7 +301,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-02T08:09:30.162310+00:00",
+      "fecha": "2026-12-03T12:46:38.128316+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -287,7 +317,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-02T08:09:30.162293+00:00",
+      "fecha": "2026-12-03T12:46:38.128299+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -296,53 +326,83 @@
       ]
     },
     {
-      "id": "e366a3f9e4ae",
-      "titulo": "Aprobaron en primer debate proyecto de ley que busca eliminar el pago de las pruebas Saber 11 y otros exámenes del Icfes",
-      "resumen": "El representante Hernando González explicó que la iniciativa busca beneficiar a jóvenes de familias vulnerables, víctimas del conflicto armado, comunidades étnicas y personas con discapacidad, para evitar que las dificultades económicas limiten su acceso a la educación superior",
-      "url": "https://www.infobae.com/colombia/2026/12/02/aprobaron-en-primer-debate-proyecto-de-ley-que-busca-eliminar-el-pago-de-las-pruebas-saber-11-y-otros-examenes-del-icfes/",
+      "id": "5773d3bb3e8b",
+      "titulo": "La UE compromete 175 millones de ayuda humanitaria para Siria en 2027",
+      "resumen": "",
+      "url": "https://www.infobae.com/america/agencias/2026/12/03/la-ue-compromete-175-millones-de-ayuda-humanitaria-para-siria-en-2027/",
       "fuente": "Infobae",
       "seccion": "Mundo (Argentina)",
       "region": "internacional",
-      "fecha": "2026-12-02T07:40:55+00:00",
+      "fecha": "2026-12-03T12:32:26+00:00",
       "temas": [
         "Internacional"
       ],
       "palabras_clave": [
-        "conflicto armado"
+        "ayuda humanitaria"
       ]
     },
     {
-      "id": "43a5e24850e0",
-      "titulo": "'No hay ninguna solución que garantice el ciento por ciento de la seguridad frente a los drones'",
-      "resumen": "John Cortés, ingeniero aeronáutico y experto en estos dispositivos, habló con EL TIEMPO sobre el incremento de los ataques con explosivos en el país.",
-      "url": "https://www.eltiempo.com/justicia/no-hay-ninguna-solucion-que-garantice-el-ciento-por-ciento-de-la-seguridad-frente-a-los-drones-3606103",
+      "id": "00fca50c5aee",
+      "titulo": "Coronel (r) Álvaro Botero Mejía, imputado por 58 homicidios y 60 desapariciones en la Comuna 13, va a UIA de la JEP por no aceptar su responsabilidad",
+      "resumen": "Era el subcomandante operativo de la Policía del Valle de Aburrá y, según la JEP, no actuó mientras sus subordinados victimizaban a locales.",
+      "url": "https://www.eltiempo.com/justicia/jep-colombia/coronel-r-alvaro-botero-mejia-imputado-por-58-homicidios-y-60-desapariciones-en-la-comuna-13-va-a-uia-de-la-jep-por-no-aceptar-su-responsabilidad-3606366",
       "fuente": "El Tiempo",
       "seccion": "Justicia",
       "region": "nacional",
-      "fecha": "2026-12-02T03:30:00+00:00",
+      "fecha": "2026-12-02T23:16:56+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "explosivos"
+        "jep"
       ]
     },
     {
-      "id": "7e1d4c7040de",
-      "titulo": "Tres cabecillas del Coce del Eln fueron condenados a 16 años de cárcel por reclutamiento de menores en el Cauca",
-      "resumen": "La Fiscalía informó del fallo en primera instancia contra tres integrantes de la guerrilla por nueve casos documentados con engaños y amenazas.",
-      "url": "https://www.eltiempo.com/justicia/delitos/tres-cabecillas-del-coce-del-eln-fueron-condenados-a-16-anos-de-carcel-por-reclutamiento-de-menores-en-el-cauca-3606077",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-01T22:13:24+00:00",
+      "id": "1db8035547fe",
+      "titulo": "Marco Rubio avisa de que la guerra de Ucrania puede \"metastatizarse\" y \"empezar a afectar\" a otros países",
+      "resumen": "El secretario de Estado de Estados Unidos señala que es \"muy preocupante\" que \"cada vez más misiles, drones y ataques\" invadan otros territorios, \"incluidos miembros de la OTAN\" Leer",
+      "url": "https://www.elmundo.es/internacional/2026/12/02/6b0fe9d4e85ece085f8b45b4.html",
+      "fuente": "El Mundo",
+      "seccion": "Internacional (España)",
+      "region": "internacional",
+      "fecha": "2026-12-02T19:02:54+00:00",
       "temas": [
-        "Conflicto armado",
-        "DIH"
+        "Internacional"
       ],
       "palabras_clave": [
-        "eln",
-        "reclutamiento de menores"
+        "guerra de ucrania"
+      ]
+    },
+    {
+      "id": "ad74f04bf223",
+      "titulo": "Los detalles de la caída de ‘Jimmy Martínez’, hombre de confianza de ‘Iván Mordisco’ que buscaba someterse a la justicia",
+      "resumen": "El cabecilla de las disidencias fue capturado en San José del Guaviare cuando intentaba un acercamiento con el Ejército. Era buscado por 4 delitos.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/los-detalles-de-la-caida-de-jimmy-martinez-hombre-de-confianza-de-ivan-mordisco-que-buscaba-someterse-a-la-justicia-3606282",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-02T15:56:38+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "0ea50e6d39cb",
+      "titulo": "Capturan a ‘Jimmy Martínez’, el hombre señalado de ser la mano derecha de ‘Iván Mordisco’",
+      "resumen": "Llevaba diez años en las filas de grupos armados. Lo vinculan con investigaciones por homicidios y otros crímenes.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/capturan-a-jimmy-martinez-el-hombre-senalado-de-ser-la-mano-derecha-de-ivan-mordisco-3606235",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-02T14:16:16+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "grupos armados"
       ]
     },
     {
@@ -391,102 +451,6 @@
       ],
       "palabras_clave": [
         "clan del golfo"
-      ]
-    },
-    {
-      "id": "6ed29d1f4c15",
-      "titulo": "Ascienden a tres las víctimas del ataque con drones contra la base militar de San Lucas, en Montecristo: autoridades anuncian medidas",
-      "resumen": "Las autoridades apuntan a que detrás del siniestro estarían miembros del Eln que delinquen en la zona.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/ascienden-a-tres-las-victimas-del-ataque-con-drones-contra-la-base-militar-de-san-lucas-en-montecristo-autoridades-anuncian-medidas-3605785",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-01T14:05:59+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "eln"
-      ]
-    },
-    {
-      "id": "3d35eae8969c",
-      "titulo": "La preocupante revelación que deja el ataque con drones contra la Base Militar San Lucas, en el sur de Bolívar",
-      "resumen": "El atentado, en el que fueron asesinados tres militares y cuatro soldados resultaron heridos, encendió las alarmas entre las autoridades: ¿por qué?",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/la-preocupante-revelacion-que-deja-el-ataque-con-drones-contra-la-base-militar-san-lucas-en-el-sur-de-bolivar-3605824",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-01T13:30:34+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "8660d512037e",
-      "titulo": "Con explosivos en cuatro puntos, destruyen pista clandestina que usaría el ‘clan del Golfo’ en Yondó, Antioquia",
-      "resumen": "En la pista, de unos 750 metros, se movían armas, cocaína y oro de dos subestructuras del grupo armado.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/con-explosivos-en-cuatro-puntos-destruyen-pista-clandestina-que-usaria-el-clan-del-golfo-en-yondo-antioquia-3605814",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-01T12:48:22+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "clan del golfo"
-      ]
-    },
-    {
-      "id": "6323e6866e2d",
-      "titulo": "Colombia tendrá una ‘Colección de la Infamia’ con los rostros y crímenes de los responsables de la violencia",
-      "resumen": "El Centro Nacional de Memoria Histórica abrió una convocatoria para recopilar datos que permitan documentar los crímenes cometidos por grupos armados.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/colombia-tendra-una-coleccion-de-la-infamia-con-los-rostros-y-crimenes-de-los-responsables-de-la-violencia-3605693",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-11-30T22:02:29+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "grupos armados"
-      ]
-    },
-    {
-      "id": "1b5c8c6525b6",
-      "titulo": "Ana Peyró Llopis, elegida primera juez española del Tribunal Penal Internacional",
-      "resumen": "El Ministerio de Asuntos Exteriores considera que la elección refleja el compromiso de España con la justicia penal internacional Leer",
-      "url": "https://www.elmundo.es/internacional/2026/11/30/6b0dc9aee85ececf078b45b3.html",
-      "fuente": "El Mundo",
-      "seccion": "Internacional (España)",
-      "region": "internacional",
-      "fecha": "2026-11-30T19:41:30+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "tribunal penal internacional"
-      ]
-    },
-    {
-      "id": "2ea70dc27fdc",
-      "titulo": "Duterte \"utilizó a policías y sicarios\" para matar",
-      "resumen": "El ex presidente filipino se ha convertido este lunes en el primer dirigente asiático juzgado por la Corte Penal Internacional. Su cruzada antidroga dejó miles de muertos, entre ellos el español Diego Bello Lafuente Leer",
-      "url": "https://www.elmundo.es/internacional/2026/11/30/6b0cc17afc6c83a0038b4599.html",
-      "fuente": "El Mundo",
-      "seccion": "Internacional (España)",
-      "region": "internacional",
-      "fecha": "2026-11-30T13:40:27+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "corte penal internacional"
       ]
     },
     {
