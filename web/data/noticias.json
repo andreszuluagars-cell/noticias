@@ -1,40 +1,8 @@
 {
-  "generado_en": "2026-12-07T23:56:50.085489+00:00",
-  "total_revisadas": 314,
-  "total_relevantes": 37,
+  "generado_en": "2026-12-08T22:02:11.719363+00:00",
+  "total_revisadas": 275,
+  "total_relevantes": 29,
   "noticias": [
-    {
-      "id": "8a991154a0e3",
-      "titulo": "El papa León XIV lamenta el persistente desprecio por el derecho internacional humanitario",
-      "resumen": "",
-      "url": "https://elcomercio.pe/mundo/europa/papa-leon-xiv-lamenta-el-persistente-desprecio-por-el-derecho-internacional-humanitario-en-las-guerras-jordania-derechos-humanos-noticia/",
-      "fuente": "El Comercio",
-      "seccion": "Mundo (Perú)",
-      "region": "internacional",
-      "fecha": "2026-12-07T23:56:48.218481+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "derecho internacional humanitario"
-      ]
-    },
-    {
-      "id": "8681180a6fa1",
-      "titulo": "¿Putin está mal informado sobre la guerra en Ucrania? La respuesta del Kremlin al director de la CIA",
-      "resumen": "",
-      "url": "https://elcomercio.pe/mundo/europa/rusia-responde-al-director-de-la-cia-y-duda-de-que-conozca-la-situacion-de-la-guerra-en-ucrania-sobre-el-terreno-vladimir-putin-noticia/",
-      "fuente": "El Comercio",
-      "seccion": "Mundo (Perú)",
-      "region": "internacional",
-      "fecha": "2026-12-07T23:56:48.218471+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "guerra en ucrania"
-      ]
-    },
     {
       "id": "6ccedbe2e119",
       "titulo": "Ataque con drones explosivos en Tibú dejó un líder social muerto y tres personas heridas",
@@ -43,7 +11,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-07T23:56:45.470521+00:00",
+      "fecha": "2026-12-08T21:59:51.379422+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -61,7 +29,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-07T23:56:45.470501+00:00",
+      "fecha": "2026-12-08T21:59:51.379406+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -70,94 +38,14 @@
       ]
     },
     {
-      "id": "866910962903",
-      "titulo": "Disidencias de ‘Calarcá’ y ‘Mordisco’ se aliarían en Antioquia para pelearle al Clan del Golfo",
+      "id": "606b19e10924",
+      "titulo": "Universidad Nacional cierra edificio de Derecho en Bogotá por amenazas, ¿qué tiene que ver el grupo PPP y sus presuntos nexos con el ELN?",
       "resumen": "",
-      "url": "https://elcolombiano.com/antioquia/alianza-disidencias-ivan-mordisco-y-calarca-en-antioquia-HB44454425",
+      "url": "https://elcolombiano.com/colombia/universidad-nacional-cierra-edificio-derecho-bogota-por-amenazas-fiscalia-investigara-FB44540072",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-07T23:56:44.963885+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "clan del golfo"
-      ]
-    },
-    {
-      "id": "c49a7ac4f343",
-      "titulo": "Cada semana atacan un peaje vial con explosivos desde que se posesionó De la Espriella",
-      "resumen": "",
-      "url": "https://elcolombiano.com/colombia/cada-semana-atacan-peaje-vial-explosivos-gobierno-de-la-espriella-MB44458325",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-07T23:56:44.963825+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "explosivos"
-      ]
-    },
-    {
-      "id": "d22d17f4b926",
-      "titulo": "Capturan a dos presuntos integrantes de las disidencias señalados de atentados en Cali y el peaje Estambul",
-      "resumen": "",
-      "url": "https://elcolombiano.com/colombia/capturan-integrantes-disidencias-atentados-cali-peaje-estambul-CC44467764",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-07T23:56:44.963765+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "disidencias"
-      ]
-    },
-    {
-      "id": "b08c519ffe79",
-      "titulo": "Carros bomba, masacres, desplazamientos y campos minados: los crímenes que la JEP les cobra a las Farc en Antioquia",
-      "resumen": "",
-      "url": "https://elcolombiano.com/antioquia/jep-imputa-exmandos-farc-crimenes-guerra-antioquia-ID44479375",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-07T23:56:44.963703+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "farc"
-      ]
-    },
-    {
-      "id": "24593736b10e",
-      "titulo": "Operativo en Antioquia terminó con la muerte de alias Chejo, cabecilla de las Farc: así lo anunció el gobernador",
-      "resumen": "",
-      "url": "https://semana.com/nacion/medellin/articulo/operativo-en-antioquia-termino-con-la-muerte-de-alias-chejo-cabecilla-de-las-farc-asi-lo-anuncio-el-gobernador/202628/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-07T23:56:44.823089+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "farc"
-      ]
-    },
-    {
-      "id": "579d7dce4fdf",
-      "titulo": "ELN revela nueva prueba de supervivencia de María Camila Pantoja, subteniente del Ejército",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/eln-revela-nueva-prueba-de-supervivencia-de-maria-camila-pantoja-subteniente-del-ejercito/202626/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-07T23:56:44.822960+00:00",
+      "fecha": "2026-12-08T21:59:50.742289+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -166,14 +54,14 @@
       ]
     },
     {
-      "id": "7404cb12713d",
-      "titulo": "Gobernador de Antioquia se pronunció sobre muerte de alias Chejo, cabecilla del frente 36 de las disidencias",
+      "id": "29be7419d74a",
+      "titulo": "Denuncian amenazas de las disidencias de las Farc contra el abogado David Toledo",
       "resumen": "",
-      "url": "https://semana.com/nacion/medellin/articulo/gobernador-de-antioquia-se-pronuncio-sobre-muerte-de-alias-chejo-cabecilla-del-frente-36-de-las-disidencias/202626/",
-      "fuente": "Semana",
-      "seccion": "Nación",
+      "url": "https://elcolombiano.com/antioquia/amenazas-disidencias-farc-abogado-david-toledo-HD44561996",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-07T23:56:44.822948+00:00",
+      "fecha": "2026-12-08T21:59:50.742171+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -182,126 +70,142 @@
       ]
     },
     {
-      "id": "4d6bbc052f73",
-      "titulo": "Coca, aspersión y sustitución: el desafío del Gobierno para implementar el Acuerdo de Paz",
+      "id": "f6da6b6844cc",
+      "titulo": "Empezó en el ELN y terminó en las disidencias: este era el prontuario criminal de alias Chejo, abatido en Antioquia",
       "resumen": "",
-      "url": "https://www.elespectador.com/judicial/coca-aspersion-y-sustitucion-el-desafio-del-gobierno-para-implementar-el-acuerdo-de-paz/",
-      "fuente": "El Espectador",
-      "seccion": "Colombia+20",
+      "url": "https://elcolombiano.com/antioquia/quien-es-alias-chejo-hombre-confianza-calarca-prontuario-criminal-GC44573522",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-07T23:56:44.420256+00:00",
+      "fecha": "2026-12-08T21:59:50.742112+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "acuerdo de paz"
+        "disidencias"
       ]
     },
     {
-      "id": "404bdd00debe",
-      "titulo": "Se hundió en Senado el proyecto para limitar la JEP en 2028: oposición rompió quórum",
+      "id": "6dbab0f81c01",
+      "titulo": "Subteniente que lleva dos años secuestrada reapareció y habla de ilegal “juicio revolucionario” del ELN",
       "resumen": "",
-      "url": "https://www.elespectador.com/politica/se-hundio-en-senado-el-proyecto-para-limitar-la-jep-en-2028-oposicion-rompio-quorum/",
-      "fuente": "El Espectador",
-      "seccion": "Colombia+20",
+      "url": "https://elcolombiano.com/colombia/subteniente-que-lleva-dos-anos-secuestrada-reaparecio-y-habla-de-ilegal-juicio-revolucionario-del-eln-GM44590655",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-07T23:56:44.420251+00:00",
+      "fecha": "2026-12-08T21:59:50.741986+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "jep"
+        "eln"
       ]
     },
     {
-      "id": "10e222a44ec3",
-      "titulo": "Diez años del Acuerdo de Paz: la justicia que le permitió a una madre encontrar a su hijo",
+      "id": "afb8cb93172d",
+      "titulo": "Murió Gloria Polanco de Lozada, representante electa en 2002 que estuvo secuestrada casi 7 años por las Farc",
       "resumen": "",
-      "url": "https://www.elespectador.com/judicial/diez-anos-del-acuerdo-de-paz-la-justicia-que-le-permitio-a-una-madre-encontrar-a-su-hijo/",
-      "fuente": "El Espectador",
-      "seccion": "Colombia+20",
+      "url": "https://semana.com/nacion/articulo/murio-gloria-polanco-de-lozada-representante-electa-en-2002-que-estuvo-secuestrada-casi-siete-anos-por-las-farc/202606/",
+      "fuente": "Semana",
+      "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-07T23:56:44.420246+00:00",
+      "fecha": "2026-12-08T21:59:50.558905+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "acuerdo de paz"
+        "farc"
       ]
     },
     {
-      "id": "fc57dc05340d",
-      "titulo": "Gobierno y uribismo responden a Santos por críticas a De la Espriella sobre Acuerdo de Paz",
+      "id": "c1cb7510c65a",
+      "titulo": "MinDefensa exige la liberación de los 12 militares y policías que siguen secuestrados por el ELN y las disidencias de las Farc",
       "resumen": "",
-      "url": "https://www.elespectador.com/politica/gobierno-y-uribismo-responden-a-santos-por-criticas-a-de-la-espriella-sobre-acuerdo-de-paz/",
-      "fuente": "El Espectador",
-      "seccion": "Colombia+20",
+      "url": "https://semana.com/nacion/articulo/mindefensa-exige-la-liberacion-de-los-12-militares-y-policias-que-siguen-secuestrados-por-el-eln-y-las-disidencias-de-las-farc/202619/",
+      "fuente": "Semana",
+      "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-07T23:56:44.420223+00:00",
+      "fecha": "2026-12-08T21:59:50.558893+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "acuerdo de paz"
+        "disidencias"
       ]
     },
     {
-      "id": "dff02fd37463",
-      "titulo": "De la Espriella y Santos chocan tras 10 años del Acuerdo de Paz: esto se dijeron",
+      "id": "92a581070366",
+      "titulo": "Frustraron atentado terrorista con 420 kilos de explosivos contra la Policía en Jamundí; cámara captó momento de la detonación",
       "resumen": "",
-      "url": "https://www.elespectador.com/politica/de-la-espriella-y-santos-chocan-tras-10-anos-del-acuerdo-de-paz-esto-se-dijeron/",
-      "fuente": "El Espectador",
-      "seccion": "Colombia+20",
+      "url": "https://semana.com/nacion/cali/articulo/frustraron-atentado-terrorista-con-420-kilos-de-explosivos-contra-la-policia-en-jamundi-camara-capto-momento-de-la-detonacion/202649/",
+      "fuente": "Semana",
+      "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-07T23:56:44.420219+00:00",
+      "fecha": "2026-12-08T21:59:50.558831+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "acuerdo de paz"
+        "atentado"
       ]
     },
     {
-      "id": "392e3d17d725",
-      "titulo": "Diez años después: así fue la conmemoración de la firma del Acuerdo de Paz",
+      "id": "3efd543fbce5",
+      "titulo": "“No nos van a doblegar”: presidente Abelardo De La Espriella se pronuncia tras frustrar atentado terrorista con 420 kilos",
       "resumen": "",
-      "url": "https://www.elespectador.com/politica/diez-anos-despues-asi-fue-la-conmemoracion-de-la-firma-del-acuerdo-de-paz-hablaron-santos-naranjo-y-marin/",
-      "fuente": "El Espectador",
-      "seccion": "Colombia+20",
+      "url": "https://semana.com/nacion/bogota/articulo/no-nos-van-a-doblegar-presidente-abelardo-de-la-espriella-se-pronuncia-tras-frustrar-atentado-terrorista-con-420-kilos/202658/",
+      "fuente": "Semana",
+      "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-07T23:56:44.420187+00:00",
+      "fecha": "2026-12-08T21:59:50.558781+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "acuerdo de paz"
+        "atentado"
       ]
     },
     {
-      "id": "baa8fe153226",
-      "titulo": "Gobierno califica de interferencia pedido de parlamentarios británicos sobre Acuerdo de Paz",
+      "id": "00f4af42a775",
+      "titulo": "Nuevo atentado contra un periodista: Organis Cuadrado fue víctima de un ataque cuando se movilizaba en su vehículo",
       "resumen": "",
-      "url": "https://www.elespectador.com/politica/gobierno-califica-de-interferencia-pedido-de-parlamentarios-britanicos-sobre-acuerdo-de-paz/",
-      "fuente": "El Espectador",
-      "seccion": "Colombia+20",
+      "url": "https://semana.com/nacion/articulo/nuevo-atentado-contra-un-periodista-organis-cuadrado-fue-victima-de-un-ataque-cuando-se-movilizaba-en-su-vehiculo/202627/",
+      "fuente": "Semana",
+      "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-07T23:56:44.420172+00:00",
+      "fecha": "2026-12-08T21:59:50.558729+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "acuerdo de paz"
+        "atentado"
       ]
     },
     {
-      "id": "3bdc6bd63012",
-      "titulo": "Las disidencias no son las Farc (Opinión)",
+      "id": "458fdbb7cefc",
+      "titulo": "El Comité de DDHH de la ONU falla a favor del expresidente Rafael Correa y reclama su rehabilitación",
       "resumen": "",
-      "url": "https://www.elespectador.com/colombia-20/analisis/las-disidencias-no-son-las-farc-opinion/",
-      "fuente": "El Espectador",
-      "seccion": "Colombia+20",
+      "url": "https://www.infobae.com/america/agencias/2026/12/08/el-comite-de-ddhh-de-la-onu-falla-a-favor-del-expresidente-rafael-correa-y-reclama-su-rehabilitacion/",
+      "fuente": "Infobae",
+      "seccion": "Mundo (Argentina)",
+      "region": "internacional",
+      "fecha": "2026-12-08T21:45:37+00:00",
+      "temas": [
+        "Internacional"
+      ],
+      "palabras_clave": [
+        "ddhh"
+      ]
+    },
+    {
+      "id": "aa40012d0389",
+      "titulo": "Doce militares y policías permanecen secuestrados por el Eln y las disidencias de las Farc",
+      "resumen": "Mindefensa exigió la liberación inmediata de los uniformados, siete de los cuales permanecen en cautiverio desde 2025.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/doce-militares-y-policias-permanecen-secuestrados-por-el-eln-y-las-disidencias-de-las-farc-3607553",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
-      "fecha": "2026-12-07T23:56:44.420094+00:00",
+      "fecha": "2026-12-08T13:39:27+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -317,28 +221,12 @@
       "fuente": "El Tiempo",
       "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
-      "fecha": "2026-12-07T23:28:24+00:00",
+      "fecha": "2026-12-08T01:56:53+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "disidencias"
-      ]
-    },
-    {
-      "id": "d33073a33b21",
-      "titulo": "JEP imputa a Jaime Blanco Maya y revela la ruta de la plata que habría financiado a las AUC en el Cesar",
-      "resumen": "Entre los imputados están 20 personas que tienen un plazo para decidir si admiten o no su responsabilidad.",
-      "url": "https://www.eltiempo.com/justicia/jep-colombia/jep-imputa-a-jaime-blanco-maya-y-revela-la-ruta-de-la-plata-que-habria-financiado-a-las-auc-en-el-cesar-3607716",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-07T19:56:40+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "jep"
       ]
     },
     {
@@ -419,22 +307,6 @@
       ],
       "palabras_clave": [
         "explosivos"
-      ]
-    },
-    {
-      "id": "aa40012d0389",
-      "titulo": "Doce militares y policías permanecen secuestrados por el Eln y las disidencias de las Farc",
-      "resumen": "Mindefensa exigió la liberación inmediata de los uniformados, siete de los cuales permanecen en cautiverio desde 2025.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/doce-militares-y-policias-permanecen-secuestrados-por-el-eln-y-las-disidencias-de-las-farc-3607553",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-07T13:03:36+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "disidencias"
       ]
     },
     {
