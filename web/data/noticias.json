@@ -1,54 +1,22 @@
 {
-  "generado_en": "2026-12-11T03:42:42.984372+00:00",
-  "total_revisadas": 317,
-  "total_relevantes": 41,
+  "generado_en": "2026-12-12T03:36:01.449704+00:00",
+  "total_revisadas": 316,
+  "total_relevantes": 47,
   "noticias": [
     {
-      "id": "220786018e3e",
-      "titulo": "Putin sobre el fin de la guerra en Ucrania: Cuando tomemos Donetsk, pensaremos qué hacer después",
+      "id": "5b7e4106a9ba",
+      "titulo": "Otro ataque armado en Carrizal; asesinan a un hombre y hieren de gravedad a su hijo",
       "resumen": "",
-      "url": "https://elcomercio.pe/mundo/europa/putin-sobre-el-fin-de-la-guerra-en-ucrania-cuando-tomemos-donetsk-pensaremos-que-hacer-despues-rusia-noticia/",
-      "fuente": "El Comercio",
-      "seccion": "Mundo (Perú)",
+      "url": "https://oaxaca.eluniversal.com.mx/municipios/otro-ataque-armado-en-concepcion-carrizal-oaxaca-asesinan-a-un-hombre-y-dejan-herido-a-su-hijo/",
+      "fuente": "El Universal",
+      "seccion": "Mundo (México)",
       "region": "internacional",
-      "fecha": "2026-12-11T03:42:41.036776+00:00",
+      "fecha": "2026-12-12T03:35:58.928828+00:00",
       "temas": [
         "Internacional"
       ],
       "palabras_clave": [
-        "guerra en ucrania"
-      ]
-    },
-    {
-      "id": "ce3b90072a49",
-      "titulo": "“He sido demonizada”.Navi Pillay recibió el Nobel de la Paz: arremetió contra Trump y defendió su denuncia de genocidio en Gaza",
-      "resumen": "",
-      "url": "https://lanacion.com.ar/el-mundo/navi-pillay-recibio-el-nobel-de-la-paz-arremetio-contra-trump-y-defendio-su-denuncia-de-genocidio-en-nid10122026/",
-      "fuente": "La Nación",
-      "seccion": "El Mundo (Argentina)",
-      "region": "internacional",
-      "fecha": "2026-12-11T03:42:40.796500+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "genocidio"
-      ]
-    },
-    {
-      "id": "b50a841bcab9",
-      "titulo": "Hallan tres cuerpos en zona rural de Ábrego: investigan si corresponden a los uniformados secuestrados por el Eln",
-      "resumen": "",
-      "url": "https://laopinion.co/judicial/hallan-tres-cuerpos-en-zona-rural-de-abrego-investigan-si-corresponden-los-uniformados",
-      "fuente": "La Opinión",
-      "seccion": "Judicial",
-      "region": "nacional",
-      "fecha": "2026-12-11T03:42:39.116585+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "eln"
+        "ataque armado"
       ]
     },
     {
@@ -59,12 +27,44 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:39.116554+00:00",
+      "fecha": "2026-12-12T03:35:56.947147+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "ataque con dron"
+      ]
+    },
+    {
+      "id": "5f197c92fb62",
+      "titulo": "Dos presuntos integrantes del Eln fueron capturados en El Zulia con granadas y escopetas",
+      "resumen": "",
+      "url": "https://laopinion.co/judicial/dos-presuntos-integrantes-del-eln-fueron-capturados-en-el-zulia-con-granadas-y-escopetas",
+      "fuente": "La Opinión",
+      "seccion": "Judicial",
+      "region": "nacional",
+      "fecha": "2026-12-12T03:35:56.947121+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "eln"
+      ]
+    },
+    {
+      "id": "3665d2eb8de7",
+      "titulo": "Ataque armado contra la Policía en Los Patios dejó a un uniformado muerto y dos heridos",
+      "resumen": "",
+      "url": "https://laopinion.co/judicial/ataque-armado-contra-la-policia-en-los-patios-dejo-un-uniformado-muerto-y-dos-heridos",
+      "fuente": "La Opinión",
+      "seccion": "Judicial",
+      "region": "nacional",
+      "fecha": "2026-12-12T03:35:56.947075+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "ataque armado"
       ]
     },
     {
@@ -75,7 +75,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:34.427337+00:00",
+      "fecha": "2026-12-12T03:35:56.234302+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -91,7 +91,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:34.427320+00:00",
+      "fecha": "2026-12-12T03:35:56.234280+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -107,7 +107,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:34.427255+00:00",
+      "fecha": "2026-12-12T03:35:56.234180+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -123,7 +123,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:34.427222+00:00",
+      "fecha": "2026-12-12T03:35:56.234130+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -139,7 +139,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:34.427183+00:00",
+      "fecha": "2026-12-12T03:35:56.234079+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -157,7 +157,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:34.427134+00:00",
+      "fecha": "2026-12-12T03:35:56.234011+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -166,14 +166,30 @@
       ]
     },
     {
-      "id": "5694796be945",
-      "titulo": "Esta es la granada usada en intento de atentado contra el presidente Abelardo De La Espriella en Pasto",
+      "id": "7e304c756eea",
+      "titulo": "Responsabilizan a disidencias de las Farc: Gobernación del Caquetá se pronunció sobre atentado en El Paujil",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/esta-es-la-granada-usada-en-intento-de-atentado-contra-el-presidente-abelardo-de-la-espriella-en-pasto/202622/",
+      "url": "https://semana.com/nacion/articulo/responsabilizan-a-disidencias-de-las-farc-gobernacion-del-caqueta-se-pronuncio-sobre-atentado-en-el-paujil/202631/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:34.317408+00:00",
+      "fecha": "2026-12-12T03:35:55.896102+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "e6b007d94c4e",
+      "titulo": "“Los civiles son los más afectados”: fuerte rechazo de la Federación Nacional de Departamentos al atentado terrorista en El Paujil",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/los-civiles-son-los-mas-afectados-fuerte-rechazo-de-la-federacion-nacional-de-departamentos-al-atentado-terrorista-en-el-paujil/202639/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-12T03:35:55.896085+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -182,14 +198,80 @@
       ]
     },
     {
-      "id": "91dfba3c2f52",
-      "titulo": "Primeras cuatro personas capturadas por el atentado contra el presidente Abelardo De La Espriella",
+      "id": "b6c26d147d75",
+      "titulo": "Ejército y Policía hallan gigantesco depósito de explosivos en Cundinamarca: estarían destinados a minería ilegal",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/primeras-cuatro-personas-capturadas-por-el-atentado-contra-el-presidente-abelardo-de-la-espriella/202656/",
+      "url": "https://semana.com/nacion/articulo/ejercito-y-policia-hallan-gigantesco-deposito-de-explosivos-en-cundinamarca-estarian-destinados-a-mineria-ilegal/202641/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:34.317322+00:00",
+      "fecha": "2026-12-12T03:35:55.896051+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "explosivos"
+      ]
+    },
+    {
+      "id": "adbfed31bbd9",
+      "titulo": "Reapareció alias Silvana Guerrero, comandante del ELN, pese a las especulaciones de su muerte",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/reaparecio-alias-silvana-guerrero-comandante-del-eln-pese-a-las-especulaciones-de-su-muerte/202608/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-12T03:35:55.896015+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "eln"
+      ]
+    },
+    {
+      "id": "dcf20ed4d214",
+      "titulo": "La JEP ordenó un día de arresto para la Ministra de Minas por no asistir a audiencia sobre desaparición forzada",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/la-jep-ordeno-un-dia-de-arresto-para-la-ministra-de-minas-por-no-asistir-a-audiencia-sobre-desaparicion-forzada/202627/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-12T03:35:55.895979+00:00",
+      "temas": [
+        "Conflicto armado",
+        "DDHH"
+      ],
+      "palabras_clave": [
+        "desaparicion forzada",
+        "jep"
+      ]
+    },
+    {
+      "id": "3ac09d4a3da4",
+      "titulo": "Atentado contra policías en una estación de servicio de Los Patios, Norte de Santander, deja un uniformado muerto",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/atentado-contra-policias-en-una-estacion-de-servicio-en-los-patios-norte-de-santander/202621/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-12T03:35:55.895898+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "bc5fdd65512e",
+      "titulo": "Gobernador del Caquetá atribuye atentado en El Paujil a alias Yeison Díaz y ofrece una millonaria recompensa por su cabeza",
+      "resumen": "",
+      "url": "https://semana.com/nacion/florencia/articulo/gobernador-del-caqueta-atribuye-atentado-en-el-paujil-a-alias-yeison-diaz-y-ofrece-una-millonaria-recompensa-por-su-cabeza/202632/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-12T03:35:55.895843+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -205,7 +287,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:33.777266+00:00",
+      "fecha": "2026-12-12T03:35:55.687115+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -221,7 +303,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:33.777263+00:00",
+      "fecha": "2026-12-12T03:35:55.687112+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -237,7 +319,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:33.777260+00:00",
+      "fecha": "2026-12-12T03:35:55.687109+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -253,7 +335,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:33.777246+00:00",
+      "fecha": "2026-12-12T03:35:55.687092+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -269,7 +351,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:33.777243+00:00",
+      "fecha": "2026-12-12T03:35:55.687089+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -285,7 +367,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:33.777235+00:00",
+      "fecha": "2026-12-12T03:35:55.687081+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -301,7 +383,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:33.777227+00:00",
+      "fecha": "2026-12-12T03:35:55.687074+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -317,7 +399,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:33.777178+00:00",
+      "fecha": "2026-12-12T03:35:55.687016+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -333,7 +415,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:33.777168+00:00",
+      "fecha": "2026-12-12T03:35:55.687004+00:00",
       "temas": [
         "DDHH"
       ],
@@ -349,7 +431,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-11T03:42:33.777139+00:00",
+      "fecha": "2026-12-12T03:35:55.686977+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -360,35 +442,147 @@
       ]
     },
     {
-      "id": "f9c6441595b6",
-      "titulo": "El primer ministro haitiano prometió recuperar Carrefour con apoyo de tropas salvadoreñas: “Las pandillas no pegarán ojo”",
-      "resumen": "La intervención en Carrefour ocurre en medio de una crisis humanitaria que obligó a residentes a trasladarse a Delmas, Tabarre y Pétion-Ville, barrios del área metropolitana de Puerto Príncipe fuera del control directo de las bandas",
-      "url": "https://www.infobae.com/el-salvador/2026/12/11/el-primer-ministro-haitiano-prometio-recuperar-carrefour-con-apoyo-de-tropas-salvadorenas-las-pandillas-no-pegaran-ojo/",
-      "fuente": "Infobae",
-      "seccion": "Mundo (Argentina)",
-      "region": "internacional",
-      "fecha": "2026-12-11T03:24:07+00:00",
+      "id": "95bef0c88ffb",
+      "titulo": "JEP impuso un día de arresto a la ministra de Minas, María Noemí Arboleda, por incumplir la orden de asistir personalmente a una audiencia",
+      "resumen": "La cartera alegó una confusión interna, pero el tribunal concluyó que fue advertida varias veces, antes de la diligencia y durante su desarrollo.",
+      "url": "https://www.eltiempo.com/justicia/jep-colombia/jep-impuso-un-dia-de-arresto-a-la-ministra-de-minas-maria-noemi-arboleda-por-incumplir-la-orden-de-asistir-personalmente-a-una-audiencia-3608816",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-12T00:45:04+00:00",
       "temas": [
-        "Internacional"
+        "Conflicto armado"
       ],
       "palabras_clave": [
-        "crisis humanitaria"
+        "jep"
       ]
     },
     {
-      "id": "868b941e6add",
-      "titulo": "Senador estadounidense denuncia una ofensiva contra Arévalo en Guatemala: corrupción, asesinatos y vínculos de funcionarios",
-      "resumen": "Un legislador demócrata de Vermont incorporó al Registro del Congreso de Estados Unidos una declaración que señala a sectores judiciales, militares y empresariales guatemaltecos. Más de 2.600 ataques contra defensores de derechos humanos y una serie de crímenes recientes están en el centro de su denuncia.",
-      "url": "https://www.infobae.com/guatemala/2026/12/11/senador-estadounidense-denuncia-una-ofensiva-contra-arevalo-en-guatemala-corrupcion-asesinatos-y-vinculos-de-funcionarios/",
-      "fuente": "Infobae",
-      "seccion": "Mundo (Argentina)",
+      "id": "cc1c37932966",
+      "titulo": "Alias Silvana Guerrero, del Eln, reapareció en un video y culpó a disidencias del ataque contra civiles en El Tarra, Norte de Santander",
+      "resumen": "Fue su primera aparición desde el bombardeo del 30 de octubre en Apure, Venezuela, tras el cual circularon versiones sobre su muerte.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/alias-silvana-guerrero-del-eln-reaparecio-en-un-video-con-acusaciones-sobre-el-ataque-contra-la-poblacion-civil-en-el-tarra-norte-de-santander-3608745",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-11T23:15:11+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "dcf4ae69c20a",
+      "titulo": "Lina Garrido y Felipe Harman se cruzan en X por el convenio entre la ANT y el Fondo de Reparación: La directora lo trató de ‘bandido’",
+      "resumen": "La directora de la ANT señaló a Harman de dejar deudas por más de $1 billón. El exdirector anunció denuncias por \"devolver\" bienes de paramilitares.",
+      "url": "https://www.eltiempo.com/justicia/investigacion/lina-garrido-y-felipe-harman-se-cruzan-en-x-por-el-convenio-entre-la-ant-y-el-fondo-de-reparacion-la-directora-lo-trato-de-bandido-3608730",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-11T19:35:36+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "paramilitares"
+      ]
+    },
+    {
+      "id": "bd6eb434a75f",
+      "titulo": "Habló familiar de las dos víctimas mortales del fallido atentado con dron contra el presidente Abelardo De La Espriella en Pasto",
+      "resumen": "Álvaro Riascos lamentó la situación y aseguró que su tío se encontraba en estado crítico. Después se conoció su muerte.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/hablo-familiar-de-las-victimas-tras-fallido-atentado-terrorista-contra-el-presidente-abelardo-de-la-espriella-en-pasto-muy-grave-de-salud-3608588",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-11T17:48:14+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "ca9bfa47a812",
+      "titulo": "Fiscalía verifica si los 4 capturados en Pasto tienen relación con el atentado contra el presidente De La Espriella",
+      "resumen": "El ente acusador adelantará las judicializaciones en Nariño luego de que la Policía ejecutó las detenciones. Corrobora la información recopilada.",
+      "url": "https://www.eltiempo.com/justicia/delitos/fiscalia-verifica-si-los-4-capturados-en-pasto-tienen-relacion-con-el-atentado-contra-el-presidente-de-la-espriella-3608690",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-11T17:17:38+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "4d099d065594",
+      "titulo": "Buscan a los responsables del atentado con motobomba en El Paujil, Caquetá, que dejó un policía herido",
+      "resumen": "El ataque habría sido perpetrado contra una estación de Policía.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/atentado-con-motobomba-en-el-paujil-caqueta-deja-un-policia-herido-3608671",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-11T16:23:05+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "9ad04e7cfda8",
+      "titulo": "El informe que revela el silencioso dominio de los grupos armados sobre las comunidades en Colombia",
+      "resumen": "Organizaciones ilegales han desarrollado mecanismos de control social y político que no siempre se reflejan en violencia, dice la FIP.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/el-informe-que-revela-el-silencioso-dominio-de-los-grupos-armados-sobre-las-comunidades-en-colombia-3608603",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-11T13:47:56+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "grupos armados"
+      ]
+    },
+    {
+      "id": "ee3bcac22f83",
+      "titulo": "Alias Mayk, el cabecilla del ‘clan del Golfo’ contra quien iba el bombardeo registrado en Antioquia: la acción dejó 20 muertos",
+      "resumen": "Los organismos de inteligencia militar lo relacionan con el asesinato de cuatro integrantes de las Fuerzas Especiales del Ejército en 2024.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/alias-mayk-el-cabecilla-del-clan-del-golfo-contra-quien-iba-el-bombardeo-registrado-en-antioquia-la-accion-dejo-20-muertos-3608580",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-11T13:13:28+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "clan del golfo"
+      ]
+    },
+    {
+      "id": "09e7627732d2",
+      "titulo": "Del adiós al \"carnicero\" a la esperanza: así recibe Oriente Próximo al nuevo primer ministro israelí",
+      "resumen": "Irán celebra la caída de Netanyahu como una victoria propia, los palestinos exigen que se cumpla el alto el fuego mientras los gobiernos del Golfo muestran cautela Leer",
+      "url": "https://www.elmundo.es/internacional/2026/12/11/6b1bc52721efa07f2d8b4585.html",
+      "fuente": "El Mundo",
+      "seccion": "Internacional (España)",
       "region": "internacional",
-      "fecha": "2026-12-11T03:20:16+00:00",
+      "fecha": "2026-12-11T09:58:32+00:00",
       "temas": [
         "Internacional"
       ],
       "palabras_clave": [
-        "derechos humanos"
+        "alto el fuego"
       ]
     },
     {
@@ -405,22 +599,6 @@
       ],
       "palabras_clave": [
         "clan del golfo"
-      ]
-    },
-    {
-      "id": "6db7e5bdfa82",
-      "titulo": "Gregorio Eljach presentó la estrategia de la Procuraduría para prevenir el reclutamiento forzado de menores de edad",
-      "resumen": "El ente de control inauguró 'Procura Mi Libertad', plan que incluirá funciones preventivas, disciplinarias y de intervención judicial.",
-      "url": "https://www.eltiempo.com/justicia/investigacion/gregorio-eljach-presento-la-estrategia-de-la-procuraduria-para-prevenir-el-reclutamiento-forzado-de-menores-de-edad-3608487",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-11T00:17:41+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "reclutamiento forzado"
       ]
     },
     {
@@ -464,86 +642,6 @@
       "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
       "fecha": "2026-12-10T20:54:30+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "75e1a3144f00",
-      "titulo": "Presidente Abelardo De La Espriella anuncia recompensa de $2.000 millones por ‘Caregato’, señalado autor del atentado en su contra en Pasto",
-      "resumen": "El mandatario anunció que comenzará a divulgar diariamente los perfiles de los criminales más buscados del país.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/ofrecen-hasta-2-000-millones-por-alias-caregato-senalado-de-atentado-contra-el-presidente-abelardo-de-la-esprella-en-pasto-3608424",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-10T18:50:25+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "f8d386e44486",
-      "titulo": "Capturan a alias Chimbo de Oro, señalado cabecilla financiero del ‘clan del Golfo’ en el Magdalena Medio",
-      "resumen": "Según información de inteligencia militar, el detenido llevaría más de cinco años en esa organización.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/capturan-a-alias-chimbo-de-oro-senalado-cabecilla-financiero-del-clan-del-golfo-en-el-magdalena-medio-3608412",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-10T16:55:46+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "clan del golfo"
-      ]
-    },
-    {
-      "id": "986a9bc908da",
-      "titulo": "¿Hubo fallas en los protocolos de la seguridad presidencial en Pasto? Las dudas que deja el atentado que iba contra Abelardo De La Espriella",
-      "resumen": "Expertos en seguridad y oficiales en retiro consultados advierten falencias en la inteligencia estratégica del Estado.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/hubo-fallas-en-los-protocolos-de-la-seguridad-presidencial-en-pasto-las-dudas-que-deja-el-atentado-que-iba-contra-abelardo-de-la-espriella-3608373",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-10T16:16:43+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "9501b8505acb",
-      "titulo": "¿Quién es alias Caregato, el jefe disidente que figura en las investigaciones por el atentado contra el presidente Abelardo De La Espriella?",
-      "resumen": "En enero de 2026 habría asumido el mando del Frente Franco Benavides en Nariño, de las disidencias de ' Iván Mordisco. Este es su perfil.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/quien-es-alias-caregato-el-jefe-disidente-que-figura-en-las-investigaciones-por-el-atentado-contra-el-presidente-abelardo-de-la-espriella-3608307",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-10T13:24:52+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "disidencias"
-      ]
-    },
-    {
-      "id": "82ee3e364ba1",
-      "titulo": "Este es el hombre que está en la mira por el atentado con dron contra el presidente Abelardo De La Espriella en Pasto",
-      "resumen": "La capital de Nariño amanece con Policía Militar en las calles y puestos de control en sus entradas.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/este-es-el-hombre-que-esta-en-la-mira-por-el-atentado-con-dron-contra-el-presidente-abelardo-de-la-espriella-en-pasto-3608200",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-10T12:47:50+00:00",
       "temas": [
         "Conflicto armado"
       ],
