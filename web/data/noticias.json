@@ -1,24 +1,8 @@
 {
-  "generado_en": "2026-12-12T03:36:01.449704+00:00",
-  "total_revisadas": 316,
-  "total_relevantes": 47,
+  "generado_en": "2026-12-13T02:10:42.157237+00:00",
+  "total_revisadas": 319,
+  "total_relevantes": 46,
   "noticias": [
-    {
-      "id": "5b7e4106a9ba",
-      "titulo": "Otro ataque armado en Carrizal; asesinan a un hombre y hieren de gravedad a su hijo",
-      "resumen": "",
-      "url": "https://oaxaca.eluniversal.com.mx/municipios/otro-ataque-armado-en-concepcion-carrizal-oaxaca-asesinan-a-un-hombre-y-dejan-herido-a-su-hijo/",
-      "fuente": "El Universal",
-      "seccion": "Mundo (México)",
-      "region": "internacional",
-      "fecha": "2026-12-12T03:35:58.928828+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "ataque armado"
-      ]
-    },
     {
       "id": "0ab3c112260a",
       "titulo": "¡La muerte cayó del cielo! Un ataque con dron acabó con la vida de Crisanta en Sardinata",
@@ -27,7 +11,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:56.947147+00:00",
+      "fecha": "2026-12-13T02:10:37.293767+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -43,7 +27,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:56.947121+00:00",
+      "fecha": "2026-12-13T02:10:37.293738+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -52,46 +36,14 @@
       ]
     },
     {
-      "id": "3665d2eb8de7",
-      "titulo": "Ataque armado contra la Policía en Los Patios dejó a un uniformado muerto y dos heridos",
+      "id": "90fc6f5ea811",
+      "titulo": "De la Espriella ofreció millonaria recompensa por cabecilla del Clan del Golfo: es el mismo que había liderado mesa de diálogos en la era Petro",
       "resumen": "",
-      "url": "https://laopinion.co/judicial/ataque-armado-contra-la-policia-en-los-patios-dejo-un-uniformado-muerto-y-dos-heridos",
-      "fuente": "La Opinión",
-      "seccion": "Judicial",
-      "region": "nacional",
-      "fecha": "2026-12-12T03:35:56.947075+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "ataque armado"
-      ]
-    },
-    {
-      "id": "bd05fb494800",
-      "titulo": "Frontera entre Colombia y Venezuela, la ruta de desaparición de jóvenes reclutados por el ELN",
-      "resumen": "",
-      "url": "https://elcolombiano.com/colombia/frontera-colombia-venezuela-ruta-desaparicion-jovenes-reclutados-eln-NH44611639",
+      "url": "https://elcolombiano.com/colombia/gobierno-abelardo-de-la-espriella-recompensa-cabecilla-clan-del-golfo-NH44706847",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:56.234302+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "eln"
-      ]
-    },
-    {
-      "id": "7371e21dff15",
-      "titulo": "Unos 12 integrantes del Clan del Golfo habrían sido abatidos en bombardeo en Antioquia, confirma gobernador Rendón",
-      "resumen": "",
-      "url": "https://elcolombiano.com/antioquia/bombardeo-clan-del-golfo-ituango-valdivia-alias-macho-viejo-GH44613005",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-12T03:35:56.234280+00:00",
+      "fecha": "2026-12-13T02:10:36.649714+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -100,64 +52,14 @@
       ]
     },
     {
-      "id": "26463239a685",
-      "titulo": "Video | Ataques con drones explosivos dejaron al menos tres muertos y 15 heridos en El Tarra, Norte de Santander",
+      "id": "80517b9f5276",
+      "titulo": "“No han dicho nada, ¿por qué será?”: De la Espriella cuestionó a Petro e Iván Cepeda por su silencio tras el atentado en Pasto",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/ataques-drones-explosivos-dejan-cuatro-muertos-diez-heridos-el-tarra-norte-santander-OD44652185",
+      "url": "https://elcolombiano.com/colombia/de-la-espriella-cuestiono-petro-ivan-cepeda-silencio-atentado-pasto-CG44711627",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:56.234180+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "explosivos"
-      ]
-    },
-    {
-      "id": "2cf35fab41eb",
-      "titulo": "Los tres golpes a las disidencias de las Farc y al Clan del Golfo en Antioquia en un mes",
-      "resumen": "",
-      "url": "https://elcolombiano.com/antioquia/tres-golpes-a-disidencias-y-clan-del-golfo-en-antioquia-en-un-mes-AD44656107",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-12T03:35:56.234130+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "clan del golfo"
-      ]
-    },
-    {
-      "id": "cee5dae7ff2a",
-      "titulo": "Más de $10.737 millones en indemnizaciones recibieron 1.006 víctimas del conflicto armado en Antioquia",
-      "resumen": "",
-      "url": "https://elcolombiano.com/antioquia/indemnizaciones-victimas-del-conflicto-armado-antioquia-presidencia-AD44657117",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-12T03:35:56.234079+00:00",
-      "temas": [
-        "Conflicto armado",
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "conflicto armado",
-        "victimas del conflicto"
-      ]
-    },
-    {
-      "id": "335c2c58b8dc",
-      "titulo": "Atentado contra De la Espriella agitó el orden público en el país y provocó reacción del Gobierno de EE. UU.",
-      "resumen": "",
-      "url": "https://elcolombiano.com/colombia/ivan-mordisco-responsable-atentado-contra-abelardo-pasto-IA44661797",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-12T03:35:56.234011+00:00",
+      "fecha": "2026-12-13T02:10:36.649691+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -166,30 +68,30 @@
       ]
     },
     {
-      "id": "7e304c756eea",
-      "titulo": "Responsabilizan a disidencias de las Farc: Gobernación del Caquetá se pronunció sobre atentado en El Paujil",
+      "id": "99042ac1e4ce",
+      "titulo": "Masacre en Valle del Lili, Cali: tres personas fueron encontradas muertas dentro de una camioneta",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/responsabilizan-a-disidencias-de-las-farc-gobernacion-del-caqueta-se-pronuncio-sobre-atentado-en-el-paujil/202631/",
-      "fuente": "Semana",
-      "seccion": "Nación",
+      "url": "https://elcolombiano.com/colombia/masacre-valle-del-lili-cali-tres-muertos-dentro-camioneta-que-paso-KG44715942",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.896102+00:00",
+      "fecha": "2026-12-13T02:10:36.649666+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "disidencias"
+        "masacre"
       ]
     },
     {
-      "id": "e6b007d94c4e",
-      "titulo": "“Los civiles son los más afectados”: fuerte rechazo de la Federación Nacional de Departamentos al atentado terrorista en El Paujil",
+      "id": "479425fee353",
+      "titulo": "Atentado en El Paujil, Caquetá: explosión de motobomba dejó varias casas y carros destrozados",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/los-civiles-son-los-mas-afectados-fuerte-rechazo-de-la-federacion-nacional-de-departamentos-al-atentado-terrorista-en-el-paujil/202639/",
-      "fuente": "Semana",
-      "seccion": "Nación",
+      "url": "https://elcolombiano.com/colombia/atentado-caqueta-el-paujil-motobomba-disidencias-farc-DG44719930",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.896085+00:00",
+      "fecha": "2026-12-13T02:10:36.649641+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -198,46 +100,46 @@
       ]
     },
     {
-      "id": "b6c26d147d75",
-      "titulo": "Ejército y Policía hallan gigantesco depósito de explosivos en Cundinamarca: estarían destinados a minería ilegal",
+      "id": "4589383a37ce",
+      "titulo": "Dolor por hallazgo sin vida de docente pensionado tras 42 días de secuestro en Cauca",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/ejercito-y-policia-hallan-gigantesco-deposito-de-explosivos-en-cundinamarca-estarian-destinados-a-mineria-ilegal/202641/",
-      "fuente": "Semana",
-      "seccion": "Nación",
+      "url": "https://elcolombiano.com/colombia/jhon-jairo-guerrero-muerte-docente-secuestrado-42-dias-cauca-NF44725954",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.896051+00:00",
+      "fecha": "2026-12-13T02:10:36.649568+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "explosivos"
+        "secuestro"
       ]
     },
     {
-      "id": "adbfed31bbd9",
-      "titulo": "Reapareció alias Silvana Guerrero, comandante del ELN, pese a las especulaciones de su muerte",
+      "id": "52dcb0259623",
+      "titulo": "El lobista de Petro que mandaba en la Casa de Nariño y tenía relación con paramilitares",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/reaparecio-alias-silvana-guerrero-comandante-del-eln-pese-a-las-especulaciones-de-su-muerte/202608/",
-      "fuente": "Semana",
-      "seccion": "Nación",
+      "url": "https://elcolombiano.com/multimedia/videos/el-lobista-de-petro-que-mandaba-en-la-casa-de-narino-y-tenia-relacion-con-paramilitares-EE44738185",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.896015+00:00",
+      "fecha": "2026-12-13T02:10:36.649517+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "eln"
+        "paramilitares"
       ]
     },
     {
-      "id": "dcf20ed4d214",
-      "titulo": "La JEP ordenó un día de arresto para la Ministra de Minas por no asistir a audiencia sobre desaparición forzada",
+      "id": "44225b6e6bc2",
+      "titulo": "JEP ordenó un día de arresto contra la MinMinas, María Noemí Arboleda, por faltar a audiencia de desaparición forzada",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/la-jep-ordeno-un-dia-de-arresto-para-la-ministra-de-minas-por-no-asistir-a-audiencia-sobre-desaparicion-forzada/202627/",
-      "fuente": "Semana",
-      "seccion": "Nación",
+      "url": "https://elcolombiano.com/colombia/jep-ordena-un-dia-arresto-minminas-maria-noemi-arboleda-faltar-audiencia-desaparicion-forzada-ID44741191",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.895979+00:00",
+      "fecha": "2026-12-13T02:10:36.649465+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -248,14 +150,14 @@
       ]
     },
     {
-      "id": "3ac09d4a3da4",
-      "titulo": "Atentado contra policías en una estación de servicio de Los Patios, Norte de Santander, deja un uniformado muerto",
+      "id": "5e615b622042",
+      "titulo": "Nuevo atentado contra policías en Los Patios, Norte de Santander, deja un uniformado muerto y otro en estado crítico",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/atentado-contra-policias-en-una-estacion-de-servicio-en-los-patios-norte-de-santander/202621/",
-      "fuente": "Semana",
-      "seccion": "Nación",
+      "url": "https://elcolombiano.com/colombia/atentado-contra-policias-los-patios-norte-de-santander-ED44743575",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.895898+00:00",
+      "fecha": "2026-12-13T02:10:36.649419+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -264,14 +166,62 @@
       ]
     },
     {
-      "id": "bc5fdd65512e",
-      "titulo": "Gobernador del Caquetá atribuye atentado en El Paujil a alias Yeison Díaz y ofrece una millonaria recompensa por su cabeza",
+      "id": "f3e508d52456",
+      "titulo": "Atentado con explosivos sacudió a Campoalegre, Huila: detonación afectó sede de empresa de servicios públicos",
       "resumen": "",
-      "url": "https://semana.com/nacion/florencia/articulo/gobernador-del-caqueta-atribuye-atentado-en-el-paujil-a-alias-yeison-diaz-y-ofrece-una-millonaria-recompensa-por-su-cabeza/202632/",
+      "url": "https://semana.com/nacion/articulo/atentado-con-explosivos-sacudio-a-campoalegre-huila-detonacion-afecto-sede-de-empresa-de-servicios-publicos/202608/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.895843+00:00",
+      "fecha": "2026-12-13T02:10:36.442976+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "2c3df15cff2c",
+      "titulo": "Alerta por fenómeno de El Niño: Defensoría del Pueblo advierte riesgos en el suministro de energía y agua potable hasta 2027",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/alerta-por-fenomeno-de-el-nino-defensoria-del-pueblo-advierte-riesgos-en-el-suministro-de-energia-y-agua-potable-hasta-2027/202623/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-13T02:10:36.442947+00:00",
+      "temas": [
+        "DDHH"
+      ],
+      "palabras_clave": [
+        "defensoria del pueblo"
+      ]
+    },
+    {
+      "id": "a758efcff407",
+      "titulo": "Denuncian presuntas irregularidades y fallas de seguridad en el Sistema de Información de Derechos Humanos del MinDefensa",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/denuncian-presuntas-irregularidades-y-fallas-de-seguridad-en-el-sistema-de-informacion-de-derechos-humanos-del-mindefensa/202611/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-13T02:10:36.442937+00:00",
+      "temas": [
+        "DDHH"
+      ],
+      "palabras_clave": [
+        "derechos humanos"
+      ]
+    },
+    {
+      "id": "dcfc02bd429a",
+      "titulo": "A prisión los cuatro implicados en atentado contra Abelardo De La Espriella en Pasto: estos eran sus roles",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/a-prision-los-cuatro-implicados-en-atentado-contra-abelardo-de-la-espriella-en-pasto-estos-eran-sus-roles/202652/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-13T02:10:36.442751+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -287,7 +237,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.687115+00:00",
+      "fecha": "2026-12-13T02:10:36.060873+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -303,7 +253,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.687112+00:00",
+      "fecha": "2026-12-13T02:10:36.060869+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -319,7 +269,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.687109+00:00",
+      "fecha": "2026-12-13T02:10:36.060865+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -335,7 +285,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.687092+00:00",
+      "fecha": "2026-12-13T02:10:36.060845+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -351,7 +301,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.687089+00:00",
+      "fecha": "2026-12-13T02:10:36.060841+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -367,7 +317,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.687081+00:00",
+      "fecha": "2026-12-13T02:10:36.060831+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -383,7 +333,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.687074+00:00",
+      "fecha": "2026-12-13T02:10:36.060821+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -399,7 +349,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.687016+00:00",
+      "fecha": "2026-12-13T02:10:36.060753+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -415,7 +365,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.687004+00:00",
+      "fecha": "2026-12-13T02:10:36.060741+00:00",
       "temas": [
         "DDHH"
       ],
@@ -431,7 +381,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-12T03:35:55.686977+00:00",
+      "fecha": "2026-12-13T02:10:36.060709+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -439,6 +389,86 @@
       "palabras_clave": [
         "falsos positivos",
         "jep"
+      ]
+    },
+    {
+      "id": "58c91f8a230a",
+      "titulo": "La violencia en el Catatumbo frenó la gestión de la Defensoría del Pueblo: la entidad advirtió riesgos de seguridad",
+      "resumen": "La entidad informó que fue necesario suspender las actividades en Ocaña y Cúcuta por el riesgo para sus funcionarios por los enfrentamientos de la fuerza pública y los grupos armados",
+      "url": "https://www.infobae.com/colombia/2026/12/13/la-violencia-en-el-catatumbo-freno-la-gestion-de-la-defensoria-del-pueblo-la-entidad-advirtio-riesgos-de-seguridad/",
+      "fuente": "Infobae",
+      "seccion": "Mundo (Argentina)",
+      "region": "internacional",
+      "fecha": "2026-12-13T01:51:10+00:00",
+      "temas": [
+        "Internacional"
+      ],
+      "palabras_clave": [
+        "grupos armados"
+      ]
+    },
+    {
+      "id": "165e110424cd",
+      "titulo": "Envían a la cárcel a cuatro personas por atentado con dron en Pasto que dejó dos adultos mayores muertos durante visita de Abelardo De La Espriella",
+      "resumen": "La Fiscalía imputó a los cuatro procesados delitos como homicidio agravado, terrorismo, concierto para delinquir y porte de explosivos.",
+      "url": "https://www.eltiempo.com/justicia/delitos/envian-a-la-carcel-a-cuatro-personas-por-atentado-con-dron-en-pasto-que-dejo-dos-adultos-mayores-muertos-durante-visita-de-abelardo-de-la-espriella-3608970",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-13T01:42:00+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "479c1264c5a7",
+      "titulo": "'Es un grave gesto de persecución política': ministro del Interior, Alejandro Ordóñez, cuestionó arresto impuesto por la JEP a la ministra de Minas",
+      "resumen": "El funcionario calificó de arbitraria la sanción contra María Noemí Arboleda y aseguró que afecta la estabilidad institucional.",
+      "url": "https://www.eltiempo.com/justicia/jep-colombia/es-un-grave-gesto-de-persecucion-politica-ministro-del-interior-alejandro-ordonez-cuestiono-arresto-impuesto-por-la-jep-a-ministra-de-minas-3608890",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-12T19:24:28+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "jep"
+      ]
+    },
+    {
+      "id": "abc3461c3677",
+      "titulo": "Ministerio de Defensa denuncia presuntas irregularidades en el manejo del sistema de información de derechos humanos durante anterior administración",
+      "resumen": "La cartera alertó sobre infraestructura usada sin respaldo jurídico y acceso reservado por personas ajenas; adoptó controles inmediatos preventivos.",
+      "url": "https://www.eltiempo.com/justicia/investigacion/ministerio-de-defensa-denuncia-presuntas-irregularidades-en-el-manejo-del-sistema-de-informacion-de-derechos-humanos-durante-anterior-administracion-3608867",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-12T19:22:42+00:00",
+      "temas": [
+        "DDHH"
+      ],
+      "palabras_clave": [
+        "derechos humanos"
+      ]
+    },
+    {
+      "id": "e96007e2c0e8",
+      "titulo": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.800 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
+      "resumen": "La Fiscalía contra el Crimen Organizado asume la investigación de las detonaciones en Prva Iskra. Entre los muertos hay un bombero, y la onda expansiva ha destruido el centro de la localidad de Baric, a 30 kilómetros de Belgrado Leer",
+      "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
+      "fuente": "El Mundo",
+      "seccion": "Internacional (España)",
+      "region": "internacional",
+      "fecha": "2026-12-12T16:23:56+00:00",
+      "temas": [
+        "Internacional"
+      ],
+      "palabras_clave": [
+        "guerra de ucrania"
       ]
     },
     {
@@ -474,22 +504,6 @@
       ]
     },
     {
-      "id": "dcf4ae69c20a",
-      "titulo": "Lina Garrido y Felipe Harman se cruzan en X por el convenio entre la ANT y el Fondo de Reparación: La directora lo trató de ‘bandido’",
-      "resumen": "La directora de la ANT señaló a Harman de dejar deudas por más de $1 billón. El exdirector anunció denuncias por \"devolver\" bienes de paramilitares.",
-      "url": "https://www.eltiempo.com/justicia/investigacion/lina-garrido-y-felipe-harman-se-cruzan-en-x-por-el-convenio-entre-la-ant-y-el-fondo-de-reparacion-la-directora-lo-trato-de-bandido-3608730",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-11T19:35:36+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "paramilitares"
-      ]
-    },
-    {
       "id": "bd6eb434a75f",
       "titulo": "Habló familiar de las dos víctimas mortales del fallido atentado con dron contra el presidente Abelardo De La Espriella en Pasto",
       "resumen": "Álvaro Riascos lamentó la situación y aseguró que su tío se encontraba en estado crítico. Después se conoció su muerte.",
@@ -498,22 +512,6 @@
       "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
       "fecha": "2026-12-11T17:48:14+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "ca9bfa47a812",
-      "titulo": "Fiscalía verifica si los 4 capturados en Pasto tienen relación con el atentado contra el presidente De La Espriella",
-      "resumen": "El ente acusador adelantará las judicializaciones en Nariño luego de que la Policía ejecutó las detenciones. Corrobora la información recopilada.",
-      "url": "https://www.eltiempo.com/justicia/delitos/fiscalia-verifica-si-los-4-capturados-en-pasto-tienen-relacion-con-el-atentado-contra-el-presidente-de-la-espriella-3608690",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-11T17:17:38+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -626,22 +624,6 @@
       "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
       "fecha": "2026-12-10T21:31:47+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "2539117a309f",
-      "titulo": "Atención: capturan a presuntos responsables del atentado contra el presidente Abelardo De La Espriella en Pasto, Nariño",
-      "resumen": "Durante el procedimiento, las autoridades también habrían incautado material de guerra y elementos logísticos usados para el atentado.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/atencion-capturan-a-presuntos-responsables-del-atentado-contra-el-presidente-abelardo-de-la-espriella-en-pasto-narino-3608463",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-10T20:54:30+00:00",
       "temas": [
         "Conflicto armado"
       ],
