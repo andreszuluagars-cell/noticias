@@ -1,6 +1,16 @@
 {
   "informes": [
     {
+      "id": "2026-12-15",
+      "titulo": "Informe semanal — Mercenarismo (2026-12-08 a 2026-12-15)",
+      "tipo": "semanal",
+      "desde": "2026-12-08",
+      "hasta": "2026-12-15",
+      "generado_en": "2026-12-15T09:06:44.675540+00:00",
+      "total": 0,
+      "archivo": "informe-2026-12-15.json"
+    },
+    {
       "id": "2026-12-08",
       "titulo": "Informe semanal — Mercenarismo (2026-12-01 a 2026-12-08)",
       "tipo": "semanal",
