@@ -1,22 +1,38 @@
 {
-  "generado_en": "2026-12-14T02:06:08.111739+00:00",
-  "total_revisadas": 318,
-  "total_relevantes": 47,
+  "generado_en": "2026-12-15T07:51:41.723480+00:00",
+  "total_revisadas": 313,
+  "total_relevantes": 52,
   "noticias": [
     {
-      "id": "5f197c92fb62",
-      "titulo": "Dos presuntos integrantes del Eln fueron capturados en El Zulia con granadas y escopetas",
+      "id": "752a3c267d01",
+      "titulo": "Reino Unido urge a Putin a poner “ahora” fin a la guerra en Ucrania, en el inicio del G20",
       "resumen": "",
-      "url": "https://laopinion.co/judicial/dos-presuntos-integrantes-del-eln-fueron-capturados-en-el-zulia-con-granadas-y-escopetas",
-      "fuente": "La Opinión",
-      "seccion": "Judicial",
-      "region": "nacional",
-      "fecha": "2026-12-14T02:06:03.151302+00:00",
+      "url": "https://elcomercio.pe/mundo/eeuu/reino-unido-urge-a-vladimir-putin-a-poner-ahora-fin-a-la-guerra-en-ucrania-en-el-inicio-del-g20-andy-burnham-volodymyr-zelenky-ultimas-noticia/",
+      "fuente": "El Comercio",
+      "seccion": "Mundo (Perú)",
+      "region": "internacional",
+      "fecha": "2026-12-15T07:51:39.595739+00:00",
       "temas": [
-        "Conflicto armado"
+        "Internacional"
       ],
       "palabras_clave": [
-        "eln"
+        "guerra en ucrania"
+      ]
+    },
+    {
+      "id": "e33432b233f2",
+      "titulo": "Zelensky garantizará cumplimiento de alto el fuego y pide aprovecharlo para hablar de paz",
+      "resumen": "",
+      "url": "https://elcomercio.pe/mundo/europa/guerra-rusia-ucrania-volodymyr-zelensky-garantizara-cumplimiento-de-alto-el-fuego-y-pide-aprovecharlo-para-hablar-de-paz-vladimir-putin-ultimas-noticia/",
+      "fuente": "El Comercio",
+      "seccion": "Mundo (Perú)",
+      "region": "internacional",
+      "fecha": "2026-12-15T07:51:39.595716+00:00",
+      "temas": [
+        "Internacional"
+      ],
+      "palabras_clave": [
+        "alto el fuego"
       ]
     },
     {
@@ -27,7 +43,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:03.151205+00:00",
+      "fecha": "2026-12-15T07:51:36.516358+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -36,14 +52,62 @@
       ]
     },
     {
-      "id": "99042ac1e4ce",
-      "titulo": "Masacre en Valle del Lili, Cali: tres personas fueron encontradas muertas dentro de una camioneta",
+      "id": "00b8c61591a0",
+      "titulo": "Ataque armado contra un vehículo dejó a tres personas muertas en Villa del Rosario",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/masacre-valle-del-lili-cali-tres-muertos-dentro-camioneta-que-paso-KG44715942",
+      "url": "https://laopinion.co/judicial/ataque-armado-contra-un-vehiculo-dejo-tres-personas-muertas-en-villa-del-rosario",
+      "fuente": "La Opinión",
+      "seccion": "Judicial",
+      "region": "nacional",
+      "fecha": "2026-12-15T07:51:36.516325+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "ataque armado"
+      ]
+    },
+    {
+      "id": "3665d2eb8de7",
+      "titulo": "Ataque armado contra la Policía en Los Patios dejó a un uniformado muerto y dos heridos",
+      "resumen": "",
+      "url": "https://laopinion.co/judicial/ataque-armado-contra-la-policia-en-los-patios-dejo-un-uniformado-muerto-y-dos-heridos",
+      "fuente": "La Opinión",
+      "seccion": "Judicial",
+      "region": "nacional",
+      "fecha": "2026-12-15T07:51:36.516317+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "ataque armado"
+      ]
+    },
+    {
+      "id": "052847bd251f",
+      "titulo": "“La JEP es una afrenta a la democracia”: De la Espriella arremete nuevamente contra la jurisdicción; esta vez por orden de arresto contra MinMinas",
+      "resumen": "",
+      "url": "https://elcolombiano.com/colombia/de-la-espriella-critica-jep-orden-arresto-minminas-GP44783500",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:02.342639+00:00",
+      "fecha": "2026-12-15T07:51:35.695985+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "jep"
+      ]
+    },
+    {
+      "id": "d1ecb8339893",
+      "titulo": "Venganza por homicidio de familiar de un terrorista habría provocado la masacre de Padilla",
+      "resumen": "",
+      "url": "https://elcolombiano.com/colombia/masacre-padilla-cauca-venganza-por-muerte-de-familiar-disidencia-dagoberto-ramos-NP44783943",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
+      "region": "nacional",
+      "fecha": "2026-12-15T07:51:35.695957+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -52,46 +116,46 @@
       ]
     },
     {
-      "id": "479425fee353",
-      "titulo": "Atentado en El Paujil, Caquetá: explosión de motobomba dejó varias casas y carros destrozados",
+      "id": "26c8d5051fae",
+      "titulo": "Alfonso Prada busca que le devuelvan a la JEP los $170.000 millones con demanda ante la Corte Constitucional",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/atentado-caqueta-el-paujil-motobomba-disidencias-farc-DG44719930",
+      "url": "https://elcolombiano.com/colombia/demanda-corte-constitucional-presupuesto-jep-JP44788054",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:02.342613+00:00",
+      "fecha": "2026-12-15T07:51:35.695927+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "atentado"
+        "jep"
       ]
     },
     {
-      "id": "4589383a37ce",
-      "titulo": "Dolor por hallazgo sin vida de docente pensionado tras 42 días de secuestro en Cauca",
+      "id": "7f42ae1e13ad",
+      "titulo": "Dos líderes sociales asesinados en 48 horas en la misma invasión de Caucasia, Antioquia: ¿qué está pasando en el Bajo Cauca?",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/jhon-jairo-guerrero-muerte-docente-secuestrado-42-dias-cauca-NF44725954",
+      "url": "https://elcolombiano.com/antioquia/asesinato-lider-social-caucasia-antioquia-conflicto-armado-GO44795003",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:02.342538+00:00",
+      "fecha": "2026-12-15T07:51:35.695897+00:00",
       "temas": [
-        "Conflicto armado"
+        "DDHH"
       ],
       "palabras_clave": [
-        "secuestro"
+        "lideres sociales"
       ]
     },
     {
-      "id": "52dcb0259623",
-      "titulo": "El lobista de Petro que mandaba en la Casa de Nariño y tenía relación con paramilitares",
+      "id": "6ad67b763a3a",
+      "titulo": "Desmantelaron entramado que habría lavado más de $300.000 millones de los paramilitares: capturaron a cinco personas",
       "resumen": "",
-      "url": "https://elcolombiano.com/multimedia/videos/el-lobista-de-petro-que-mandaba-en-la-casa-de-narino-y-tenia-relacion-con-paramilitares-EE44738185",
+      "url": "https://elcolombiano.com/medellin/red-criminal-lavado-de-activos-clan-del-golfo-y-autodefensas-fue-desmantelada-por-fiscalia-NO44795976",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:02.342490+00:00",
+      "fecha": "2026-12-15T07:51:35.695865+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -100,80 +164,224 @@
       ]
     },
     {
-      "id": "44225b6e6bc2",
-      "titulo": "JEP ordenó un día de arresto contra la MinMinas, María Noemí Arboleda, por faltar a audiencia de desaparición forzada",
+      "id": "0d65dc44926c",
+      "titulo": "¿Bajo qué cargos podrían acusar en Estados Unidos a sospechosos del atentado en Pasto a De la Espriella?",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/jep-ordena-un-dia-arresto-minminas-maria-noemi-arboleda-faltar-audiencia-desaparicion-forzada-ID44741191",
+      "url": "https://elcolombiano.com/colombia/extradicion-atentado-abelardo-espriella-que-cargos-acusarian-sospechosos-OO44799241",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:02.342440+00:00",
+      "fecha": "2026-12-15T07:51:35.695785+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "f21cddfa631b",
+      "titulo": "Cinco días sin energía llevan más de 30 familias en Valdivia tras operativo contra grupos armados",
+      "resumen": "",
+      "url": "https://elcolombiano.com/antioquia/cinco-dias-sin-energia-familias-valdivia-operativo-bombardeo-grupos-armados-IJ44818462",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
+      "region": "nacional",
+      "fecha": "2026-12-15T07:51:35.695756+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "grupos armados"
+      ]
+    },
+    {
+      "id": "3cb54aea0422",
+      "titulo": "Falsos positivos y perfilamiento a civiles como milicianos de Farc comprometen al actual director de la DNI",
+      "resumen": "",
+      "url": "https://elcolombiano.com/colombia/falsos-positivos-perfilamientos-milicianos-farc-director-dni-jorge-andres-zuluaga-GK44822721",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
+      "region": "nacional",
+      "fecha": "2026-12-15T07:51:35.695726+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
       ],
       "palabras_clave": [
-        "desaparicion forzada",
+        "falsos positivos",
+        "farc"
+      ]
+    },
+    {
+      "id": "b461345028e2",
+      "titulo": "MinDefensa confirma que masacre en Padilla, Cauca, fue por ajuste de cuentas entre disidencias de las Farc",
+      "resumen": "",
+      "url": "https://elcolombiano.com/colombia/masacre-en-padilla-cauca-asi-va-la-investigacion-judicial-del-caso-MK44825238",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
+      "region": "nacional",
+      "fecha": "2026-12-15T07:51:35.695696+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "aab9db2ccac4",
+      "titulo": "Gobernación del Cauca ofreció $100 millones de recompensa para esclarecer masacre de 14 jóvenes en Padilla, Cauca",
+      "resumen": "",
+      "url": "https://elcolombiano.com/colombia/gobernacion-cauca-ofrece-100-millones-recompensa-esclarecer-masacre-14-jovenes-padilla-cauca-KK44826826",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
+      "region": "nacional",
+      "fecha": "2026-12-15T07:51:35.695651+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "masacre"
+      ]
+    },
+    {
+      "id": "c8a285b24089",
+      "titulo": "La JEP revisará la polémica orden de arresto contra la ministra de Minas, María Noemí Arboleda",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/la-jep-revisara-la-polemica-orden-de-arresto-contra-la-ministra-de-minas-maria-noemi-arboleda/202607/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-15T07:51:35.290871+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
         "jep"
       ]
     },
     {
-      "id": "5e615b622042",
-      "titulo": "Nuevo atentado contra policías en Los Patios, Norte de Santander, deja un uniformado muerto y otro en estado crítico",
+      "id": "9c40a96240d9",
+      "titulo": "ONU y JEP exigen liberar a Abel Eduardo Carabalí, hijo de exconsejera presidencial de Petro y lideresa afro",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/atentado-contra-policias-los-patios-norte-de-santander-ED44743575",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-14T02:06:02.342414+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "cc15bcf644b7",
-      "titulo": "Otro atentado con explosivos: en Huila atacaron sede de servicios públicos en Campoalegre",
-      "resumen": "",
-      "url": "https://elcolombiano.com/colombia/atentado-explosivos-huila-sede-servicios-publicos-campoalegre-KD44748828",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-14T02:06:02.342389+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "aa571a541a47",
-      "titulo": "“La bitácora del atentado”: SEMANA revela nuevos detalles del ataque con un dron bomba contra Abelardo De La Espriella",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/la-bitacora-del-atentado-semana-revela-nuevos-detalles-del-ataque-con-un-dron-bomba-contra-abelardo-de-la-espriella/202613/",
+      "url": "https://semana.com/nacion/articulo/onu-y-jep-exigen-liberar-a-abel-eduardo-carabali-hijo-de-ex-consejera-presidencial-de-petro-y-lideresa-afro/202630/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:02.113088+00:00",
+      "fecha": "2026-12-15T07:51:35.290839+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "atentado"
+        "jep"
       ]
     },
     {
-      "id": "09db3fcfd030",
-      "titulo": "Tragedia en Norte de Santander: ataque con drones acondicionados con explosivos dejó seis militares muertos",
+      "id": "faf764181cc9",
+      "titulo": "Reportan otra masacre en Colombia: tres indígenas fueron asesinados en Quibdó",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/tragedia-en-norte-de-santander-ataque-con-drones-acondicionados-con-explosivos-dejo-seis-militares-muertos/202655/",
+      "url": "https://semana.com/nacion/medellin/articulo/reportan-otra-masacre-en-colombia-tres-hermanos-indigenas-fueron-asesinados-en-quibdo/202656/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:02.113080+00:00",
+      "fecha": "2026-12-15T07:51:35.290829+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "masacre"
+      ]
+    },
+    {
+      "id": "4070b6115e25",
+      "titulo": "Angie Rodríguez será testigo en el caso contra el expresidente Álvaro Uribe por la masacre del Aro",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/angie-rodriguez-sera-testigo-en-el-caso-contra-el-expresidente-alvaro-uribe-por-la-masacre-del-aro/202618/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-15T07:51:35.290778+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "masacre"
+      ]
+    },
+    {
+      "id": "8ea4e4abeadc",
+      "titulo": "Por venganza tras el hurto y asesinato de familiar de un cabecilla, disidencias habrían cometido la masacre de Padilla",
+      "resumen": "",
+      "url": "https://semana.com/nacion/cali/articulo/por-venganza-tras-el-hurto-y-asesinato-de-familiar-de-un-cabecilla-disidencias-habrian-cometido-la-masacre-de-padilla/202623/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-15T07:51:35.290698+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "1f3f9f980c1f",
+      "titulo": "MinDefensa confirma la muerte de un soldado en la masacre de 14 personas en Padilla, Cauca",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/mindefensa-confirma-la-muerte-de-un-soldado-en-la-masacre-de-14-personas-en-padilla-cauca/202625/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-15T07:51:35.290685+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "masacre"
+      ]
+    },
+    {
+      "id": "7fdb49a16e47",
+      "titulo": "La JEP le podría abrir “medidas correccionales” al Ministerio de Cultura por el caso de las madres buscadoras",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/la-jep-le-podria-abrir-medidas-correccionales-al-ministerio-de-cultura-por-el-caso-de-las-madres-buscadoras/202601/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-15T07:51:35.290675+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "jep"
+      ]
+    },
+    {
+      "id": "d5488e6b4d11",
+      "titulo": "Confirman que masacre de Padilla deja 14 personas muertas: estas son las identidades",
+      "resumen": "",
+      "url": "https://semana.com/nacion/cali/articulo/confirman-que-masacre-de-padilla-deja-14-personas-muertas-estas-son-las-identidades/202636/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-15T07:51:35.290654+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "masacre"
+      ]
+    },
+    {
+      "id": "1adb9ef76ffa",
+      "titulo": "Estación de Policía de Mercaderes, Cauca, fue atacada con explosivos este lunes",
+      "resumen": "",
+      "url": "https://semana.com/nacion/cali/articulo/estacion-de-policia-de-mercaderes-cauca-fue-atacada-con-explosivos-este-lunes/202607/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-15T07:51:35.290622+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -182,99 +390,19 @@
       ]
     },
     {
-      "id": "359b473fb18e",
-      "titulo": "“Nada justifica la violencia”: alcalde de Ipiales entrega balance de afectados y anuncia recompensa por atentado",
+      "id": "9f609878e3ec",
+      "titulo": "Paola Holguín dijo que “no hay razón” de los requerimientos de la JEP y habló de “persecución”",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/nada-justifica-la-violencia-alcalde-de-ipiales-entrega-balance-de-afectados-y-anuncia-recompensa-por-atentado/202613/",
+      "url": "https://semana.com/nacion/articulo/paola-holguin-dijo-que-no-hay-razon-de-los-requerimientos-de-la-jep-y-hablo-de-persecucion/202614/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:02.113071+00:00",
+      "fecha": "2026-12-15T07:51:35.290586+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "f00e5522c5cf",
-      "titulo": "Ataques simultáneos con drones y disparos por parte del ELN fueron reportados contra dos bases militares en el sur de Bolívar",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/ataques-simultaneos-con-drones-y-disparos-fueron-reportados-contra-dos-bases-militares-en-el-sur-de-bolivar/202653/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-14T02:06:02.113063+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "eln"
-      ]
-    },
-    {
-      "id": "055f3a604058",
-      "titulo": "Atentado en Ábrego: estos son los seis soldados asesinados tras el ataque con drones en Norte de Santander",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/atentado-en-abrego-estos-son-los-seis-soldados-asesinados-tras-el-ataque-con-drones-en-norte-de-santander/202617/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-14T02:06:02.113037+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "49c2c5da14d5",
-      "titulo": "Ejército ordena “refuerzo inmediato” de tropas en Norte de Santander tras ataque con drones en Ábrego",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/ejercito-ordena-refuerzo-inmediato-de-tropas-en-norte-de-santander-tras-ataque-con-drones-en-abrego/202614/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-14T02:06:02.113020+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "ataque con drones"
-      ]
-    },
-    {
-      "id": "08553a72f425",
-      "titulo": "Defensoría del Pueblo alerta sobre el uso de drones tras trágico ataque en Norte de Santander",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/defensoria-del-pueblo-alerta-sobre-el-uso-de-drones-tras-tragico-ataque-en-norte-de-santander/202614/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-14T02:06:02.112955+00:00",
-      "temas": [
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "defensoria del pueblo"
-      ]
-    },
-    {
-      "id": "2651d5edf7b4",
-      "titulo": "Atentado contra el Ejército en El Patía, Cauca: lanzan cinco cilindros desde un camión con rampas sobre la vía Panamericana",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/atentado-contra-el-ejercito-en-el-patia-cauca-lanzan-cinco-cilindros-desde-un-camion-con-rampas-sobre-la-via-panamericana/202619/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-14T02:06:02.112866+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
+        "jep"
       ]
     },
     {
@@ -285,7 +413,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:01.650687+00:00",
+      "fecha": "2026-12-15T07:51:34.531965+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -301,7 +429,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:01.650684+00:00",
+      "fecha": "2026-12-15T07:51:34.531961+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -317,7 +445,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:01.650680+00:00",
+      "fecha": "2026-12-15T07:51:34.531957+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -333,7 +461,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:01.650662+00:00",
+      "fecha": "2026-12-15T07:51:34.531937+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -349,7 +477,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:01.650659+00:00",
+      "fecha": "2026-12-15T07:51:34.531933+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -365,7 +493,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:01.650649+00:00",
+      "fecha": "2026-12-15T07:51:34.531925+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -381,7 +509,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:01.650641+00:00",
+      "fecha": "2026-12-15T07:51:34.531917+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -397,7 +525,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:01.650580+00:00",
+      "fecha": "2026-12-15T07:51:34.531853+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -413,7 +541,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:01.650568+00:00",
+      "fecha": "2026-12-15T07:51:34.531842+00:00",
       "temas": [
         "DDHH"
       ],
@@ -429,7 +557,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-14T02:06:01.650543+00:00",
+      "fecha": "2026-12-15T07:51:34.531818+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -437,6 +565,182 @@
       "palabras_clave": [
         "falsos positivos",
         "jep"
+      ]
+    },
+    {
+      "id": "5c167055a65a",
+      "titulo": "Masacre en Padilla, Cauca, habría sido por una retaliación de las disidencias de Iván Mordisco, dice mindefensa",
+      "resumen": "Se anunció una recompensa de hasta $100 millones, el incremento del pie de fuerza y el despliegue de unidades especializadas de la Policía.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/masacre-en-padilla-cauca-habria-sido-por-una-retaliacion-de-las-disidencias-de-ivan-mordisco-dice-mindefensa-3609343",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-14T23:10:27+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "c5cb56c8ae0f",
+      "titulo": "Los detalles de un informe de inteligencia sobre el fallido atentado contra el presidente Abelardo De La Espriella en Pasto, Nariño",
+      "resumen": "El análisis de 12 horas de grabaciones, la recolección de material probatorio y las labores de inteligencia permitieron la captura de cuatro personas.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/los-detalles-de-un-informe-de-inteligencia-sobre-el-fallido-atentado-contra-el-presidente-abelardo-de-la-espriella-en-pasto-narino-3609310",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-14T20:55:18+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "1d9e83650874",
+      "titulo": "'Les hemos pedido que la paz es el respeto a la población civil': el mensaje de Iris Marín a grupos ilegales en el Catatumbo",
+      "resumen": "La defensora del Pueblo repudió los ataques de los últimos días y llamó a acompañar a la iglesia católica en su intención de desescalar el conflicto.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/la-seguridad-a-traves-del-sector-defensa-es-importante-pero-es-insuficiente-iris-marin-defensora-del-pueblo-sobre-oleada-violenta-3609159",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-14T20:14:27+00:00",
+      "temas": [
+        "DIH"
+      ],
+      "palabras_clave": [
+        "poblacion civil"
+      ]
+    },
+    {
+      "id": "345b5e1d1907",
+      "titulo": "¿Quién es alias 'Carla', capturada por su presunta participación en el atentado contra el presidente Abelardo De La Espriella en Pasto?",
+      "resumen": "Antes de ser vinculada al caso, su perfil registraba estudios en el Sena de Nariño y experiencia laboral en el área de servicio al cliente.",
+      "url": "https://www.eltiempo.com/justicia/delitos/quien-es-alias-carla-capturada-por-su-presunta-participacion-en-el-atentado-contra-el-presidente-abelardo-de-la-espriella-en-pasto-3609272",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-14T20:07:04+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "bba009a2c5b7",
+      "titulo": "Masacre en Padilla, Cauca, ocurre en medio de un aumento del 13 % de estos casos: cada 84 horas, en promedio, se registra uno de estos crímenes",
+      "resumen": "Entre enero y octubre de 2026, el país registró 87 masacres que dejaron 307 personas asesinadas. Así va el comportamiento de los homicidios.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/masacre-en-padilla-cauca-ocurre-en-medio-de-un-aumento-del-13-de-estos-casos-cada-84-horas-en-promedio-ocurre-uno-de-estos-crimenes-3609282",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-14T19:54:13+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "masacre"
+      ]
+    },
+    {
+      "id": "28e163ef02b3",
+      "titulo": "Fiscalía destapó entramado empresarial con el que se habría lavado plata del narcotráfico: hay cinco capturados en Medellín y Montería",
+      "resumen": "El ente acusador judicializó a personas allegadas a señalados paramilitares y narcotraficantes, quienes habrían lavado $303.000 millones.",
+      "url": "https://www.eltiempo.com/justicia/delitos/fiscalia-destapo-entramado-empresarial-con-el-que-se-habria-lavado-plata-del-narcotrafico-hay-cinco-capturados-en-medellin-y-monteria-3609278",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-14T19:37:09+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "paramilitares"
+      ]
+    },
+    {
+      "id": "0e908a85a67e",
+      "titulo": "¿Es viable extraditar a Estados Unidos a los capturados por el atentado contra Abelardo De La Espriella?",
+      "resumen": "La doble nacionalidad del presidente abrió una discusión sobre la posibilidad de que los señalados sean procesados en suelo estadounidense.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/es-viable-extraditar-a-estados-unidos-a-los-capturados-por-el-atentado-contra-abelardo-de-la-espriella-3609242",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-14T18:27:35+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "1dc3ed36c292",
+      "titulo": "Video | Imágenes posteriores a la masacre en Padilla, Cauca, que dejó 13 muertos y decenas de heridos, mostrarían la magnitud de la tragedia",
+      "resumen": "EL TIEMPO llegó hasta el corregimiento de Yarumales, donde la comunidad adelantaba la limpieza del inmueble.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/video-imagenes-posteriores-a-la-masacre-en-padilla-cauca-que-dejo-13-muertos-y-decenas-de-heridos-mostrarian-la-magnitud-de-la-tragedia-3609216",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-14T17:09:32+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "masacre"
+      ]
+    },
+    {
+      "id": "6c6565d827c7",
+      "titulo": "¿Quién es el quinto hombre presentado junto a los capturados por el atentado contra el presidente Abelardo De La Espriella?",
+      "resumen": "Esta persona estaría vinculada al frente Franco Benavides y es investigada por el atentado contra un peaje en Nariño.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/quien-es-el-quinto-hombre-presentado-junto-a-los-capturados-por-el-atentado-contra-el-presidente-3609219",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-14T16:31:04+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "cd31ce4fa3d5",
+      "titulo": "Piscicultura y transformación de la madera, los proyectos productivos que impulsan firmantes de paz en el Chocó",
+      "resumen": "El departamento cuenta con 231 firmantes del Acuerdo de Paz, de los cuales 42 son mujeres y 142 se reconocen como afrocolombianos o negros.",
+      "url": "https://www.eltiempo.com/politica/proceso-de-paz/piscicultura-y-transformacion-de-la-madera-los-proyectos-productivos-que-impulsan-firmantes-de-paz-en-el-choco-3609189",
+      "fuente": "El Tiempo",
+      "seccion": "Política / Proceso de paz",
+      "region": "nacional",
+      "fecha": "2026-12-14T15:32:21+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "acuerdo de paz"
+      ]
+    },
+    {
+      "id": "c6cf0eca64a0",
+      "titulo": "El FBI se suma a la investigación por atentado contra el presidente De La Espriella",
+      "resumen": "Tras la captura de cuatro personas, las autoridades buscan identificar a quienes ordenaron el ataque del en Pasto y avanzar con la extradición.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/el-fbi-se-suma-a-la-investigacion-por-atentado-contra-el-presidente-de-la-espriella-3609165",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-14T14:01:07+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
       ]
     },
     {
@@ -453,198 +757,6 @@
       ],
       "palabras_clave": [
         "guerra de ucrania"
-      ]
-    },
-    {
-      "id": "74e40e798801",
-      "titulo": "La guerra está cambiando en Colombia y el Estado no responde al mismo ritmo: la advertencia de la Defensoría del Pueblo",
-      "resumen": "La entidad señaló que entre 2024 y 2026 ha emitido 30 alertas relacionadas con esta problemática en 18 departamentos.",
-      "url": "https://www.eltiempo.com/justicia/delitos/nos-preocupa-el-creciente-uso-de-drones-por-parte-de-grupos-armados-defensoria-del-pueblo-sobre-ataques-en-el-pais-3609045",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-13T17:03:38+00:00",
-      "temas": [
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "defensoria del pueblo"
-      ]
-    },
-    {
-      "id": "ba8a775a2911",
-      "titulo": "Los ‘señores de la guerra’ que están detrás de la ola de terrorismo que golpea al país",
-      "resumen": "Detrás del atentado fallido contra el presidente y del ataque con drones en El Tarra, hay mandos medios que delinquen con total autonomía.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/los-senores-de-la-guerra-que-estan-detras-de-la-ola-de-terrorismo-que-golpea-al-pais-3608948",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-13T15:22:01+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "3c968aa58c9c",
-      "titulo": "Defensoría del Pueblo suspende misiones en el Catatumbo por falta de garantías de seguridad: 'No hay despliegue del personal'",
-      "resumen": "La entidad informó que retiró el despliegue de su personal fuera de las sedes de Cúcuta y Ocaña.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/defensoria-del-pueblo-suspende-misiones-en-el-catatumbo-por-falta-de-garantias-de-seguridad-no-hay-despliegue-del-personal-3609023",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-13T15:13:24+00:00",
-      "temas": [
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "defensoria del pueblo"
-      ]
-    },
-    {
-      "id": "f9c7d5e4bd07",
-      "titulo": "Las razones de la Defensoría del Pueblo para suspender sus operaciones en Ocaña y Cúcuta: se refirió a condiciones que 'comprometen la seguridad'",
-      "resumen": "En un comunicado, la entidad informó que en este momento no hay despliegue de su equipo en municipios de Norte de Santander.",
-      "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/defensoria-del-pueblo-suspendio-sus-operaciones-en-ocana-y-cucuta-por-condiciones-que-comprometen-la-seguridad-3609027",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-13T15:01:36+00:00",
-      "temas": [
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "defensoria del pueblo"
-      ]
-    },
-    {
-      "id": "5cb2a667fa0a",
-      "titulo": "Atribuyen al Eln ataque que dejó seis militares muertos en Norte de Santander",
-      "resumen": "Otros cuatro uniformados resultaron heridos en Ábrego. Mindefensa anunció que avanza en la producción nacional de sistemas antidrones.",
-      "url": "https://www.eltiempo.com/justicia/atribuyen-al-eln-ataque-que-dejo-seis-militares-muertos-en-norte-de-santander-3609014",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-13T13:27:42+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "eln"
-      ]
-    },
-    {
-      "id": "ec86e9779241",
-      "titulo": "Bombardeos, la apuesta para contener los ‘polvorines’ que afectan a las regiones",
-      "resumen": "La estrategia militar del Gobierno contra los grupos armados cambió. Más bombardeos y foco en las cabecillas intermedias dan luces de lo que viene.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/bombardeos-la-apuesta-para-contener-los-polvorines-que-afectan-a-las-regiones-3608990",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-13T08:01:00+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "grupos armados"
-      ]
-    },
-    {
-      "id": "313f9e7df004",
-      "titulo": "El reencuentro de una madre que lloró un hijo desaparecido por 27 años",
-      "resumen": "La última vez que Paulina Pastrana vio a su hijo, cuando se lo arrebataron, él tenía 10 años y la naciente obligación de pelear la guerra de las Farc.",
-      "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/el-reencuentro-de-una-madre-que-lloro-un-hijo-desaparecido-por-27-anos-3608735",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-13T04:01:00+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "farc"
-      ]
-    },
-    {
-      "id": "818906c1bc54",
-      "titulo": "Guerras entre criminales tienen en jaque a 13 regiones: así está el mapa de la violencia",
-      "resumen": "La disputa por el narcotráfico y la minería ilegal golpea a las comunidades. Desplazamiento y confinamiento, disparados.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/guerras-entre-criminales-tienen-en-jaque-a-13-regiones-asi-esta-el-mapa-de-la-violencia-3608972",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-13T03:10:00+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "confinamiento"
-      ]
-    },
-    {
-      "id": "e96007e2c0e8",
-      "titulo": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.800 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
-      "resumen": "La Fiscalía contra el Crimen Organizado asume la investigación de las detonaciones en Prva Iskra. Entre los muertos hay un bombero, y la onda expansiva ha destruido el centro de la localidad de Baric, a 30 kilómetros de Belgrado Leer",
-      "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
-      "fuente": "El Mundo",
-      "seccion": "Internacional (España)",
-      "region": "internacional",
-      "fecha": "2026-12-12T16:23:56+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "guerra de ucrania"
-      ]
-    },
-    {
-      "id": "cc1c37932966",
-      "titulo": "Alias Silvana Guerrero, del Eln, reapareció en un video y culpó a disidencias del ataque contra civiles en El Tarra, Norte de Santander",
-      "resumen": "Fue su primera aparición desde el bombardeo del 30 de octubre en Apure, Venezuela, tras el cual circularon versiones sobre su muerte.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/alias-silvana-guerrero-del-eln-reaparecio-en-un-video-con-acusaciones-sobre-el-ataque-contra-la-poblacion-civil-en-el-tarra-norte-de-santander-3608745",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-11T23:15:11+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "disidencias"
-      ]
-    },
-    {
-      "id": "4d099d065594",
-      "titulo": "Buscan a los responsables del atentado con motobomba en El Paujil, Caquetá, que dejó un policía herido",
-      "resumen": "El ataque habría sido perpetrado contra una estación de Policía.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/atentado-con-motobomba-en-el-paujil-caqueta-deja-un-policia-herido-3608671",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-11T16:23:05+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "9ad04e7cfda8",
-      "titulo": "El informe que revela el silencioso dominio de los grupos armados sobre las comunidades en Colombia",
-      "resumen": "Organizaciones ilegales han desarrollado mecanismos de control social y político que no siempre se reflejan en violencia, dice la FIP.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/el-informe-que-revela-el-silencioso-dominio-de-los-grupos-armados-sobre-las-comunidades-en-colombia-3608603",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-11T13:47:56+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "grupos armados"
       ]
     },
     {
@@ -712,22 +824,6 @@
       ]
     },
     {
-      "id": "7ba122bcc73e",
-      "titulo": "¿Qué ha pasado en diez años con los firmantes del Acuerdo de Paz de Icononzo, uno de los espacios de reincorporación más grandes del país?",
-      "resumen": "Las viviendas provisionales siguen en pie y emprendimientos buscan sostenerse. La Misión de Verificación de la ONU registra avances. Crónica.",
-      "url": "https://www.eltiempo.com/politica/proceso-de-paz/que-ha-pasado-en-diez-anos-con-los-firmantes-del-acuerdo-de-paz-de-icononzo-uno-de-los-espacios-de-reincorporacion-mas-grandes-del-pais-3603766",
-      "fuente": "El Tiempo",
-      "seccion": "Política / Proceso de paz",
-      "region": "nacional",
-      "fecha": "2026-11-25T18:48:50+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "acuerdo de paz"
-      ]
-    },
-    {
       "id": "ae3698d3059f",
       "titulo": "Defensoría del Pueblo pide a la Superintendencia de Sociedades explicar motivación de visita administrativa a La Silla Vacía",
       "resumen": "La defensora del Pueblo, Iris Marín, se pronunció luego de que el medio de comunicación hizo pública esta situación.",
@@ -741,22 +837,6 @@
       ],
       "palabras_clave": [
         "defensoria del pueblo"
-      ]
-    },
-    {
-      "id": "d34c0fec1975",
-      "titulo": "Pastor Alape, a diez años del Acuerdo: 'Hay una ofensiva de todos los grupos armados para llevarse a los firmantes de paz'",
-      "resumen": "El miembro del antiguo secretariado de las Farc dice que los excombatientes han cumplido en el proceso de implementación.",
-      "url": "https://www.eltiempo.com/politica/proceso-de-paz/pastor-alape-a-diez-anos-del-acuerdo-hay-una-ofensiva-de-todos-los-grupos-armados-para-llevarse-a-los-firmantes-de-paz-3603634",
-      "fuente": "El Tiempo",
-      "seccion": "Política / Proceso de paz",
-      "region": "nacional",
-      "fecha": "2026-11-24T11:46:11+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "farc"
       ]
     }
   ]
