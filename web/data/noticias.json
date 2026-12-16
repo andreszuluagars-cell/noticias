@@ -1,54 +1,22 @@
 {
-  "generado_en": "2026-12-15T07:51:41.723480+00:00",
-  "total_revisadas": 313,
-  "total_relevantes": 52,
+  "generado_en": "2026-12-16T04:49:07.305029+00:00",
+  "total_revisadas": 314,
+  "total_relevantes": 47,
   "noticias": [
     {
-      "id": "752a3c267d01",
-      "titulo": "Reino Unido urge a Putin a poner “ahora” fin a la guerra en Ucrania, en el inicio del G20",
+      "id": "1b87b5313227",
+      "titulo": "Zelensky prometió dejar el cargo si Rusia pone fin a la guerra en Ucrania",
       "resumen": "",
-      "url": "https://elcomercio.pe/mundo/eeuu/reino-unido-urge-a-vladimir-putin-a-poner-ahora-fin-a-la-guerra-en-ucrania-en-el-inicio-del-g20-andy-burnham-volodymyr-zelenky-ultimas-noticia/",
-      "fuente": "El Comercio",
-      "seccion": "Mundo (Perú)",
+      "url": "https://lanacion.com.ar/el-mundo/zelensky-dice-que-esta-dispuesto-a-dejar-el-cargo-si-rusia-pone-fin-a-la-guerra-nid15122026/",
+      "fuente": "La Nación",
+      "seccion": "El Mundo (Argentina)",
       "region": "internacional",
-      "fecha": "2026-12-15T07:51:39.595739+00:00",
+      "fecha": "2026-12-16T04:49:04.546880+00:00",
       "temas": [
         "Internacional"
       ],
       "palabras_clave": [
         "guerra en ucrania"
-      ]
-    },
-    {
-      "id": "e33432b233f2",
-      "titulo": "Zelensky garantizará cumplimiento de alto el fuego y pide aprovecharlo para hablar de paz",
-      "resumen": "",
-      "url": "https://elcomercio.pe/mundo/europa/guerra-rusia-ucrania-volodymyr-zelensky-garantizara-cumplimiento-de-alto-el-fuego-y-pide-aprovecharlo-para-hablar-de-paz-vladimir-putin-ultimas-noticia/",
-      "fuente": "El Comercio",
-      "seccion": "Mundo (Perú)",
-      "region": "internacional",
-      "fecha": "2026-12-15T07:51:39.595716+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "alto el fuego"
-      ]
-    },
-    {
-      "id": "71599a3dc438",
-      "titulo": "15 heridos y dos muertos deja el ataque con drones en el casco urbano de El Tarra, Norte de Santander",
-      "resumen": "",
-      "url": "https://laopinion.co/judicial/15-heridos-y-dos-muertos-deja-el-ataque-con-drones-en-el-casco-urbano-de-el-tarra-norte-de",
-      "fuente": "La Opinión",
-      "seccion": "Judicial",
-      "region": "nacional",
-      "fecha": "2026-12-15T07:51:36.516358+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "ataque con drones"
       ]
     },
     {
@@ -59,7 +27,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:36.516325+00:00",
+      "fecha": "2026-12-16T04:49:01.319644+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -75,7 +43,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:36.516317+00:00",
+      "fecha": "2026-12-16T04:49:01.319637+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -91,7 +59,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.695985+00:00",
+      "fecha": "2026-12-16T04:49:00.504371+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -107,7 +75,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.695957+00:00",
+      "fecha": "2026-12-16T04:49:00.504348+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -123,7 +91,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.695927+00:00",
+      "fecha": "2026-12-16T04:49:00.504325+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -139,7 +107,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.695897+00:00",
+      "fecha": "2026-12-16T04:49:00.504301+00:00",
       "temas": [
         "DDHH"
       ],
@@ -155,7 +123,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.695865+00:00",
+      "fecha": "2026-12-16T04:49:00.504278+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -171,7 +139,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.695785+00:00",
+      "fecha": "2026-12-16T04:49:00.504208+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -187,7 +155,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.695756+00:00",
+      "fecha": "2026-12-16T04:49:00.504185+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -203,7 +171,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.695726+00:00",
+      "fecha": "2026-12-16T04:49:00.504161+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -221,7 +189,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.695696+00:00",
+      "fecha": "2026-12-16T04:49:00.504135+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -237,7 +205,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.695651+00:00",
+      "fecha": "2026-12-16T04:49:00.504097+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -246,78 +214,14 @@
       ]
     },
     {
-      "id": "c8a285b24089",
-      "titulo": "La JEP revisará la polémica orden de arresto contra la ministra de Minas, María Noemí Arboleda",
+      "id": "dd316e43e379",
+      "titulo": "A 63 se elevó cifra de heridos tras ataque terrorista de disidencias en Inzá, Cauca",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/la-jep-revisara-la-polemica-orden-de-arresto-contra-la-ministra-de-minas-maria-noemi-arboleda/202607/",
+      "url": "https://semana.com/nacion/articulo/a-63-se-elevo-cifra-de-heridos-tras-ataque-terrorista-de-disidencias-en-inza-cauca/202654/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.290871+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "jep"
-      ]
-    },
-    {
-      "id": "9c40a96240d9",
-      "titulo": "ONU y JEP exigen liberar a Abel Eduardo Carabalí, hijo de exconsejera presidencial de Petro y lideresa afro",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/onu-y-jep-exigen-liberar-a-abel-eduardo-carabali-hijo-de-ex-consejera-presidencial-de-petro-y-lideresa-afro/202630/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.290839+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "jep"
-      ]
-    },
-    {
-      "id": "faf764181cc9",
-      "titulo": "Reportan otra masacre en Colombia: tres indígenas fueron asesinados en Quibdó",
-      "resumen": "",
-      "url": "https://semana.com/nacion/medellin/articulo/reportan-otra-masacre-en-colombia-tres-hermanos-indigenas-fueron-asesinados-en-quibdo/202656/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.290829+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "masacre"
-      ]
-    },
-    {
-      "id": "4070b6115e25",
-      "titulo": "Angie Rodríguez será testigo en el caso contra el expresidente Álvaro Uribe por la masacre del Aro",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/angie-rodriguez-sera-testigo-en-el-caso-contra-el-expresidente-alvaro-uribe-por-la-masacre-del-aro/202618/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.290778+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "masacre"
-      ]
-    },
-    {
-      "id": "8ea4e4abeadc",
-      "titulo": "Por venganza tras el hurto y asesinato de familiar de un cabecilla, disidencias habrían cometido la masacre de Padilla",
-      "resumen": "",
-      "url": "https://semana.com/nacion/cali/articulo/por-venganza-tras-el-hurto-y-asesinato-de-familiar-de-un-cabecilla-disidencias-habrian-cometido-la-masacre-de-padilla/202623/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.290698+00:00",
+      "fecha": "2026-12-16T04:49:00.153977+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -326,62 +230,62 @@
       ]
     },
     {
-      "id": "1f3f9f980c1f",
-      "titulo": "MinDefensa confirma la muerte de un soldado en la masacre de 14 personas en Padilla, Cauca",
+      "id": "ec89141ec3ac",
+      "titulo": "Protegida de la paz total de Petro es una de las capturadas por atentado al presidente Abelardo De La Espriella",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/mindefensa-confirma-la-muerte-de-un-soldado-en-la-masacre-de-14-personas-en-padilla-cauca/202625/",
+      "url": "https://semana.com/nacion/articulo/protegida-de-la-paz-total-de-petro-es-capturada-por-atentado-al-presidente-abelardo-de-la-espriella/202647/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.290685+00:00",
+      "fecha": "2026-12-16T04:49:00.153966+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "masacre"
+        "atentado"
       ]
     },
     {
-      "id": "7fdb49a16e47",
-      "titulo": "La JEP le podría abrir “medidas correccionales” al Ministerio de Cultura por el caso de las madres buscadoras",
+      "id": "a5d997c64d1d",
+      "titulo": "Quinta captura por atentado al presidente De La Espriella en Pasto: hijo de dueña de la casa fue detenido",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/la-jep-le-podria-abrir-medidas-correccionales-al-ministerio-de-cultura-por-el-caso-de-las-madres-buscadoras/202601/",
+      "url": "https://semana.com/nacion/cali/articulo/quinta-captura-por-atentado-al-presidente-de-la-espriella-en-pasto-hijo-de-duena-de-la-casa-fue-detenido/202628/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.290675+00:00",
+      "fecha": "2026-12-16T04:49:00.153938+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "jep"
+        "atentado"
       ]
     },
     {
-      "id": "d5488e6b4d11",
-      "titulo": "Confirman que masacre de Padilla deja 14 personas muertas: estas son las identidades",
+      "id": "79e1d28499a3",
+      "titulo": "“Busca un acuerdo”: el quinto detenido por el atentado al presidente Abelardo De La Espriella quiere “ayudar a su mamá”",
       "resumen": "",
-      "url": "https://semana.com/nacion/cali/articulo/confirman-que-masacre-de-padilla-deja-14-personas-muertas-estas-son-las-identidades/202636/",
+      "url": "https://semana.com/nacion/articulo/busca-un-acuerdo-el-quinto-detenido-por-el-atentado-al-presidente-abelardo-de-la-espriella-quiere-ayudar-a-su-mama/202635/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.290654+00:00",
+      "fecha": "2026-12-16T04:49:00.153904+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "masacre"
+        "atentado"
       ]
     },
     {
-      "id": "1adb9ef76ffa",
-      "titulo": "Estación de Policía de Mercaderes, Cauca, fue atacada con explosivos este lunes",
+      "id": "5d21adf94622",
+      "titulo": "Nuevo ataque contra la Fuerza Pública: lanzan explosivos a subestación de Policía en Tibú, Norte de Santander",
       "resumen": "",
-      "url": "https://semana.com/nacion/cali/articulo/estacion-de-policia-de-mercaderes-cauca-fue-atacada-con-explosivos-este-lunes/202607/",
+      "url": "https://semana.com/nacion/cucuta/articulo/nuevo-ataque-contra-la-fuerza-publica-lanzan-explosivos-a-subestacion-de-policia-en-tibu-norte-de-santander/202616/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.290622+00:00",
+      "fecha": "2026-12-16T04:49:00.153896+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -390,19 +294,83 @@
       ]
     },
     {
-      "id": "9f609878e3ec",
-      "titulo": "Paola Holguín dijo que “no hay razón” de los requerimientos de la JEP y habló de “persecución”",
+      "id": "ffb405635ca5",
+      "titulo": "Sandra Ramírez ejerció un “poder de facto” dentro de las Farc, concluye la resolución de la JEP contra la exsenadora",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/paola-holguin-dijo-que-no-hay-razon-de-los-requerimientos-de-la-jep-y-hablo-de-persecucion/202614/",
+      "url": "https://semana.com/nacion/articulo/sandra-ramirez-ejercio-un-poder-de-facto-dentro-de-las-farc-concluye-la-resolucion-de-la-jep-contra-la-exsenadora/202603/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:35.290586+00:00",
+      "fecha": "2026-12-16T04:49:00.153869+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "jep"
+        "farc"
+      ]
+    },
+    {
+      "id": "3486a9535bd2",
+      "titulo": "Fico Gutiérrez reaccionó a captura de peligrosa banda dedicada al secuestro y extorsión en Medellín: “Vamos por más”",
+      "resumen": "",
+      "url": "https://semana.com/nacion/medellin/articulo/fico-gutierrez-reacciono-a-captura-de-peligrosa-banda-dedicada-al-secuestro-y-extorsion-en-medellin-vamos-por-mas/202611/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-16T04:49:00.153824+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "secuestro"
+      ]
+    },
+    {
+      "id": "52fb9b725c42",
+      "titulo": "JEP citó al general (r) Iván Ramírez Quintero para que reconozca sus vínculos con grupos paramilitares",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/jep-cito-al-general-r-ivan-ramirez-quintero-para-que-reconozca-sus-vinculos-con-grupos-paramilitares/202607/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-16T04:49:00.153799+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "paramilitares"
+      ]
+    },
+    {
+      "id": "80b3a292ec2e",
+      "titulo": "Estos son los videos que demostrarían la participación de los capturados en el atentado contra el presidente De La Espriella",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/estos-son-los-videos-que-demostrarian-la-participacion-de-los-capturados-en-el-atentado-contra-el-presidente-de-la-espriella/202645/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-16T04:49:00.153745+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "57466ee9a208",
+      "titulo": "Capturaron a alias Camilo, gestor de paz del Gobierno Petro, por extorsionar para permitir el uso del agua en la Sierra Nevada",
+      "resumen": "",
+      "url": "https://semana.com/nacion/barranquilla/articulo/capturaron-a-alias-camilo-gestor-de-paz-del-gobierno-petro-por-extorsionar-para-permitir-el-uso-del-agua-en-la-sierra-nevada/202616/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-16T04:49:00.153734+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "gestor de paz"
       ]
     },
     {
@@ -413,7 +381,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:34.531965+00:00",
+      "fecha": "2026-12-16T04:48:59.730880+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -429,7 +397,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:34.531961+00:00",
+      "fecha": "2026-12-16T04:48:59.730875+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -445,7 +413,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:34.531957+00:00",
+      "fecha": "2026-12-16T04:48:59.730871+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -461,7 +429,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:34.531937+00:00",
+      "fecha": "2026-12-16T04:48:59.730854+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -477,7 +445,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:34.531933+00:00",
+      "fecha": "2026-12-16T04:48:59.730851+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -493,7 +461,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:34.531925+00:00",
+      "fecha": "2026-12-16T04:48:59.730844+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -509,7 +477,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:34.531917+00:00",
+      "fecha": "2026-12-16T04:48:59.730837+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -525,7 +493,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:34.531853+00:00",
+      "fecha": "2026-12-16T04:48:59.730781+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -541,7 +509,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:34.531842+00:00",
+      "fecha": "2026-12-16T04:48:59.730772+00:00",
       "temas": [
         "DDHH"
       ],
@@ -557,7 +525,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-15T07:51:34.531818+00:00",
+      "fecha": "2026-12-16T04:48:59.730766+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -568,14 +536,30 @@
       ]
     },
     {
-      "id": "5c167055a65a",
-      "titulo": "Masacre en Padilla, Cauca, habría sido por una retaliación de las disidencias de Iván Mordisco, dice mindefensa",
-      "resumen": "Se anunció una recompensa de hasta $100 millones, el incremento del pie de fuerza y el despliegue de unidades especializadas de la Policía.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/masacre-en-padilla-cauca-habria-sido-por-una-retaliacion-de-las-disidencias-de-ivan-mordisco-dice-mindefensa-3609343",
+      "id": "2facc87955ee",
+      "titulo": "Resultados Lotería de la Cruz Roja martes 15 de diciembre de 2026: números ganadores del premio mayor",
+      "resumen": "Esta lotería colombiana realiza un sorteo a la semana, todos los martes, en los que se puede ganar varios miles de millones de pesos",
+      "url": "https://www.infobae.com/colombia/2026/12/16/resultados-loteria-de-la-cruz-roja-martes-15-de-diciembre-de-2026-numeros-ganadores-del-premio-mayor/",
+      "fuente": "Infobae",
+      "seccion": "Mundo (Argentina)",
+      "region": "internacional",
+      "fecha": "2026-12-16T04:31:21+00:00",
+      "temas": [
+        "Internacional"
+      ],
+      "palabras_clave": [
+        "cruz roja"
+      ]
+    },
+    {
+      "id": "ca3182e91089",
+      "titulo": "Ejército frustró atentado terrorista con motobomba en Yopal y capturó a dos personas",
+      "resumen": "Información de inteligencia militar señala a integrantes de la estructura 28 de las disidencias de las Farc como presuntos responsables del plan.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/ejercito-frustro-atentado-terrorista-con-motobomba-en-yopal-y-capturo-a-dos-personas-3609604",
       "fuente": "El Tiempo",
       "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
-      "fecha": "2026-12-14T23:10:27+00:00",
+      "fecha": "2026-12-15T21:53:16+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -584,62 +568,46 @@
       ]
     },
     {
-      "id": "c5cb56c8ae0f",
-      "titulo": "Los detalles de un informe de inteligencia sobre el fallido atentado contra el presidente Abelardo De La Espriella en Pasto, Nariño",
-      "resumen": "El análisis de 12 horas de grabaciones, la recolección de material probatorio y las labores de inteligencia permitieron la captura de cuatro personas.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/los-detalles-de-un-informe-de-inteligencia-sobre-el-fallido-atentado-contra-el-presidente-abelardo-de-la-espriella-en-pasto-narino-3609310",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-14T20:55:18+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "1d9e83650874",
-      "titulo": "'Les hemos pedido que la paz es el respeto a la población civil': el mensaje de Iris Marín a grupos ilegales en el Catatumbo",
-      "resumen": "La defensora del Pueblo repudió los ataques de los últimos días y llamó a acompañar a la iglesia católica en su intención de desescalar el conflicto.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/la-seguridad-a-traves-del-sector-defensa-es-importante-pero-es-insuficiente-iris-marin-defensora-del-pueblo-sobre-oleada-violenta-3609159",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-14T20:14:27+00:00",
-      "temas": [
-        "DIH"
-      ],
-      "palabras_clave": [
-        "poblacion civil"
-      ]
-    },
-    {
-      "id": "345b5e1d1907",
-      "titulo": "¿Quién es alias 'Carla', capturada por su presunta participación en el atentado contra el presidente Abelardo De La Espriella en Pasto?",
-      "resumen": "Antes de ser vinculada al caso, su perfil registraba estudios en el Sena de Nariño y experiencia laboral en el área de servicio al cliente.",
-      "url": "https://www.eltiempo.com/justicia/delitos/quien-es-alias-carla-capturada-por-su-presunta-participacion-en-el-atentado-contra-el-presidente-abelardo-de-la-espriella-en-pasto-3609272",
+      "id": "bf48eeddc4fe",
+      "titulo": "Deisy Guanaro, víctima de las Farc, se pronunció tras la decisión de la JEP de llevar a juicio a Sandra Ramírez: 'Tiene que decir la verdad'",
+      "resumen": "El caso de la excongresista y exintegrante de la guerrilla estará en la Unidad de Investigación y Acusación tras no aceptar acusaciones.",
+      "url": "https://www.eltiempo.com/justicia/jep-colombia/deisy-guanaro-victima-de-las-farc-se-pronuncio-tras-la-decision-de-la-jep-de-llevar-a-juicio-a-sandra-ramirez-tiene-que-decir-la-verdad-3609562",
       "fuente": "El Tiempo",
       "seccion": "Justicia",
       "region": "nacional",
-      "fecha": "2026-12-14T20:07:04+00:00",
+      "fecha": "2026-12-15T20:51:10+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "atentado"
+        "farc"
       ]
     },
     {
-      "id": "bba009a2c5b7",
-      "titulo": "Masacre en Padilla, Cauca, ocurre en medio de un aumento del 13 % de estos casos: cada 84 horas, en promedio, se registra uno de estos crímenes",
-      "resumen": "Entre enero y octubre de 2026, el país registró 87 masacres que dejaron 307 personas asesinadas. Así va el comportamiento de los homicidios.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/masacre-en-padilla-cauca-ocurre-en-medio-de-un-aumento-del-13-de-estos-casos-cada-84-horas-en-promedio-ocurre-uno-de-estos-crimenes-3609282",
+      "id": "f8fdbc1989ed",
+      "titulo": "¿Qué grupo armado estaría detrás del atentado en Inzá, Cauca, que dejó más de 50 heridos?",
+      "resumen": "Una antigua estructura de las disidencias opera con intensidad en la zona. Defensoría ha advertido sobre el control armado y las disputas en la zona.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/que-grupo-armado-estaria-detras-del-atentado-en-inza-cauca-que-dejo-mas-de-40-heridos-3609414",
       "fuente": "El Tiempo",
       "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
-      "fecha": "2026-12-14T19:54:13+00:00",
+      "fecha": "2026-12-15T15:26:47+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "6f52f457510a",
+      "titulo": "Identifican a soldado y su esposa que fueron asesinados en la masacre de Padilla, Cauca, que deja 14 muertos: ofrecen 100 millones por información",
+      "resumen": "El mayor general (r) Jorge Mora reveló las hipótesis que se manejan en el caso. Integrantes de una banda delincuencial estarían entre las víctimas.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/identifican-a-un-soldado-y-a-su-esposa-como-victimas-de-la-masacre-de-padilla-cauca-que-deja-14-muertos-ofrecen-100-millones-por-informacion-3609452",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-15T14:26:31+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -648,30 +616,14 @@
       ]
     },
     {
-      "id": "28e163ef02b3",
-      "titulo": "Fiscalía destapó entramado empresarial con el que se habría lavado plata del narcotráfico: hay cinco capturados en Medellín y Montería",
-      "resumen": "El ente acusador judicializó a personas allegadas a señalados paramilitares y narcotraficantes, quienes habrían lavado $303.000 millones.",
-      "url": "https://www.eltiempo.com/justicia/delitos/fiscalia-destapo-entramado-empresarial-con-el-que-se-habria-lavado-plata-del-narcotrafico-hay-cinco-capturados-en-medellin-y-monteria-3609278",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-14T19:37:09+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "paramilitares"
-      ]
-    },
-    {
-      "id": "0e908a85a67e",
-      "titulo": "¿Es viable extraditar a Estados Unidos a los capturados por el atentado contra Abelardo De La Espriella?",
-      "resumen": "La doble nacionalidad del presidente abrió una discusión sobre la posibilidad de que los señalados sean procesados en suelo estadounidense.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/es-viable-extraditar-a-estados-unidos-a-los-capturados-por-el-atentado-contra-abelardo-de-la-espriella-3609242",
+      "id": "9b20fae80dbe",
+      "titulo": "Videos muestran los momentos más críticos del atentado con explosivos en Inzá, Cauca",
+      "resumen": "Una explosión seguida de disparos sacudió el cierre de la feria de Inzá, en el oriente del Cauca. Hay más de 40 heridos, según reportes preliminares.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/atentado-en-las-ferias-de-inza-cauca-explosion-y-disparos-durante-concierto-dejan-decenas-de-heridos-3609396",
       "fuente": "El Tiempo",
       "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
-      "fecha": "2026-12-14T18:27:35+00:00",
+      "fecha": "2026-12-15T13:11:28+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -680,35 +632,19 @@
       ]
     },
     {
-      "id": "1dc3ed36c292",
-      "titulo": "Video | Imágenes posteriores a la masacre en Padilla, Cauca, que dejó 13 muertos y decenas de heridos, mostrarían la magnitud de la tragedia",
-      "resumen": "EL TIEMPO llegó hasta el corregimiento de Yarumales, donde la comunidad adelantaba la limpieza del inmueble.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/video-imagenes-posteriores-a-la-masacre-en-padilla-cauca-que-dejo-13-muertos-y-decenas-de-heridos-mostrarian-la-magnitud-de-la-tragedia-3609216",
+      "id": "c540ac8f260a",
+      "titulo": "Alias El Cura, temido exjefe paramilitar por quien el Gobierno ofrece hasta $4.000 millones de recompensa",
+      "resumen": "Elkin Casarrubia Posada, señalado como el tercer cabecilla del ‘clan del Golfo’, se desmovilizó en 2004 y compareció ante Justicia y Paz.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/alias-el-cura-temido-exjefe-paramilitar-por-quien-el-gobierno-ofrece-hasta-4-000-millones-de-recompensa-3609405",
       "fuente": "El Tiempo",
       "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
-      "fecha": "2026-12-14T17:09:32+00:00",
+      "fecha": "2026-12-15T12:05:27+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "masacre"
-      ]
-    },
-    {
-      "id": "6c6565d827c7",
-      "titulo": "¿Quién es el quinto hombre presentado junto a los capturados por el atentado contra el presidente Abelardo De La Espriella?",
-      "resumen": "Esta persona estaría vinculada al frente Franco Benavides y es investigada por el atentado contra un peaje en Nariño.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/quien-es-el-quinto-hombre-presentado-junto-a-los-capturados-por-el-atentado-contra-el-presidente-3609219",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-14T16:31:04+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
+        "clan del golfo"
       ]
     },
     {
@@ -725,22 +661,6 @@
       ],
       "palabras_clave": [
         "acuerdo de paz"
-      ]
-    },
-    {
-      "id": "c6cf0eca64a0",
-      "titulo": "El FBI se suma a la investigación por atentado contra el presidente De La Espriella",
-      "resumen": "Tras la captura de cuatro personas, las autoridades buscan identificar a quienes ordenaron el ataque del en Pasto y avanzar con la extradición.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/el-fbi-se-suma-a-la-investigacion-por-atentado-contra-el-presidente-de-la-espriella-3609165",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-14T14:01:07+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
       ]
     },
     {
