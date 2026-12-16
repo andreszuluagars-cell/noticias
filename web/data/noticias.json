@@ -1,7 +1,7 @@
 {
-  "generado_en": "2026-12-16T04:49:07.305029+00:00",
-  "total_revisadas": 314,
-  "total_relevantes": 47,
+  "generado_en": "2026-12-16T19:59:39.950946+00:00",
+  "total_revisadas": 318,
+  "total_relevantes": 42,
   "noticias": [
     {
       "id": "1b87b5313227",
@@ -11,7 +11,7 @@
       "fuente": "La Nación",
       "seccion": "El Mundo (Argentina)",
       "region": "internacional",
-      "fecha": "2026-12-16T04:49:04.546880+00:00",
+      "fecha": "2026-12-16T19:59:37.711947+00:00",
       "temas": [
         "Internacional"
       ],
@@ -27,7 +27,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:01.319644+00:00",
+      "fecha": "2026-12-16T19:59:35.634266+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -43,12 +43,44 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:01.319637+00:00",
+      "fecha": "2026-12-16T19:59:35.634259+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "ataque armado"
+      ]
+    },
+    {
+      "id": "d87a97498b5b",
+      "titulo": "No cesa la violencia: ataque con drones explosivos del Eln deja seis militares muertos en Ábrego, Norte de Santander",
+      "resumen": "",
+      "url": "https://laopinion.co/judicial/no-cesa-la-violencia-ataque-con-drones-explosivos-del-eln-deja-seis-militares-muertos-en",
+      "fuente": "La Opinión",
+      "seccion": "Judicial",
+      "region": "nacional",
+      "fecha": "2026-12-16T19:59:35.634198+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "eln"
+      ]
+    },
+    {
+      "id": "13fae0b30e17",
+      "titulo": "Tras ataque con drones explosivos en Ábrego, Mindefensa anuncia avances en sistemas antidrones",
+      "resumen": "",
+      "url": "https://laopinion.co/judicial/tras-ataque-con-drones-explosivos-en-abrego-mindefensa-anuncia-avances-en-sistemas",
+      "fuente": "La Opinión",
+      "seccion": "Judicial",
+      "region": "nacional",
+      "fecha": "2026-12-16T19:59:35.634188+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "explosivos"
       ]
     },
     {
@@ -59,7 +91,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.504371+00:00",
+      "fecha": "2026-12-16T19:59:35.096635+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -75,7 +107,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.504348+00:00",
+      "fecha": "2026-12-16T19:59:35.096610+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -91,7 +123,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.504325+00:00",
+      "fecha": "2026-12-16T19:59:35.096587+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -107,7 +139,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.504301+00:00",
+      "fecha": "2026-12-16T19:59:35.096562+00:00",
       "temas": [
         "DDHH"
       ],
@@ -123,7 +155,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.504278+00:00",
+      "fecha": "2026-12-16T19:59:35.096537+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -139,7 +171,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.504208+00:00",
+      "fecha": "2026-12-16T19:59:35.096464+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -155,7 +187,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.504185+00:00",
+      "fecha": "2026-12-16T19:59:35.096438+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -171,7 +203,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.504161+00:00",
+      "fecha": "2026-12-16T19:59:35.096411+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -189,7 +221,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.504135+00:00",
+      "fecha": "2026-12-16T19:59:35.096383+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -205,7 +237,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.504097+00:00",
+      "fecha": "2026-12-16T19:59:35.096327+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -214,30 +246,14 @@
       ]
     },
     {
-      "id": "dd316e43e379",
-      "titulo": "A 63 se elevó cifra de heridos tras ataque terrorista de disidencias en Inzá, Cauca",
+      "id": "a3706ed055cb",
+      "titulo": "Revelan detalles inéditos de alias Crosty y el atentado fallido a De La Espriella: esto les hicieron por no matar al presidente",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/a-63-se-elevo-cifra-de-heridos-tras-ataque-terrorista-de-disidencias-en-inza-cauca/202654/",
+      "url": "https://semana.com/nacion/articulo/revelan-detalles-ineditos-de-alias-crosty-y-el-atentado-fallido-a-de-la-espriella-esto-les-hicieron-por-no-matar-al-presidente/202657/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.153977+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "disidencias"
-      ]
-    },
-    {
-      "id": "ec89141ec3ac",
-      "titulo": "Protegida de la paz total de Petro es una de las capturadas por atentado al presidente Abelardo De La Espriella",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/protegida-de-la-paz-total-de-petro-es-capturada-por-atentado-al-presidente-abelardo-de-la-espriella/202647/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.153966+00:00",
+      "fecha": "2026-12-16T19:59:34.913593+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -246,14 +262,14 @@
       ]
     },
     {
-      "id": "a5d997c64d1d",
-      "titulo": "Quinta captura por atentado al presidente De La Espriella en Pasto: hijo de dueña de la casa fue detenido",
+      "id": "96f8210b295f",
+      "titulo": "Aparece video clave de la supuesta participación de alias Crosty en el fallido atentado contra De La Espriella",
       "resumen": "",
-      "url": "https://semana.com/nacion/cali/articulo/quinta-captura-por-atentado-al-presidente-de-la-espriella-en-pasto-hijo-de-duena-de-la-casa-fue-detenido/202628/",
+      "url": "https://semana.com/nacion/articulo/aparece-video-clave-de-la-supuesta-participacion-de-alias-crosty-en-el-fallido-atentado-en-contra-de-la-espriella/202616/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.153938+00:00",
+      "fecha": "2026-12-16T19:59:34.913453+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -262,14 +278,14 @@
       ]
     },
     {
-      "id": "79e1d28499a3",
-      "titulo": "“Busca un acuerdo”: el quinto detenido por el atentado al presidente Abelardo De La Espriella quiere “ayudar a su mamá”",
+      "id": "f18af2c2658f",
+      "titulo": "A prisión alias Crosty por atentado contra el presidente Abelardo De La Espriella en Nariño",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/busca-un-acuerdo-el-quinto-detenido-por-el-atentado-al-presidente-abelardo-de-la-espriella-quiere-ayudar-a-su-mama/202635/",
+      "url": "https://semana.com/nacion/articulo/a-prision-alias-crosty-por-atentado-contra-el-presidente-abelardo-de-la-espriella-en-narino/202615/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.153904+00:00",
+      "fecha": "2026-12-16T19:59:34.913424+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -278,99 +294,19 @@
       ]
     },
     {
-      "id": "5d21adf94622",
-      "titulo": "Nuevo ataque contra la Fuerza Pública: lanzan explosivos a subestación de Policía en Tibú, Norte de Santander",
+      "id": "47bf1758afe8",
+      "titulo": "Cayeron Los Falsos, la banda que se hacía pasar por el Clan del Golfo para extorsionar en Tolima",
       "resumen": "",
-      "url": "https://semana.com/nacion/cucuta/articulo/nuevo-ataque-contra-la-fuerza-publica-lanzan-explosivos-a-subestacion-de-policia-en-tibu-norte-de-santander/202616/",
+      "url": "https://semana.com/nacion/articulo/cayeron-los-falsos-la-banda-que-se-hacia-pasar-por-el-clan-del-golfo-para-extorsionar-en-tolima/202626/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.153896+00:00",
+      "fecha": "2026-12-16T19:59:34.913414+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "explosivos"
-      ]
-    },
-    {
-      "id": "ffb405635ca5",
-      "titulo": "Sandra Ramírez ejerció un “poder de facto” dentro de las Farc, concluye la resolución de la JEP contra la exsenadora",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/sandra-ramirez-ejercio-un-poder-de-facto-dentro-de-las-farc-concluye-la-resolucion-de-la-jep-contra-la-exsenadora/202603/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.153869+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "farc"
-      ]
-    },
-    {
-      "id": "3486a9535bd2",
-      "titulo": "Fico Gutiérrez reaccionó a captura de peligrosa banda dedicada al secuestro y extorsión en Medellín: “Vamos por más”",
-      "resumen": "",
-      "url": "https://semana.com/nacion/medellin/articulo/fico-gutierrez-reacciono-a-captura-de-peligrosa-banda-dedicada-al-secuestro-y-extorsion-en-medellin-vamos-por-mas/202611/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.153824+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "secuestro"
-      ]
-    },
-    {
-      "id": "52fb9b725c42",
-      "titulo": "JEP citó al general (r) Iván Ramírez Quintero para que reconozca sus vínculos con grupos paramilitares",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/jep-cito-al-general-r-ivan-ramirez-quintero-para-que-reconozca-sus-vinculos-con-grupos-paramilitares/202607/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.153799+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "paramilitares"
-      ]
-    },
-    {
-      "id": "80b3a292ec2e",
-      "titulo": "Estos son los videos que demostrarían la participación de los capturados en el atentado contra el presidente De La Espriella",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/estos-son-los-videos-que-demostrarian-la-participacion-de-los-capturados-en-el-atentado-contra-el-presidente-de-la-espriella/202645/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.153745+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "57466ee9a208",
-      "titulo": "Capturaron a alias Camilo, gestor de paz del Gobierno Petro, por extorsionar para permitir el uso del agua en la Sierra Nevada",
-      "resumen": "",
-      "url": "https://semana.com/nacion/barranquilla/articulo/capturaron-a-alias-camilo-gestor-de-paz-del-gobierno-petro-por-extorsionar-para-permitir-el-uso-del-agua-en-la-sierra-nevada/202616/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-16T04:49:00.153734+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "gestor de paz"
+        "clan del golfo"
       ]
     },
     {
@@ -381,7 +317,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T04:48:59.730880+00:00",
+      "fecha": "2026-12-16T19:59:34.561457+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -397,7 +333,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T04:48:59.730875+00:00",
+      "fecha": "2026-12-16T19:59:34.561453+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -413,7 +349,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T04:48:59.730871+00:00",
+      "fecha": "2026-12-16T19:59:34.561449+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -429,7 +365,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T04:48:59.730854+00:00",
+      "fecha": "2026-12-16T19:59:34.561430+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -445,7 +381,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T04:48:59.730851+00:00",
+      "fecha": "2026-12-16T19:59:34.561426+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -461,7 +397,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T04:48:59.730844+00:00",
+      "fecha": "2026-12-16T19:59:34.561415+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -477,7 +413,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T04:48:59.730837+00:00",
+      "fecha": "2026-12-16T19:59:34.561406+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -493,7 +429,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T04:48:59.730781+00:00",
+      "fecha": "2026-12-16T19:59:34.561329+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -509,7 +445,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T04:48:59.730772+00:00",
+      "fecha": "2026-12-16T19:59:34.561318+00:00",
       "temas": [
         "DDHH"
       ],
@@ -525,7 +461,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T04:48:59.730766+00:00",
+      "fecha": "2026-12-16T19:59:34.561312+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -536,19 +472,69 @@
       ]
     },
     {
-      "id": "2facc87955ee",
-      "titulo": "Resultados Lotería de la Cruz Roja martes 15 de diciembre de 2026: números ganadores del premio mayor",
-      "resumen": "Esta lotería colombiana realiza un sorteo a la semana, todos los martes, en los que se puede ganar varios miles de millones de pesos",
-      "url": "https://www.infobae.com/colombia/2026/12/16/resultados-loteria-de-la-cruz-roja-martes-15-de-diciembre-de-2026-numeros-ganadores-del-premio-mayor/",
-      "fuente": "Infobae",
-      "seccion": "Mundo (Argentina)",
-      "region": "internacional",
-      "fecha": "2026-12-16T04:31:21+00:00",
+      "id": "55716ffac285",
+      "titulo": "JEP envía a la UIA al coronel (r) Jairo Bocanegra y alias ‘El Diablo’: podrían recibir hasta 20 años por crímenes en la Comuna 13",
+      "resumen": "El coronel retirado Bocanegra y el sargento Dagoberto Bermúdez fueron señalados como máximos responsables de crímenes de guerra en Medellín.",
+      "url": "https://www.eltiempo.com/justicia/jep-colombia/jep-envia-a-la-uia-al-coronel-jairo-bocanegra-y-alias-el-diablo-podrian-recibir-hasta-20-anos-por-crimenes-en-la-comuna-3609801",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-16T19:15:33+00:00",
       "temas": [
-        "Internacional"
+        "Conflicto armado",
+        "DIH"
       ],
       "palabras_clave": [
-        "cruz roja"
+        "crimenes de guerra",
+        "jep"
+      ]
+    },
+    {
+      "id": "bb74bf5fa37d",
+      "titulo": "Una granada, un apartamento y más enredos de alias 'Crosty', implicado en el atentado contra el presidente Abelardo De La Espriella",
+      "resumen": "La Fiscalía aportó video de una motocicleta AKT 125 NKD; Mendoza y Ospina fueron capturados el 10 de diciembre con cuatro detonadores.",
+      "url": "https://www.eltiempo.com/justicia/delitos/una-granada-un-apartamento-y-mas-enredos-de-alias-crosty-implicado-en-el-atentado-contra-el-presidente-abelardo-de-la-espriella-3609830",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-16T19:04:53+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "639059000df8",
+      "titulo": "A la cárcel alias Crosty, el quinto capturado por el atentado que iba dirigido contra el presidente De La Espriella en Pasto",
+      "resumen": "Según la Fiscalía, Andrés Felipe Benavides habría participado en el plan criminal para atentar contra el primer mandatario.",
+      "url": "https://www.eltiempo.com/justicia/delitos/a-la-carcel-alias-crosty-el-quinto-capturado-por-el-atentado-contra-el-presidente-de-la-espriella-en-pasto-3609818",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-16T18:01:57+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "aa84bf7f198b",
+      "titulo": "Las preguntas que deja el caso Sandra Ramírez en la JEP: ¿Donde está? ¿Será condenada a 20 años? ¿Aún puede decir la verdad?",
+      "resumen": "La JEP la remitió a la UIA por negar crímenes de reclutamientos de menores de edad, pero la ley aun le permite obtener beneficios ¿De qué se trata?",
+      "url": "https://www.eltiempo.com/justicia/jep-colombia/las-preguntas-que-deja-el-caso-sandra-ramirez-en-la-jep-donde-esta-sera-condenada-a-20-anos-aun-puede-decir-la-verdad-3609784",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-16T16:19:28+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "jep"
       ]
     },
     {
@@ -565,22 +551,6 @@
       ],
       "palabras_clave": [
         "disidencias"
-      ]
-    },
-    {
-      "id": "bf48eeddc4fe",
-      "titulo": "Deisy Guanaro, víctima de las Farc, se pronunció tras la decisión de la JEP de llevar a juicio a Sandra Ramírez: 'Tiene que decir la verdad'",
-      "resumen": "El caso de la excongresista y exintegrante de la guerrilla estará en la Unidad de Investigación y Acusación tras no aceptar acusaciones.",
-      "url": "https://www.eltiempo.com/justicia/jep-colombia/deisy-guanaro-victima-de-las-farc-se-pronuncio-tras-la-decision-de-la-jep-de-llevar-a-juicio-a-sandra-ramirez-tiene-que-decir-la-verdad-3609562",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-15T20:51:10+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "farc"
       ]
     },
     {
@@ -616,38 +586,6 @@
       ]
     },
     {
-      "id": "9b20fae80dbe",
-      "titulo": "Videos muestran los momentos más críticos del atentado con explosivos en Inzá, Cauca",
-      "resumen": "Una explosión seguida de disparos sacudió el cierre de la feria de Inzá, en el oriente del Cauca. Hay más de 40 heridos, según reportes preliminares.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/atentado-en-las-ferias-de-inza-cauca-explosion-y-disparos-durante-concierto-dejan-decenas-de-heridos-3609396",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-15T13:11:28+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "c540ac8f260a",
-      "titulo": "Alias El Cura, temido exjefe paramilitar por quien el Gobierno ofrece hasta $4.000 millones de recompensa",
-      "resumen": "Elkin Casarrubia Posada, señalado como el tercer cabecilla del ‘clan del Golfo’, se desmovilizó en 2004 y compareció ante Justicia y Paz.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/alias-el-cura-temido-exjefe-paramilitar-por-quien-el-gobierno-ofrece-hasta-4-000-millones-de-recompensa-3609405",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-15T12:05:27+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "clan del golfo"
-      ]
-    },
-    {
       "id": "cd31ce4fa3d5",
       "titulo": "Piscicultura y transformación de la madera, los proyectos productivos que impulsan firmantes de paz en el Chocó",
       "resumen": "El departamento cuenta con 231 firmantes del Acuerdo de Paz, de los cuales 42 son mujeres y 142 se reconocen como afrocolombianos o negros.",
@@ -661,22 +599,6 @@
       ],
       "palabras_clave": [
         "acuerdo de paz"
-      ]
-    },
-    {
-      "id": "2e0bc85315d9",
-      "titulo": "Un G-20 a la medida de Donald Trump",
-      "resumen": "La cita se centrará en los intereses nacionales de EEUU y se reunirá con los líderes afines. Además vuelve a calentar el tema de la guerra de Ucrania invitando a Putin por videoconferencia y atancando a Zelenski Leer",
-      "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e8491e4d4d8a02a8b459b.html",
-      "fuente": "El Mundo",
-      "seccion": "Internacional (España)",
-      "region": "internacional",
-      "fecha": "2026-12-13T21:46:30+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "guerra de ucrania"
       ]
     },
     {
