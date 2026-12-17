@@ -1,54 +1,38 @@
 {
-  "generado_en": "2026-12-16T19:59:39.950946+00:00",
-  "total_revisadas": 318,
-  "total_relevantes": 42,
+  "generado_en": "2026-12-17T16:47:31.504840+00:00",
+  "total_revisadas": 316,
+  "total_relevantes": 36,
   "noticias": [
     {
-      "id": "1b87b5313227",
-      "titulo": "Zelensky prometió dejar el cargo si Rusia pone fin a la guerra en Ucrania",
+      "id": "c3f31cf25626",
+      "titulo": "Corte Penal Internacional emite órdenes de arresto contra mandos militares de Venezuela por crímenes de lesa humanidad",
       "resumen": "",
-      "url": "https://lanacion.com.ar/el-mundo/zelensky-dice-que-esta-dispuesto-a-dejar-el-cargo-si-rusia-pone-fin-a-la-guerra-nid15122026/",
-      "fuente": "La Nación",
-      "seccion": "El Mundo (Argentina)",
+      "url": "https://elcomercio.pe/mundo/europa/corte-penal-internacional-cpi-emite-ordenes-de-arresto-contra-mandos-militares-de-venezuela-por-crimenes-de-lesa-humanidad-nicolas-maduro-ivan-hernandez-dala-alexander-granko-arteaga-noticia/",
+      "fuente": "El Comercio",
+      "seccion": "Mundo (Perú)",
       "region": "internacional",
-      "fecha": "2026-12-16T19:59:37.711947+00:00",
+      "fecha": "2026-12-17T16:47:29.645177+00:00",
       "temas": [
         "Internacional"
       ],
       "palabras_clave": [
-        "guerra en ucrania"
+        "corte penal internacional"
       ]
     },
     {
-      "id": "00b8c61591a0",
-      "titulo": "Ataque armado contra un vehículo dejó a tres personas muertas en Villa del Rosario",
+      "id": "2c5c9ad1dfeb",
+      "titulo": "“Poner fin a la impunidad”.Golpe al chavismo: la Corte Penal Internacional pide la captura de dos hombres clave de Maduro",
       "resumen": "",
-      "url": "https://laopinion.co/judicial/ataque-armado-contra-un-vehiculo-dejo-tres-personas-muertas-en-villa-del-rosario",
-      "fuente": "La Opinión",
-      "seccion": "Judicial",
-      "region": "nacional",
-      "fecha": "2026-12-16T19:59:35.634266+00:00",
+      "url": "https://lanacion.com.ar/el-mundo/la-corte-penal-internacional-revelo-ordenes-de-captura-contra-dos-altos-mandos-militares-de-maduro-nid17122026/",
+      "fuente": "La Nación",
+      "seccion": "El Mundo (Argentina)",
+      "region": "internacional",
+      "fecha": "2026-12-17T16:47:29.341354+00:00",
       "temas": [
-        "Conflicto armado"
+        "Internacional"
       ],
       "palabras_clave": [
-        "ataque armado"
-      ]
-    },
-    {
-      "id": "3665d2eb8de7",
-      "titulo": "Ataque armado contra la Policía en Los Patios dejó a un uniformado muerto y dos heridos",
-      "resumen": "",
-      "url": "https://laopinion.co/judicial/ataque-armado-contra-la-policia-en-los-patios-dejo-un-uniformado-muerto-y-dos-heridos",
-      "fuente": "La Opinión",
-      "seccion": "Judicial",
-      "region": "nacional",
-      "fecha": "2026-12-16T19:59:35.634259+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "ataque armado"
+        "corte penal internacional"
       ]
     },
     {
@@ -59,7 +43,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:35.634198+00:00",
+      "fecha": "2026-12-17T16:47:27.523108+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -75,7 +59,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:35.634188+00:00",
+      "fecha": "2026-12-17T16:47:27.523100+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -84,176 +68,62 @@
       ]
     },
     {
-      "id": "052847bd251f",
-      "titulo": "“La JEP es una afrenta a la democracia”: De la Espriella arremete nuevamente contra la jurisdicción; esta vez por orden de arresto contra MinMinas",
+      "id": "b21bfd2ab030",
+      "titulo": "Un uniformado herido dejó hostigamiento a estación de Policía en Trigal del Norte, Cúcuta",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/de-la-espriella-critica-jep-orden-arresto-minminas-GP44783500",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
+      "url": "https://laopinion.co/judicial/un-uniformado-herido-dejo-hostigamiento-estacion-de-policia-en-trigal-del-norte-cucuta",
+      "fuente": "La Opinión",
+      "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:35.096635+00:00",
+      "fecha": "2026-12-17T16:47:27.523052+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "jep"
+        "hostigamiento"
       ]
     },
     {
-      "id": "d1ecb8339893",
-      "titulo": "Venganza por homicidio de familiar de un terrorista habría provocado la masacre de Padilla",
+      "id": "fea170281797",
+      "titulo": "Déficit de 100.000 efectivos de Fuerza Pública empezó en Acuerdo de Paz con Farc, según Acore",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/masacre-padilla-cauca-venganza-por-muerte-de-familiar-disidencia-dagoberto-ramos-NP44783943",
+      "url": "https://elcolombiano.com/colombia/deficit-100000-efectivos-fuerza-publica-causas-acuerdo-farc-paz-total-acore-LI44912393",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:35.096610+00:00",
+      "fecha": "2026-12-17T16:47:27.116036+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "masacre"
-      ]
-    },
-    {
-      "id": "26c8d5051fae",
-      "titulo": "Alfonso Prada busca que le devuelvan a la JEP los $170.000 millones con demanda ante la Corte Constitucional",
-      "resumen": "",
-      "url": "https://elcolombiano.com/colombia/demanda-corte-constitucional-presupuesto-jep-JP44788054",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-16T19:59:35.096587+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "jep"
-      ]
-    },
-    {
-      "id": "7f42ae1e13ad",
-      "titulo": "Dos líderes sociales asesinados en 48 horas en la misma invasión de Caucasia, Antioquia: ¿qué está pasando en el Bajo Cauca?",
-      "resumen": "",
-      "url": "https://elcolombiano.com/antioquia/asesinato-lider-social-caucasia-antioquia-conflicto-armado-GO44795003",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-16T19:59:35.096562+00:00",
-      "temas": [
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "lideres sociales"
-      ]
-    },
-    {
-      "id": "6ad67b763a3a",
-      "titulo": "Desmantelaron entramado que habría lavado más de $300.000 millones de los paramilitares: capturaron a cinco personas",
-      "resumen": "",
-      "url": "https://elcolombiano.com/medellin/red-criminal-lavado-de-activos-clan-del-golfo-y-autodefensas-fue-desmantelada-por-fiscalia-NO44795976",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-16T19:59:35.096537+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "paramilitares"
-      ]
-    },
-    {
-      "id": "0d65dc44926c",
-      "titulo": "¿Bajo qué cargos podrían acusar en Estados Unidos a sospechosos del atentado en Pasto a De la Espriella?",
-      "resumen": "",
-      "url": "https://elcolombiano.com/colombia/extradicion-atentado-abelardo-espriella-que-cargos-acusarian-sospechosos-OO44799241",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-16T19:59:35.096464+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "f21cddfa631b",
-      "titulo": "Cinco días sin energía llevan más de 30 familias en Valdivia tras operativo contra grupos armados",
-      "resumen": "",
-      "url": "https://elcolombiano.com/antioquia/cinco-dias-sin-energia-familias-valdivia-operativo-bombardeo-grupos-armados-IJ44818462",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-16T19:59:35.096438+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "grupos armados"
-      ]
-    },
-    {
-      "id": "3cb54aea0422",
-      "titulo": "Falsos positivos y perfilamiento a civiles como milicianos de Farc comprometen al actual director de la DNI",
-      "resumen": "",
-      "url": "https://elcolombiano.com/colombia/falsos-positivos-perfilamientos-milicianos-farc-director-dni-jorge-andres-zuluaga-GK44822721",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-16T19:59:35.096411+00:00",
-      "temas": [
-        "Conflicto armado",
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "falsos positivos",
         "farc"
       ]
     },
     {
-      "id": "b461345028e2",
-      "titulo": "MinDefensa confirma que masacre en Padilla, Cauca, fue por ajuste de cuentas entre disidencias de las Farc",
+      "id": "6b2f07abf579",
+      "titulo": "La JEP destapa el entramado que permitió la expansión paramilitar en Ituango, Antioquia, entre 1996 y 1998",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/masacre-en-padilla-cauca-asi-va-la-investigacion-judicial-del-caso-MK44825238",
+      "url": "https://elcolombiano.com/antioquia/jep-destapa-entramado-que-permitio-expansion-paramilitar-en-ituango-antioquia-JI44917824",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:35.096383+00:00",
+      "fecha": "2026-12-17T16:47:27.116014+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "disidencias"
+        "paramilitar"
       ]
     },
     {
-      "id": "aab9db2ccac4",
-      "titulo": "Gobernación del Cauca ofreció $100 millones de recompensa para esclarecer masacre de 14 jóvenes en Padilla, Cauca",
+      "id": "bc1a41dab734",
+      "titulo": "Envían a la cárcel a alias Crosty, quinto capturado por el atentado contra De la Espriella en Pasto",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/gobernacion-cauca-ofrece-100-millones-recompensa-esclarecer-masacre-14-jovenes-padilla-cauca-KK44826826",
+      "url": "https://elcolombiano.com/colombia/envian-a-la-carcel-a-alias-crosty-quinto-capturado-atentado-de-la-espriella-en-pasto-IL44923380",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:35.096327+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "masacre"
-      ]
-    },
-    {
-      "id": "a3706ed055cb",
-      "titulo": "Revelan detalles inéditos de alias Crosty y el atentado fallido a De La Espriella: esto les hicieron por no matar al presidente",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/revelan-detalles-ineditos-de-alias-crosty-y-el-atentado-fallido-a-de-la-espriella-esto-les-hicieron-por-no-matar-al-presidente/202657/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-16T19:59:34.913593+00:00",
+      "fecha": "2026-12-17T16:47:27.115992+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -262,14 +132,62 @@
       ]
     },
     {
-      "id": "96f8210b295f",
-      "titulo": "Aparece video clave de la supuesta participación de alias Crosty en el fallido atentado contra De La Espriella",
+      "id": "ae716a639680",
+      "titulo": "¿Dónde está Sandra Ramírez? JEP la busca en medio de denuncias por abusos sexuales en las Farc",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/aparece-video-clave-de-la-supuesta-participacion-de-alias-crosty-en-el-fallido-atentado-en-contra-de-la-espriella/202616/",
+      "url": "https://elcolombiano.com/colombia/sandra-ramirez-jep-no-sabe-donde-esta-la-busca-NM44951387",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
+      "region": "nacional",
+      "fecha": "2026-12-17T16:47:27.115917+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "farc"
+      ]
+    },
+    {
+      "id": "28d5beea0a12",
+      "titulo": "Él es alias Gabino, uno de los máximos jefes del ELN por quien el Gobierno ofrece 4.000 millones de recompensa",
+      "resumen": "",
+      "url": "https://elcolombiano.com/colombia/gobierno-abelardo-de-la-espriella-recompensa-alias-gabino-eln-NP44961048",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
+      "region": "nacional",
+      "fecha": "2026-12-17T16:47:27.115892+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "eln"
+      ]
+    },
+    {
+      "id": "f5b0cc212804",
+      "titulo": "Deisy Guanaro recordó lo que Sandra Ramírez la obligó a hacer a los 12 años tras ser reclutada por las Farc: “No quiero compasión”",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/deisy-guanaro-recordo-lo-que-sandra-ramirez-la-obligo-a-hacer-a-los-12-anos-tras-ser-reclutada-por-las-farc-no-quiero-compasion/202648/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:34.913453+00:00",
+      "fecha": "2026-12-17T16:47:26.945436+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "farc"
+      ]
+    },
+    {
+      "id": "182f461bef3f",
+      "titulo": "Un muerto y tres heridos tras atentado terrorista contra vehículo del Ejército en Yumbo, Valle del Cauca",
+      "resumen": "",
+      "url": "https://semana.com/nacion/cali/articulo/atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca/202615/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-17T16:47:26.945337+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -278,35 +196,35 @@
       ]
     },
     {
-      "id": "f18af2c2658f",
-      "titulo": "A prisión alias Crosty por atentado contra el presidente Abelardo De La Espriella en Nariño",
+      "id": "770dc4ee3bbd",
+      "titulo": "Revelan hacia dónde se habría fugado Sandra Ramírez, viuda de Tirofijo: “Yo sé que la JEP se va a enfurecer”",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/a-prision-alias-crosty-por-atentado-contra-el-presidente-abelardo-de-la-espriella-en-narino/202615/",
+      "url": "https://semana.com/nacion/articulo/revelan-hacia-donde-se-habria-fugado-sandra-ramirez-viuda-de-tirofijo-yo-se-que-la-jep-se-va-a-enfurecer/202622/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:34.913424+00:00",
+      "fecha": "2026-12-17T16:47:26.945313+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "jep"
+      ]
+    },
+    {
+      "id": "d1f2fabdc2a4",
+      "titulo": "“Cobardes”: Alcalde de Cali reaccionó al atentado terrorista contra vehículo del Ejército en Yumbo, Valle del Cauca",
+      "resumen": "",
+      "url": "https://semana.com/nacion/cali/articulo/alcalde-de-cali-reacciono-al-atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca-cobardes/202633/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-17T16:47:26.945267+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "atentado"
-      ]
-    },
-    {
-      "id": "47bf1758afe8",
-      "titulo": "Cayeron Los Falsos, la banda que se hacía pasar por el Clan del Golfo para extorsionar en Tolima",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/cayeron-los-falsos-la-banda-que-se-hacia-pasar-por-el-clan-del-golfo-para-extorsionar-en-tolima/202626/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-16T19:59:34.913414+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "clan del golfo"
       ]
     },
     {
@@ -317,7 +235,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:34.561457+00:00",
+      "fecha": "2026-12-17T16:47:26.482971+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -333,7 +251,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:34.561453+00:00",
+      "fecha": "2026-12-17T16:47:26.482966+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -349,7 +267,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:34.561449+00:00",
+      "fecha": "2026-12-17T16:47:26.482963+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -365,7 +283,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:34.561430+00:00",
+      "fecha": "2026-12-17T16:47:26.482945+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -381,7 +299,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:34.561426+00:00",
+      "fecha": "2026-12-17T16:47:26.482942+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -397,7 +315,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:34.561415+00:00",
+      "fecha": "2026-12-17T16:47:26.482933+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -413,7 +331,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:34.561406+00:00",
+      "fecha": "2026-12-17T16:47:26.482926+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -429,7 +347,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:34.561329+00:00",
+      "fecha": "2026-12-17T16:47:26.482868+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -445,7 +363,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:34.561318+00:00",
+      "fecha": "2026-12-17T16:47:26.482859+00:00",
       "temas": [
         "DDHH"
       ],
@@ -461,7 +379,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-16T19:59:34.561312+00:00",
+      "fecha": "2026-12-17T16:47:26.482853+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -472,69 +390,85 @@
       ]
     },
     {
-      "id": "55716ffac285",
-      "titulo": "JEP envía a la UIA al coronel (r) Jairo Bocanegra y alias ‘El Diablo’: podrían recibir hasta 20 años por crímenes en la Comuna 13",
-      "resumen": "El coronel retirado Bocanegra y el sargento Dagoberto Bermúdez fueron señalados como máximos responsables de crímenes de guerra en Medellín.",
-      "url": "https://www.eltiempo.com/justicia/jep-colombia/jep-envia-a-la-uia-al-coronel-jairo-bocanegra-y-alias-el-diablo-podrian-recibir-hasta-20-anos-por-crimenes-en-la-comuna-3609801",
+      "id": "7b2f477c3063",
+      "titulo": "El presidente Abelardo De La Espriella ofrece $4.000 millones por alias Gabino, cabecilla del Eln: ¿Dónde está?",
+      "resumen": "La recompensa por Nicolás Rodríguez Bautista se suma a la búsqueda de Interpol que tiene activa desde 2018.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/el-presidente-abelardo-de-la-espriella-ofrece-4-000-millones-por-alias-gabino-cabecilla-del-eln-donde-esta-3610040",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-17T15:02:25+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "eln"
+      ]
+    },
+    {
+      "id": "bb2adcd0936b",
+      "titulo": "Las armas que entregaron seis integrantes del ‘clan del Golfo’ que se sometieron a la justicia en el Bajo Cauca antioqueño",
+      "resumen": "En medio de la operación, el Ejército reportó la recuperación de 1.646 cartuchos de diferentes calibres y material de comunicaciones e intendencia.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/las-armas-que-entregaron-seis-integrantes-del-clan-del-golfo-que-se-sometieron-a-la-justicia-en-el-bajo-cauca-antioqueno-3610015",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-17T14:22:50+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "clan del golfo"
+      ]
+    },
+    {
+      "id": "58f802266e47",
+      "titulo": "Drones, explosivos y menores heridos: la advertencia de Naciones Unidas por la violencia armada en Colombia",
+      "resumen": "La ONU alertó por el uso de drones en varias regiones del país y exigió a los grupos armados respetar a la población civil.",
+      "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/drones-explosivos-y-menores-heridos-la-grave-alerta-de-naciones-unidas-por-la-violencia-armada-en-colombia-3609985",
       "fuente": "El Tiempo",
       "seccion": "Justicia",
       "region": "nacional",
-      "fecha": "2026-12-16T19:15:33+00:00",
+      "fecha": "2026-12-17T12:49:29+00:00",
       "temas": [
         "Conflicto armado",
         "DIH"
       ],
       "palabras_clave": [
-        "crimenes de guerra",
-        "jep"
+        "grupos armados",
+        "poblacion civil"
       ]
     },
     {
-      "id": "bb74bf5fa37d",
-      "titulo": "Una granada, un apartamento y más enredos de alias 'Crosty', implicado en el atentado contra el presidente Abelardo De La Espriella",
-      "resumen": "La Fiscalía aportó video de una motocicleta AKT 125 NKD; Mendoza y Ospina fueron capturados el 10 de diciembre con cuatro detonadores.",
-      "url": "https://www.eltiempo.com/justicia/delitos/una-granada-un-apartamento-y-mas-enredos-de-alias-crosty-implicado-en-el-atentado-contra-el-presidente-abelardo-de-la-espriella-3609830",
+      "id": "e9753d8cf56e",
+      "titulo": "Hay un nuevo condenado por el crimen contra los periodistas ecuatorianos de El Comercio en 2018: ¿De quién se trata?",
+      "resumen": "Tras siete años de proceso, un juzgado de Tumaco declaró responsable a alias ‘Barbas’ por el secuestro del equipo. Sin embargo, está libre.",
+      "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/hay-un-nuevo-condenado-por-el-crimen-contra-los-periodistas-ecuatorianos-de-el-comercio-en-2018-de-quien-se-trata-3609979",
       "fuente": "El Tiempo",
       "seccion": "Justicia",
       "region": "nacional",
-      "fecha": "2026-12-16T19:04:53+00:00",
+      "fecha": "2026-12-17T12:29:07+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "atentado"
+        "secuestro"
       ]
     },
     {
-      "id": "639059000df8",
-      "titulo": "A la cárcel alias Crosty, el quinto capturado por el atentado que iba dirigido contra el presidente De La Espriella en Pasto",
-      "resumen": "Según la Fiscalía, Andrés Felipe Benavides habría participado en el plan criminal para atentar contra el primer mandatario.",
-      "url": "https://www.eltiempo.com/justicia/delitos/a-la-carcel-alias-crosty-el-quinto-capturado-por-el-atentado-contra-el-presidente-de-la-espriella-en-pasto-3609818",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-16T18:01:57+00:00",
+      "id": "7577781bd947",
+      "titulo": "Detenidos cinco miembros del ejército japonés tras la muerte de un soldado en un entrenamiento privado",
+      "resumen": "La televisión pública NHK afirmó que el fallecido y un segundo participante  fueron sometidos a un \"entrenamiento de simulación de tortura\" durante varios días Leer",
+      "url": "https://www.elmundo.es/internacional/2026/12/17/6b238221fc6c83f3518b45ac.html",
+      "fuente": "El Mundo",
+      "seccion": "Internacional (España)",
+      "region": "internacional",
+      "fecha": "2026-12-17T07:11:10+00:00",
       "temas": [
-        "Conflicto armado"
+        "Internacional"
       ],
       "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "aa84bf7f198b",
-      "titulo": "Las preguntas que deja el caso Sandra Ramírez en la JEP: ¿Donde está? ¿Será condenada a 20 años? ¿Aún puede decir la verdad?",
-      "resumen": "La JEP la remitió a la UIA por negar crímenes de reclutamientos de menores de edad, pero la ley aun le permite obtener beneficios ¿De qué se trata?",
-      "url": "https://www.eltiempo.com/justicia/jep-colombia/las-preguntas-que-deja-el-caso-sandra-ramirez-en-la-jep-donde-esta-sera-condenada-a-20-anos-aun-puede-decir-la-verdad-3609784",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-16T16:19:28+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "jep"
+        "tortura"
       ]
     },
     {
@@ -551,38 +485,6 @@
       ],
       "palabras_clave": [
         "disidencias"
-      ]
-    },
-    {
-      "id": "f8fdbc1989ed",
-      "titulo": "¿Qué grupo armado estaría detrás del atentado en Inzá, Cauca, que dejó más de 50 heridos?",
-      "resumen": "Una antigua estructura de las disidencias opera con intensidad en la zona. Defensoría ha advertido sobre el control armado y las disputas en la zona.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/que-grupo-armado-estaria-detras-del-atentado-en-inza-cauca-que-dejo-mas-de-40-heridos-3609414",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-15T15:26:47+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "disidencias"
-      ]
-    },
-    {
-      "id": "6f52f457510a",
-      "titulo": "Identifican a soldado y su esposa que fueron asesinados en la masacre de Padilla, Cauca, que deja 14 muertos: ofrecen 100 millones por información",
-      "resumen": "El mayor general (r) Jorge Mora reveló las hipótesis que se manejan en el caso. Integrantes de una banda delincuencial estarían entre las víctimas.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/identifican-a-un-soldado-y-a-su-esposa-como-victimas-de-la-masacre-de-padilla-cauca-que-deja-14-muertos-ofrecen-100-millones-por-informacion-3609452",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-15T14:26:31+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "masacre"
       ]
     },
     {
