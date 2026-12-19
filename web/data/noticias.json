@@ -1,7 +1,7 @@
 {
-  "generado_en": "2026-12-18T16:26:07.288476+00:00",
-  "total_revisadas": 317,
-  "total_relevantes": 46,
+  "generado_en": "2026-12-19T15:32:27.863216+00:00",
+  "total_revisadas": 313,
+  "total_relevantes": 40,
   "noticias": [
     {
       "id": "2c5c9ad1dfeb",
@@ -11,28 +11,12 @@
       "fuente": "La Nación",
       "seccion": "El Mundo (Argentina)",
       "region": "internacional",
-      "fecha": "2026-12-18T16:26:04.932778+00:00",
+      "fecha": "2026-12-19T15:32:25.471793+00:00",
       "temas": [
         "Internacional"
       ],
       "palabras_clave": [
         "corte penal internacional"
-      ]
-    },
-    {
-      "id": "d87a97498b5b",
-      "titulo": "No cesa la violencia: ataque con drones explosivos del Eln deja seis militares muertos en Ábrego, Norte de Santander",
-      "resumen": "",
-      "url": "https://laopinion.co/judicial/no-cesa-la-violencia-ataque-con-drones-explosivos-del-eln-deja-seis-militares-muertos-en",
-      "fuente": "La Opinión",
-      "seccion": "Judicial",
-      "region": "nacional",
-      "fecha": "2026-12-18T16:26:03.472698+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "eln"
       ]
     },
     {
@@ -43,7 +27,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:03.472693+00:00",
+      "fecha": "2026-12-19T15:32:23.470628+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -59,7 +43,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:03.472664+00:00",
+      "fecha": "2026-12-19T15:32:23.470599+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -75,7 +59,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:03.472657+00:00",
+      "fecha": "2026-12-19T15:32:23.470593+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -84,46 +68,14 @@
       ]
     },
     {
-      "id": "fea170281797",
-      "titulo": "Déficit de 100.000 efectivos de Fuerza Pública empezó en Acuerdo de Paz con Farc, según Acore",
+      "id": "871875f24773",
+      "titulo": "'Uno tras otro', atentado con drones y ráfagas de fusil sacuden a Campo Dos, Tibú",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/deficit-100000-efectivos-fuerza-publica-causas-acuerdo-farc-paz-total-acore-LI44912393",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
+      "url": "https://laopinion.co/judicial/uno-tras-otro-atentado-con-drones-y-rafagas-de-fusil-sacuden-campo-dos-tibu",
+      "fuente": "La Opinión",
+      "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.987277+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "farc"
-      ]
-    },
-    {
-      "id": "6b2f07abf579",
-      "titulo": "La JEP destapa el entramado que permitió la expansión paramilitar en Ituango, Antioquia, entre 1996 y 1998",
-      "resumen": "",
-      "url": "https://elcolombiano.com/antioquia/jep-destapa-entramado-que-permitio-expansion-paramilitar-en-ituango-antioquia-JI44917824",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.987262+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "paramilitar"
-      ]
-    },
-    {
-      "id": "bc1a41dab734",
-      "titulo": "Envían a la cárcel a alias Crosty, quinto capturado por el atentado contra De la Espriella en Pasto",
-      "resumen": "",
-      "url": "https://elcolombiano.com/colombia/envian-a-la-carcel-a-alias-crosty-quinto-capturado-atentado-de-la-espriella-en-pasto-IL44923380",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.987246+00:00",
+      "fecha": "2026-12-19T15:32:23.470541+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -132,110 +84,14 @@
       ]
     },
     {
-      "id": "ae716a639680",
-      "titulo": "¿Dónde está Sandra Ramírez? JEP la busca en medio de denuncias por abusos sexuales en las Farc",
+      "id": "f650e48ff9d9",
+      "titulo": "Un muerto y varios heridos dejó atentado con explosivos contra el Ejército en Yumbo, Valle",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/sandra-ramirez-jep-no-sabe-donde-esta-la-busca-NM44951387",
+      "url": "https://elcolombiano.com/colombia/atentado-yumbo-muertos-heridos-valle-del-cauca-noticias-GO44971061",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.987197+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "farc"
-      ]
-    },
-    {
-      "id": "28d5beea0a12",
-      "titulo": "Él es alias Gabino, uno de los máximos jefes del ELN por quien el Gobierno ofrece 4.000 millones de recompensa",
-      "resumen": "",
-      "url": "https://elcolombiano.com/colombia/gobierno-abelardo-de-la-espriella-recompensa-alias-gabino-eln-NP44961048",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.987180+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "eln"
-      ]
-    },
-    {
-      "id": "60c14b41375f",
-      "titulo": "Ejército desmanteló fábrica clandestina de explosivos para drones del ELN y las disidencias de las Farc en Bolívar",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/ejercito-desmantelo-fabrica-clandestina-de-explosivos-para-drones-del-eln-y-las-disidencias-de-las-farc-en-bolivar/202653/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.815151+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "disidencias"
-      ]
-    },
-    {
-      "id": "02a3f8ffe35f",
-      "titulo": "La JEP ratifica orden de arresto contra la ministra de Minas, Nohemí Arboleda",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/la-jep-ratifica-orden-de-arresto-contra-la-ministra-de-minas-nohemi-arboleda/202621/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.815144+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "jep"
-      ]
-    },
-    {
-      "id": "94e3dce39728",
-      "titulo": "Pablo Catatumbo recibió ultimátum de la JEP para dar información sobre líderes indígenas desaparecidos en el Pacífico",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/pablo-catatumbo-recibio-ultimatum-de-la-jep-para-dar-informacion-sobre-lideres-indigenas-desaparecidos-en-el-pacifico/202641/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.815096+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "jep"
-      ]
-    },
-    {
-      "id": "481691dda525",
-      "titulo": "La JEP suspendió provisionalmente la orden de arresto contra la ministra de Minas, María Nohemí Arboleda",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/la-jep-suspendio-provisionalmente-la-orden-de-arresto-contra-la-ministra-de-minas-maria-nohemi-arboleda/202620/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.815030+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "jep"
-      ]
-    },
-    {
-      "id": "e1e5beb7f4c5",
-      "titulo": "Detonan explosivo contra local comercial en Gigante, Huila: esto se sabe del atentado",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/detonan-explosivo-contra-local-comercial-en-gigante-huila-esto-se-sabe-del-atentado/202633/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.815021+00:00",
+      "fecha": "2026-12-19T15:32:22.752186+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -244,14 +100,14 @@
       ]
     },
     {
-      "id": "f5f33e727362",
-      "titulo": "Detalles del golpe de $700.000 millones al Clan del Golfo que destacó la DEA y celebró De La Espriella",
+      "id": "5826f6ffb1e2",
+      "titulo": "Temor tras bombardeo en Valdivia: seis hombres del Clan del Golfo se entregaron en Cáceres y revelaron quiénes habrían escapado",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/detalles-del-golpe-de-700000-millones-al-clan-del-golfo-que-destaco-la-dea-y-celebro-de-la-espriella/202645/",
-      "fuente": "Semana",
-      "seccion": "Nación",
+      "url": "https://elcolombiano.com/antioquia/bombardeo-valdivia-clan-del-golfo-desmovilizados-caceres-armados-escaparon-BD45024423",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.815006+00:00",
+      "fecha": "2026-12-19T15:32:22.752141+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -260,35 +116,163 @@
       ]
     },
     {
-      "id": "a2f8c877463c",
-      "titulo": "Ejército Nacional sostiene fuertes combates con disidencias de las Farc en El Tambo, Cauca",
+      "id": "b6a5646651b2",
+      "titulo": "“Papá, jamás permitiría un intercambio”: Camila Pantoja, secuestrada por el ELN, envió nueva prueba de supervivencia",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/ejercito-nacional-sostiene-fuertes-combates-con-disidencias-de-las-farc-en-el-tambo-cauca/202607/",
-      "fuente": "Semana",
-      "seccion": "Nación",
+      "url": "https://elcolombiano.com/colombia/camila-pantoja-prueba-supervivencia-eln-secuestro-arauca-CH45061399",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.814970+00:00",
+      "fecha": "2026-12-19T15:32:22.752037+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "combates"
+        "eln"
       ]
     },
     {
-      "id": "404bdd00debe",
-      "titulo": "Se hundió en Senado el proyecto para limitar la JEP en 2028: oposición rompió quórum",
+      "id": "d1b1d3d0e2ec",
+      "titulo": "ELN advierte sobre atentados como el de El Tarra en plenas fiestas navideñas y pide no hacer celebraciones masivas",
       "resumen": "",
-      "url": "https://www.elespectador.com/politica/se-hundio-en-senado-el-proyecto-para-limitar-la-jep-en-2028-oposicion-rompio-quorum/",
-      "fuente": "El Espectador",
-      "seccion": "Colombia+20",
+      "url": "https://semana.com/nacion/cucuta/articulo/eln-advierte-sobre-atentados-como-el-del-tarra-en-plenas-fiestas-navidenas-y-pide-no-hacer-celebraciones-masivas/202650/",
+      "fuente": "Semana",
+      "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.468710+00:00",
+      "fecha": "2026-12-19T15:32:22.554398+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "eln"
+      ]
+    },
+    {
+      "id": "cbc49c80e9f4",
+      "titulo": "Disidencias de las Farc montaron retén ilegal en la vía Popayán-Pasto y quemaron tractomula tipo niñera",
+      "resumen": "",
+      "url": "https://semana.com/nacion/cali/articulo/disidencias-de-las-farc-montaron-reten-ilegal-en-la-via-popayan-pasto-y-quemaron-tractomula-tipo-ninera/202645/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-19T15:32:22.554391+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "fd4788878594",
+      "titulo": "La JEP entregó los dos murales pintados por el exjefe de las Farc, Pablo Catatumbo, para reparar a las víctimas en Nariño",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/la-jep-entrego-los-dos-murales-pintados-por-el-exjefe-de-las-farc-pablo-catatumbo-para-reparar-a-las-victimas-en-narino/202630/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-19T15:32:22.554375+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "farc"
+      ]
+    },
+    {
+      "id": "e378a1b1250c",
+      "titulo": "Sandra Ramírez, exsenadora del Partido Comunes, se presentó personalmente ante la JEP",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/sandra-ramirez-exsenadora-del-partido-comunes-se-presento-personalmente-ante-la-jep/202643/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-19T15:32:22.554314+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "jep"
+      ]
+    },
+    {
+      "id": "0605e492aa94",
+      "titulo": "Así encaró a Sandra Ramírez una víctima de reclutamiento y violación ante la JEP; hay dudas sobre el paradero de la exsenadora",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/asi-encaro-a-sandra-ramirez-una-victima-de-reclutamiento-y-violacion-ante-la-jep-hay-dudas-sobre-el-paradero-de-la-exsenadora/202653/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-19T15:32:22.554249+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "reclutamiento"
+      ]
+    },
+    {
+      "id": "537d501d5f0a",
+      "titulo": "En el Cauca cada 14 horas hay un atentado: criminales atacan a niños, jóvenes y adultos mayores; no les importa nada",
+      "resumen": "",
+      "url": "https://semana.com/nacion/cali/articulo/en-el-cauca-cada-14-horas-hay-un-atentado-criminales-atacan-a-ninos-jovenes-y-adultos-mayores-no-les-importa-nada/202645/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-19T15:32:22.554229+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "6c3ffb91d648",
+      "titulo": "Terrorismo en 3D: SEMANA conoció informes de cómo el ELN creó su propia “industria militar”",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/terrorismo-en-3d-semana-conocio-informes-de-como-el-eln-creo-su-propia-industria-militar/202619/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-19T15:32:22.554219+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "eln"
+      ]
+    },
+    {
+      "id": "e638d8296975",
+      "titulo": "Primicia: así participa el Comando Sur de EE. UU. en la investigación del atentado contra el presidente De la Espriella",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/primicia-asi-participa-el-comando-sur-de-ee-uu-en-la-investigacion-del-atentado-contra-el-presidente-de-la-espriella/202651/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-19T15:32:22.554211+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "9360c72ef792",
+      "titulo": "Abelardo De La Espriella ofrece millonaria recompensa por segundo al mando del Clan del Golfo",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/abelardo-de-la-espriella-ofrece-millonaria-recompensa-por-segundo-al-mando-del-clan-del-golfo/202639/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-19T15:32:22.554190+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "clan del golfo"
       ]
     },
     {
@@ -299,7 +283,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.468707+00:00",
+      "fecha": "2026-12-19T15:32:22.208109+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -315,7 +299,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.468692+00:00",
+      "fecha": "2026-12-19T15:32:22.208095+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -331,7 +315,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.468689+00:00",
+      "fecha": "2026-12-19T15:32:22.208092+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -347,7 +331,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.468683+00:00",
+      "fecha": "2026-12-19T15:32:22.208085+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -363,7 +347,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.468673+00:00",
+      "fecha": "2026-12-19T15:32:22.208079+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -379,7 +363,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.468627+00:00",
+      "fecha": "2026-12-19T15:32:22.208032+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -395,7 +379,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.468618+00:00",
+      "fecha": "2026-12-19T15:32:22.208025+00:00",
       "temas": [
         "DDHH"
       ],
@@ -411,7 +395,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-18T16:26:02.468614+00:00",
+      "fecha": "2026-12-19T15:32:22.208021+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -422,53 +406,52 @@
       ]
     },
     {
-      "id": "3d5ba47e0d30",
-      "titulo": "JEP suspende provisionalmente la orden de arresto contra ministra de Minas, María Noemí Arboleda, por incumplir orden de asistir a una audiencia",
-      "resumen": "La funcionaria había radicado un recurso de apelación después de que se conociera la decisión.",
-      "url": "https://www.eltiempo.com/justicia/jep-colombia/jep-suspende-la-orden-de-arresto-contra-a-la-ministra-de-minas-maria-noemi-arboleda-por-incumplir-la-orden-de-asistir-personalmente-a-una-audiencia-3610305",
+      "id": "ec3e21a5801b",
+      "titulo": "Sandra Ramírez se presentó ante la JEP tras ser requerida por el caso de reclutamiento de menores",
+      "resumen": "Magistratura ordenó visitas semanales a su residencia para verificar su ubicación y el cumplimiento de sus compromisos con la justicia transicional.",
+      "url": "https://www.eltiempo.com/justicia/jep-colombia/sandra-ramirez-se-presento-ante-la-jep-tras-ser-requerida-por-el-caso-de-reclutamiento-de-menores-3610553",
       "fuente": "El Tiempo",
       "seccion": "Justicia",
       "region": "nacional",
-      "fecha": "2026-12-18T15:54:47+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "jep"
-      ]
-    },
-    {
-      "id": "1da8c890fa0b",
-      "titulo": "‘Las tropas ingresaron irregularmente al territorio sagrado, realizaron ametrallamientos y bombardeos’: magistrado Raúl Sánchez tras imputación",
-      "resumen": "El magistrado Raúl Eduardo Sánchez explica la nueva imputación contra 22 militares por falsos positivos, violación y ataques a sitios indígenas.",
-      "url": "https://www.eltiempo.com/justicia/jep-colombia/las-tropas-ingresaron-irregularmente-al-territorio-sagrado-realizaron-ametrallamientos-y-bombardeos-magistrado-raul-sanchez-tras-imputacion-3610364",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-18T15:37:01+00:00",
-      "temas": [
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "falsos positivos"
-      ]
-    },
-    {
-      "id": "cf6adcb5a453",
-      "titulo": "JEP imputó a 22 exmilitares por crímenes de guerra y de lesa humanidad en el norte del Cauca y el Valle: hasta 151 víctimas",
-      "resumen": "La Jurisdicción imputó a los comparecientes por 58 hechos ilustrativos de asesinatos presentados como bajas en combate en el territorio.",
-      "url": "https://www.eltiempo.com/justicia/jep-colombia/jep-imputo-a-22-exmilitares-por-crimenes-de-guerra-y-de-lesa-humanidad-en-el-norte-del-cauca-y-el-valle-hasta-151-victimas-3610139",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-18T15:22:34+00:00",
+      "fecha": "2026-12-19T01:11:55+00:00",
       "temas": [
         "Conflicto armado",
         "DIH"
       ],
       "palabras_clave": [
-        "crimenes de guerra",
-        "jep"
+        "reclutamiento de menores"
+      ]
+    },
+    {
+      "id": "c6bb228ddc3e",
+      "titulo": "Hombres armados atravesaron camión y quemaron otro vehículo en la vía Panamericana: esto se sabe",
+      "resumen": "Las autoridades no descartan que detrás de este caso estén las disidencias de ‘Iván Mordisco’.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/hombres-armados-atravesaron-camion-y-quemaron-otro-vehiculo-en-la-via-panamericana-esto-se-sabe-3610498",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-19T01:04:27+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "c0f5fffe7813",
+      "titulo": "Capturan a alias Sombra y frustran atentado contra la Fuerza Pública en el Meta",
+      "resumen": "El detenido sería integrante de las disidencias de las Farc que están bajo el mando de alias Calarcá.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/capturan-a-alias-sombra-y-frustran-atentado-contra-la-fuerza-publica-en-el-meta-3610350",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-18T17:20:12+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
       ]
     },
     {
@@ -485,22 +468,6 @@
       ],
       "palabras_clave": [
         "grupos armados"
-      ]
-    },
-    {
-      "id": "c0f5fffe7813",
-      "titulo": "Capturan a alias Sombra y frustran atentado contra la Fuerza Pública en el Meta",
-      "resumen": "El detenido sería integrante de las disidencias de las Farc que están bajo el mando de alias Calarcá.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/capturan-a-alias-sombra-y-frustran-atentado-contra-la-fuerza-publica-en-el-meta-3610350",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-18T14:35:21+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "disidencias"
       ]
     },
     {
@@ -536,22 +503,6 @@
       ]
     },
     {
-      "id": "eeb4b2c2d4ab",
-      "titulo": "Procuraduría llama a reforzar la atención humanitaria de población migrante, con especial énfasis en menores de edad",
-      "resumen": "La entidad recalcó que los niños y niñas migrantes están expuestos a graves delitos como el reclutamiento forzado.",
-      "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/procuraduria-llama-a-reforzar-la-atencion-humanitaria-de-poblacion-migrante-con-especial-enfasis-en-menores-de-edad-3610301",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-18T12:58:56+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "reclutamiento forzado"
-      ]
-    },
-    {
       "id": "8e937a27117d",
       "titulo": "Los lujosos bienes de la red que habría lavado $326.000 millones del ‘clan del Golfo’: había una exgerente del DPS, ¿quién es?",
       "resumen": "Empresas fachada y bienes a nombre de terceros figuran entre los mecanismos identificados por las autoridades para ocultar dineros del narcotráfico.",
@@ -584,22 +535,6 @@
       ]
     },
     {
-      "id": "3a10f6684365",
-      "titulo": "Gaula Militares reporta 59 rescates y 766 capturas por secuestro y extorsión durante 2026",
-      "resumen": "Las operaciones contra la extorsión impidieron que más de $340 millones llegaran a manos de organizaciones criminales.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/gaula-militares-reporta-59-rescates-y-766-capturas-por-secuestro-y-extorsion-durante-3610147",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-17T19:46:05+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "secuestro"
-      ]
-    },
-    {
       "id": "584ff13113b4",
       "titulo": "La Corte Penal Internacional empuja la transición al ordenar la captura de dos militares clave para el chavismo",
       "resumen": "Alexander Granko e Iván Hernández Dala están señalados por crímenes de lesa humanidad en el marco de un plan de Estado para erradicar a la oposición venezolana Leer",
@@ -613,38 +548,6 @@
       ],
       "palabras_clave": [
         "corte penal internacional"
-      ]
-    },
-    {
-      "id": "516f708ed6c0",
-      "titulo": "Esto se sabe del ataque contra patrulla del Ejército que dejó un soldado muerto y tres militares heridos en Yumbo, Valle",
-      "resumen": "Las autoridades adelantan investigaciones para establecer las circunstancias del ataque e identificar a los responsables.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/esto-se-sabe-del-ataque-contra-patrulla-del-ejercito-que-dejo-un-soldado-muerto-y-tres-militares-heridos-en-yumbo-valle-3610086",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-17T16:42:42+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "soldado muerto"
-      ]
-    },
-    {
-      "id": "7577781bd947",
-      "titulo": "Detenidos cinco miembros del ejército japonés tras la muerte de un soldado en un entrenamiento privado",
-      "resumen": "La televisión pública NHK afirmó que el fallecido y un segundo participante  fueron sometidos a un \"entrenamiento de simulación de tortura\" durante varios días Leer",
-      "url": "https://www.elmundo.es/internacional/2026/12/17/6b238221fc6c83f3518b45ac.html",
-      "fuente": "El Mundo",
-      "seccion": "Internacional (España)",
-      "region": "internacional",
-      "fecha": "2026-12-17T07:11:10+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "tortura"
       ]
     },
     {
