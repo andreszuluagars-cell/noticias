@@ -1,22 +1,22 @@
 {
-  "generado_en": "2026-12-21T19:53:25.603363+00:00",
-  "total_revisadas": 315,
-  "total_relevantes": 37,
+  "generado_en": "2026-12-22T17:38:18.956385+00:00",
+  "total_revisadas": 285,
+  "total_relevantes": 39,
   "noticias": [
     {
-      "id": "ffaf4cf476bc",
-      "titulo": "Colombia: ataque armado deja ocho muertos y siete heridos en una zona rural de Quinchía",
+      "id": "f482f3693635",
+      "titulo": "Sheinbaum considera “violación de derechos humanos” muerte de mexicano custodiado por el ICE en Estados Unidos",
       "resumen": "",
-      "url": "https://elcomercio.pe/mundo/latinoamerica/colombia-ataque-armado-deja-ocho-muertos-y-siete-heridos-en-una-zona-rural-de-quinchia-risaralda-noticia/",
+      "url": "https://elcomercio.pe/mundo/mexico/claudia-sheinbaum-considera-violacion-de-derechos-humanos-muerte-de-mexicano-custodiado-por-el-ice-en-estados-unidos-ricardo-rojas-morales-mexico-ultimas-noticia/",
       "fuente": "El Comercio",
       "seccion": "Mundo (Perú)",
       "region": "internacional",
-      "fecha": "2026-12-21T19:53:23.872939+00:00",
+      "fecha": "2026-12-22T17:38:17.960829+00:00",
       "temas": [
         "Internacional"
       ],
       "palabras_clave": [
-        "ataque armado"
+        "derechos humanos"
       ]
     },
     {
@@ -27,7 +27,7 @@
       "fuente": "La Nación",
       "seccion": "El Mundo (Argentina)",
       "region": "internacional",
-      "fecha": "2026-12-21T19:53:23.580161+00:00",
+      "fecha": "2026-12-22T17:38:17.854016+00:00",
       "temas": [
         "Internacional"
       ],
@@ -36,19 +36,19 @@
       ]
     },
     {
-      "id": "871875f24773",
-      "titulo": "'Uno tras otro', atentado con drones y ráfagas de fusil sacuden a Campo Dos, Tibú",
+      "id": "be495edcbde2",
+      "titulo": "Reunión bilateral.Trump recibirá a Eisenkot en Florida, con Irán en el centro de una posible nueva ofensiva militar",
       "resumen": "",
-      "url": "https://laopinion.co/judicial/uno-tras-otro-atentado-con-drones-y-rafagas-de-fusil-sacuden-campo-dos-tibu",
-      "fuente": "La Opinión",
-      "seccion": "Judicial",
-      "region": "nacional",
-      "fecha": "2026-12-21T19:53:22.296613+00:00",
+      "url": "https://lanacion.com.ar/el-mundo/trump-recibira-a-eisenkot-en-florida-con-iran-en-el-centro-de-una-posible-nueva-ofensiva-militar-nid21122026/",
+      "fuente": "La Nación",
+      "seccion": "El Mundo (Argentina)",
+      "region": "internacional",
+      "fecha": "2026-12-22T17:38:17.853993+00:00",
       "temas": [
-        "Conflicto armado"
+        "Internacional"
       ],
       "palabras_clave": [
-        "atentado"
+        "ofensiva militar"
       ]
     },
     {
@@ -59,7 +59,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:22.296567+00:00",
+      "fecha": "2026-12-22T17:38:16.671272+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -75,7 +75,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.755279+00:00",
+      "fecha": "2026-12-22T17:38:16.405307+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -91,7 +91,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.755166+00:00",
+      "fecha": "2026-12-22T17:38:16.405197+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -107,7 +107,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.755135+00:00",
+      "fecha": "2026-12-22T17:38:16.405177+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -123,7 +123,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.755112+00:00",
+      "fecha": "2026-12-22T17:38:16.405156+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -139,7 +139,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.755054+00:00",
+      "fecha": "2026-12-22T17:38:16.405095+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -148,46 +148,30 @@
       ]
     },
     {
-      "id": "0a7accae549c",
-      "titulo": "Otro atentado con explosivos contra un comercio en Gigante, Huila: autoridades investigan",
+      "id": "c6461b432ae6",
+      "titulo": "Enfrentamiento armado entre el Ejército y las disidencias de las FARC en Silvia, Cauca",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/otro-atentado-con-explosivos-contra-un-comercio-en-gigante-huila-autoridades-investigan/202602/",
+      "url": "https://semana.com/nacion/articulo/enfrentamiento-armado-entre-el-ejercito-y-las-disidencias-de-las-farc-en-silvia-cauca/202632/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.638454+00:00",
+      "fecha": "2026-12-22T17:38:16.346974+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "atentado"
+        "enfrentamiento armado"
       ]
     },
     {
-      "id": "fea29dbfe039",
-      "titulo": "Un soldado muerto y otro herido tras ataque con explosivo a patrulla del Ejército en la vía Arauquita-Saravena, en Arauca",
+      "id": "a2075483c217",
+      "titulo": "Presidente Abelardo De La Espriella va por alias Pablito, uno de los principales cabecillas del ELN: ofrece millonaria recompensa",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/un-soldado-muerto-y-otro-herido-tras-ataque-con-explosivo-a-patrulla-del-ejercito-en-la-via-arauquita-saravena-en-arauca/202621/",
+      "url": "https://semana.com/nacion/articulo/presidente-abelardo-de-la-espriella-va-por-alias-pablito-uno-de-los-principales-cabecillas-del-eln-ofrece-millonaria-recompensa/202618/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.638438+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "soldado muerto"
-      ]
-    },
-    {
-      "id": "f7d0be2f2f22",
-      "titulo": "Presidente Abelardo De La Espriella destaca operación contra el ELN en Cesar: “Cada explosivo destruido es una amenaza menos”",
-      "resumen": "",
-      "url": "https://semana.com/nacion/valledupar/articulo/presidente-abelardo-de-la-espriella-destaca-operacion-contra-el-eln-en-cesarcada-explosivo-destruido-es-una-amenaza-menos/202650/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.638371+00:00",
+      "fecha": "2026-12-22T17:38:16.346951+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -196,37 +180,51 @@
       ]
     },
     {
-      "id": "604a4ffcdd2f",
-      "titulo": "Internet satelital, restaurantes y venta de licor: así funcionaba el emporio minero ilegal del Clan del Golfo en Antioquia",
+      "id": "3da92eb93b6d",
+      "titulo": "Ejército habría dado de baja a alias Óscar Barreto, máximo cabecilla del frente 57 de las disidencias: hay fuertes combates",
       "resumen": "",
-      "url": "https://semana.com/nacion/medellin/articulo/internet-satelital-restaurantes-y-venta-de-licor-asi-funcionaba-el-emporio-minero-ilegal-del-clan-del-golfo-en-antioquia/202609/",
+      "url": "https://semana.com/nacion/cali/articulo/ejercito-habria-dado-de-baja-a-alias-oscar-barreto-maximo-cabecilla-del-frente-57-de-las-disidencias-hay-fuertes-combates/202654/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.638363+00:00",
+      "fecha": "2026-12-22T17:38:16.346903+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "clan del golfo"
+        "combates"
       ]
     },
     {
-      "id": "b2818c17f4a9",
-      "titulo": "JEP imputa a 19 militares, un exalcalde y un civil por crímenes contra la población civil",
+      "id": "b23fd3b2eeae",
+      "titulo": "Duro golpe a las finanzas de disidencias de las Farc en Tolima: dos presuntos integrantes fueron capturados",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/jep-imputa-a-19-militares-un-exalcalde-y-a-un-civil-por-crimenes-contra-la-poblacion-civil/202616/",
+      "url": "https://semana.com/nacion/barranquilla/articulo/duro-golpe-a-las-finanzas-de-disidencias-de-las-farc-en-tolima-dos-presuntos-integrantes-fueron-capturados/202642/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.638237+00:00",
+      "fecha": "2026-12-22T17:38:16.346837+00:00",
       "temas": [
-        "Conflicto armado",
-        "DIH"
+        "Conflicto armado"
       ],
       "palabras_clave": [
-        "jep",
-        "poblacion civil"
+        "disidencias"
+      ]
+    },
+    {
+      "id": "5d7dc8719bdd",
+      "titulo": "Director de la UIA advirtió lo que vendría para la ex-Farc Sandra Ramírez: “Vamos a cumplir esos términos”",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/director-de-la-uia-advirtio-lo-que-vendria-para-la-ex-farc-sandra-ramirez-vamos-a-cumplir-esos-terminos/202623/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-22T17:38:16.346802+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "farc"
       ]
     },
     {
@@ -237,7 +235,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.282293+00:00",
+      "fecha": "2026-12-22T17:38:16.051239+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -253,7 +251,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.282275+00:00",
+      "fecha": "2026-12-22T17:38:16.051224+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -269,7 +267,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.282270+00:00",
+      "fecha": "2026-12-22T17:38:16.051220+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -285,7 +283,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.282262+00:00",
+      "fecha": "2026-12-22T17:38:16.051212+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -301,7 +299,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.282254+00:00",
+      "fecha": "2026-12-22T17:38:16.051205+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -317,7 +315,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.282199+00:00",
+      "fecha": "2026-12-22T17:38:16.051158+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -333,7 +331,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.282190+00:00",
+      "fecha": "2026-12-22T17:38:16.051150+00:00",
       "temas": [
         "DDHH"
       ],
@@ -349,7 +347,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-21T19:53:21.282185+00:00",
+      "fecha": "2026-12-22T17:38:16.051146+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -360,6 +358,152 @@
       ]
     },
     {
+      "id": "7a0b53057f0c",
+      "titulo": "Los drones de los grupos armados le disputan al Estado colombiano el dominio del aire",
+      "resumen": "Guerrillas y disidencias pasaron de dos ataques en 2023 a más de 400 este año con aparatos comerciales adaptados. Casi cuatro de cada diez víctimas son civiles, y la Fuerza Pública no tiene cómo detenerlos",
+      "url": "https://www.infobae.com/colombia/2026/12/21/los-drones-de-los-grupos-armados-le-quitaron-al-estado-colombiano-el-dominio-del-aire/",
+      "fuente": "Infobae",
+      "seccion": "Mundo (Argentina)",
+      "region": "internacional",
+      "fecha": "2026-12-22T17:28:17+00:00",
+      "temas": [
+        "Internacional"
+      ],
+      "palabras_clave": [
+        "grupos armados"
+      ]
+    },
+    {
+      "id": "11bf8c22c106",
+      "titulo": "Las estructuras criminales que delinquen en Guainía, escenario del bombardeo número 13 del Gobierno De La Espriella",
+      "resumen": "El departamento se convirtió en el noveno en donde se han realizado este tipo de operaciones contra los grupos armados ilegales.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/las-estructuras-criminales-que-delinquen-en-guainia-escenario-del-bombardeo-numero-13-del-gobierno-de-la-espriella-3611153",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-22T17:14:37+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "grupos armados"
+      ]
+    },
+    {
+      "id": "ae995fcd7b4f",
+      "titulo": "La cúpula del Eln en Cuba y Venezuela estaría buscando refugio en Nicaragua ante la presión de Estados Unidos",
+      "resumen": "Fuentes consultadas por EL TIEMPO en Colombia y Estados Unidos advierten sobre los movimientos de los cabecillas. Esto es lo que se sabe.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/la-cupula-del-eln-en-cuba-y-venezuela-estaria-buscando-refugio-en-nicaragua-ante-la-presion-de-estados-unidos-3611240",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-22T17:13:43+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "eln"
+      ]
+    },
+    {
+      "id": "e12f1eef5e48",
+      "titulo": "El caso de Sandra Ramírez por reclutamiento de menores aún no está en la Fiscalía de la JEP: qué falta para que avance",
+      "resumen": "La defensa de la ex-Farc aseguró que evalúa si presenta el recurso de reposición, cuyo plazo vence este miércoles.",
+      "url": "https://www.eltiempo.com/justicia/jep-colombia/el-caso-de-sandra-ramirez-por-reclutamiento-de-menores-aun-no-esta-en-la-fiscalia-de-la-jep-que-falta-para-que-avance-3611227",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-22T17:07:55+00:00",
+      "temas": [
+        "Conflicto armado",
+        "DIH"
+      ],
+      "palabras_clave": [
+        "farc",
+        "reclutamiento de menores"
+      ]
+    },
+    {
+      "id": "3d30321743aa",
+      "titulo": "La angustia de los colombianos becados por el Acuerdo de Paz en Cuba para convalidar sus títulos de medicina: 'Estamos en un vaivén'",
+      "resumen": "Denuncian trabas en el Ministerio de Educación. Cerca de 600 colombianos continúan su formación profesional en la isla y están próximos a graduarse.",
+      "url": "https://www.eltiempo.com/politica/proceso-de-paz/la-angustia-de-los-colombianos-becados-por-el-acuerdo-de-paz-en-cuba-para-convalidar-sus-titulos-de-medicina-estamos-en-un-vaiven-3611180",
+      "fuente": "El Tiempo",
+      "seccion": "Política / Proceso de paz",
+      "region": "nacional",
+      "fecha": "2026-12-22T15:43:07+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "acuerdo de paz"
+      ]
+    },
+    {
+      "id": "42a046712c65",
+      "titulo": "Masacre en Quinchía, Risaralda| las nuevas pistas que tiene la Policía del caso: ‘Sicarios llevaban cascos negros con linternas de mineros’",
+      "resumen": "EL TIEMPO conoció detalles de las investigaciones que apuntan a una posible disputa por el control del microtráfico en el corregimiento de Irra.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/masacre-en-quinchia-risaralda-las-nuevas-pistas-que-tiene-la-policia-del-caso-sicarios-llevaban-cascos-negros-con-linternas-de-mineros-3611181",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-22T15:04:15+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "masacre"
+      ]
+    },
+    {
+      "id": "8972751ae9cb",
+      "titulo": "UBPD y JEP recuperaron 176 cuerpos en cementerio de Valledupar: 43 serán sometidos a análisis forenses",
+      "resumen": "Los restos fueron encontrados en una fosa del cementerio Jardines del Ecce Homo.",
+      "url": "https://www.eltiempo.com/justicia/jep-colombia/ubpd-y-jep-recuperaron-176-cuerpos-en-cementerio-de-valledupar-43-seran-sometidos-a-analisis-forenses-3611128",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-22T14:08:31+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "jep"
+      ]
+    },
+    {
+      "id": "3275aba3d515",
+      "titulo": "Tres militares heridos tras ataque con drones cargados de explosivos en zona rural de Segovia, Antioquia",
+      "resumen": "Los soldado fueron trasladados a un centro asistencial en Medellín.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/tres-militares-heridos-tras-ataque-con-drones-cargados-de-explosivos-en-zona-rural-de-segovia-antioquia-3611127",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-22T11:14:03+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "explosivos"
+      ]
+    },
+    {
+      "id": "c73d78939641",
+      "titulo": "Video | Reportan fuerte enfrentamiento entre el Ejército y grupos armados en Silvia, Cauca: bus intermunicipal quedó atrapado en medio de los disparos",
+      "resumen": "El Consejo Regional Indígena del Cauca (CRIC) lamentó el fuego cruzado.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/reportan-fuerte-enfrentamiento-entre-la-fuerza-publica-y-grupos-armados-en-silvia-cauca-bus-intermunicipal-quedo-atrapado-en-medio-de-los-disparos-3611058",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-21T23:20:00+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "grupos armados"
+      ]
+    },
+    {
       "id": "7eb5f489b379",
       "titulo": "Presidente Abelardo De La Espriella anuncia el bombardeo 13 contra grupos armados: esta vez fue contra la 'Segunda Marquetalia'",
       "resumen": "El Gobierno ha lanzado estas operaciones en nueve departamentos en poco más de cuatro meses de haber llegado al poder.",
@@ -367,7 +511,7 @@
       "fuente": "El Tiempo",
       "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
-      "fecha": "2026-12-21T19:42:40+00:00",
+      "fecha": "2026-12-21T22:55:53+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -391,56 +535,6 @@
       "palabras_clave": [
         "eln",
         "poblacion civil"
-      ]
-    },
-    {
-      "id": "0c49f21dad15",
-      "titulo": "El poder de ‘Silvana Guerrero’, la cabecilla del Eln en el Catatumbo que vuelve a agudizar la crisis de orden público en esa región",
-      "resumen": "Su trayectoria en la guerrilla, el manejo de las rentas del narcotráfico y su ascenso dentro del Frente de Guerra Nororiental explican su poder.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/el-poder-de-silvana-guerrero-la-cabecilla-del-eln-en-el-catatumbo-que-vuelve-a-aguidizar-la-crisis-de-orden-publico-en-esa-region-3610860",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-21T14:20:20+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "eln"
-      ]
-    },
-    {
-      "id": "3c6a59acfdfa",
-      "titulo": "Ataque con explosivos en la vía Saravena-Arauca dejó un soldado muerto y dos militares heridos",
-      "resumen": "El hecho ocurrió en la madrugada de este lunes, cuando los uniformados realizaban labores de escolta en este corredor vial.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/ataque-con-explosivos-en-la-via-saravena-arauca-dejo-un-soldado-muerto-y-dos-militares-heridos-3610855",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-21T13:05:27+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "explosivos"
-      ]
-    },
-    {
-      "id": "71c90ddff714",
-      "titulo": "Defensoría del Pueblo alerta que en 2026 cada día fueron desplazadas, en promedio, 93 personas por grupos armados",
-      "resumen": "La entidad registró más de 31.200 personas desplazadas y cerca de 95.500 confinadas entre enero y noviembre de 2026.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/defensoria-del-pueblo-alerta-que-en-2026-cada-dia-fueron-desplazadas-en-promedio-93-personas-por-grupos-armados-3610843",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-21T12:49:17+00:00",
-      "temas": [
-        "Conflicto armado",
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "defensoria del pueblo",
-        "grupos armados"
       ]
     },
     {
@@ -473,54 +567,6 @@
       ],
       "palabras_clave": [
         "ayuda humanitaria"
-      ]
-    },
-    {
-      "id": "bd7fb0620b55",
-      "titulo": "‘Hay un cambio positivo en el liderazgo en seguridad, pero la estrategia está por verse’: María Victoria Llorente / Entrevista Reina",
-      "resumen": "La directora de la FIP habla de los posibles escenarios en 2027 y advierte que la ofensiva criminal cada vez afecta más de cerca a la población civil.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/hay-un-cambio-positivo-en-el-liderazgo-en-seguridad-pero-la-estrategia-esta-por-verse-maria-victoria-llorente-entrevista-reina-3610567",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-20T12:01:00+00:00",
-      "temas": [
-        "DIH"
-      ],
-      "palabras_clave": [
-        "poblacion civil"
-      ]
-    },
-    {
-      "id": "257ec63504bc",
-      "titulo": "Delcy Rodríguez excluye a María Corina Machado y a Edmundo González de la lista de mil indultados",
-      "resumen": "El listado publicado en la Gaceta Oficial incluye a fallecidos y a personas que desconocían que estaban siendo procesadas, mientras las organizaciones de derechos humanos denuncian que no todas las excarcelaciones garantizan la libertad plena Leer",
-      "url": "https://www.elmundo.es/internacional/2026/12/19/6b26a00ce85ece334b8b459e.html",
-      "fuente": "El Mundo",
-      "seccion": "Internacional (España)",
-      "region": "internacional",
-      "fecha": "2026-12-19T15:37:29+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "derechos humanos"
-      ]
-    },
-    {
-      "id": "c6bb228ddc3e",
-      "titulo": "Hombres armados atravesaron camión y quemaron otro vehículo en la vía Panamericana: esto se sabe",
-      "resumen": "Las autoridades no descartan que detrás de este caso estén las disidencias de ‘Iván Mordisco’.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/hombres-armados-atravesaron-camion-y-quemaron-otro-vehiculo-en-la-via-panamericana-esto-se-sabe-3610498",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-19T01:04:27+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "disidencias"
       ]
     },
     {
@@ -585,22 +631,6 @@
       ],
       "palabras_clave": [
         "farc"
-      ]
-    },
-    {
-      "id": "ae3698d3059f",
-      "titulo": "Defensoría del Pueblo pide a la Superintendencia de Sociedades explicar motivación de visita administrativa a La Silla Vacía",
-      "resumen": "La defensora del Pueblo, Iris Marín, se pronunció luego de que el medio de comunicación hizo pública esta situación.",
-      "url": "https://www.eltiempo.com/politica/partidos-politicos/defensoria-del-pueblo-pide-a-la-superintendencia-de-sociedades-explicar-motivacion-de-visita-administrativa-a-la-silla-vacia-3604203",
-      "fuente": "El Tiempo",
-      "seccion": "Política / Proceso de paz",
-      "region": "nacional",
-      "fecha": "2026-11-25T17:02:23+00:00",
-      "temas": [
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "defensoria del pueblo"
       ]
     }
   ]
