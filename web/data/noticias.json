@@ -1,22 +1,22 @@
 {
-  "generado_en": "2026-12-24T17:24:08.344125+00:00",
-  "total_revisadas": 311,
-  "total_relevantes": 40,
+  "generado_en": "2026-12-25T17:18:21.874901+00:00",
+  "total_revisadas": 320,
+  "total_relevantes": 36,
   "noticias": [
     {
-      "id": "f5dca0c11acd",
-      "titulo": "“Demencial”.Rusia lanza una mortal andanada de misiles contra Kiev que impactó la Cruz Roja horas antes de la tregua navideña",
+      "id": "748373341c7d",
+      "titulo": "Trump espera que ni Rusia ni Ucrania rompan el alto el fuego de Navidad",
       "resumen": "",
-      "url": "https://lanacion.com.ar/el-mundo/rusia-lanza-una-mortal-andanada-de-misiles-contra-kiev-horas-antes-del-comienzo-de-una-breve-tregua-nid23122026/",
-      "fuente": "La Nación",
-      "seccion": "El Mundo (Argentina)",
+      "url": "https://elcomercio.pe/mundo/eeuu/guerra-rusia-ucrania-donald-trump-espera-que-ni-moscu-ni-kiev-rompan-el-alto-el-fuego-de-navidad-vladimir-putin-volodymyr-zelensky-ultimas-noticia/",
+      "fuente": "El Comercio",
+      "seccion": "Mundo (Perú)",
       "region": "internacional",
-      "fecha": "2026-12-24T17:23:46.759203+00:00",
+      "fecha": "2026-12-25T17:18:19.675090+00:00",
       "temas": [
         "Internacional"
       ],
       "palabras_clave": [
-        "cruz roja"
+        "alto el fuego"
       ]
     },
     {
@@ -27,12 +27,28 @@
       "fuente": "La Nación",
       "seccion": "El Mundo (Argentina)",
       "region": "internacional",
-      "fecha": "2026-12-24T17:23:46.759100+00:00",
+      "fecha": "2026-12-25T17:18:19.299473+00:00",
       "temas": [
         "Internacional"
       ],
       "palabras_clave": [
         "alto el fuego"
+      ]
+    },
+    {
+      "id": "6627a8041cfe",
+      "titulo": "Máxima tensión en el Caribe.Trump fija un plazo para decidir si lanza un ataque militar contra Cuba",
+      "resumen": "",
+      "url": "https://lanacion.com.ar/estados-unidos/trump-fija-un-plazo-para-decidir-si-lanza-un-ataque-militar-contra-cuba-nid25122026/",
+      "fuente": "La Nación",
+      "seccion": "El Mundo (Argentina)",
+      "region": "internacional",
+      "fecha": "2026-12-25T17:18:19.299203+00:00",
+      "temas": [
+        "Internacional"
+      ],
+      "palabras_clave": [
+        "ataque militar"
       ]
     },
     {
@@ -43,28 +59,12 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2026-12-24T17:23:43.949900+00:00",
+      "fecha": "2026-12-25T17:18:16.776882+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "explosivos"
-      ]
-    },
-    {
-      "id": "beb4ae42f0d0",
-      "titulo": "Video | Bus con pasajeros quedó atrapado en medio de combates entre el Ejército y disidencias en el Cauca",
-      "resumen": "",
-      "url": "https://elcolombiano.com/colombia/bus-atrapado-combates-ejercito-disidencias-farc-cauca-FD45137727",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2026-12-24T17:23:43.235090+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "combates"
       ]
     },
     {
@@ -75,7 +75,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-24T17:23:43.234974+00:00",
+      "fecha": "2026-12-25T17:18:15.788319+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -91,7 +91,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-24T17:23:43.234893+00:00",
+      "fecha": "2026-12-25T17:18:15.788260+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -107,7 +107,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-24T17:23:43.234848+00:00",
+      "fecha": "2026-12-25T17:18:15.788229+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -123,7 +123,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-24T17:23:43.234798+00:00",
+      "fecha": "2026-12-25T17:18:15.788199+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -139,7 +139,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-24T17:23:43.234736+00:00",
+      "fecha": "2026-12-25T17:18:15.788169+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -148,99 +148,51 @@
       ]
     },
     {
-      "id": "76e776e25d3e",
-      "titulo": "Frustran atentado terrorista en Neiva: Policía destruyó de manera controlada tres artefactos explosivos",
+      "id": "4759f6832d8d",
+      "titulo": "Destruyen 11 unidades de minería ilegal en Antioquia: extraían 62 kilos de oro al mes para el Clan del Golfo",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/frustran-atentado-terrorista-en-neiva-policia-destruyo-de-manera-controlada-tres-artefactos-explosivos/202648/",
-      "fuente": "Semana",
-      "seccion": "Nación",
+      "url": "https://elcolombiano.com/antioquia/destruyeron-unidades-de-mineria-ilegal-en-el-rio-nechi-antioquia-LB45221381",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-24T17:23:42.819700+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "1e2dd7385344",
-      "titulo": "Nueva masacre en el Cauca: tres hombres reportados como secuestrados fueron asesinados",
-      "resumen": "",
-      "url": "https://semana.com/nacion/cali/articulo/nueva-masacre-en-el-cauca-tres-hombres-reportados-como-secuestrados-fueron-asesinados/202645/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-24T17:23:42.819671+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "masacre"
-      ]
-    },
-    {
-      "id": "eefbc525395f",
-      "titulo": "Abelardo De La Espriella reaccionó al atentado contra la presidenta de la SAE, Diana Bravo Vélez: “Se mete conmigo”",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/abelardo-de-la-espriella-reacciono-al-atentado-contra-la-presidenta-de-la-sae-diana-bravo-velez-se-mete-conmigo/202659/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-24T17:23:42.819656+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "017712bbafa0",
-      "titulo": "Se conocen nuevos detalles del atentado a disparos en contra de la presidenta de la SAE, Diana Bravo",
-      "resumen": "",
-      "url": "https://semana.com/nacion/bogota/articulo/se-conocen-nuevos-detalles-del-atentado-a-disparos-en-contra-de-la-presidenta-de-la-sae-diana-bravo/202648/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-24T17:23:42.819641+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "81ee56c0ba20",
-      "titulo": "Abelardo De La Espriella pone en la mira a Pablo Beltrán: anunció millonaria recompensa por el cabecilla del ELN",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/abelardo-de-la-espriella-pone-en-la-mira-a-pablo-beltran-anuncio-millonaria-recompensa-por-el-cabecilla-del-eln/202652/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-24T17:23:42.819554+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "eln"
-      ]
-    },
-    {
-      "id": "3c018c33e273",
-      "titulo": "Capturan a la pareja de alias Maduro en Antioquia: hallaron explosivos, armas y documentos del Clan del Golfo",
-      "resumen": "",
-      "url": "https://semana.com/nacion/medellin/articulo/capturan-a-la-pareja-de-alias-maduro-en-antioquia-hallaron-explosivos-armas-y-documentos-del-clan-del-golfo/202643/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-24T17:23:42.819360+00:00",
+      "fecha": "2026-12-25T17:18:15.788004+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "clan del golfo"
+      ]
+    },
+    {
+      "id": "11df5b8822d7",
+      "titulo": "Nuevo ataque con drones contra una vivienda en El Tarra dejó dos personas heridas, entre ellas un menor de edad",
+      "resumen": "",
+      "url": "https://semana.com/nacion/cucuta/articulo/nuevo-ataque-con-drones-contra-una-vivienda-en-el-tarra-dejo-dos-personas-heridas-entre-ellas-un-menor-de-edad/202621/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-25T17:18:15.479852+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "ataque con drones"
+      ]
+    },
+    {
+      "id": "094e7497b615",
+      "titulo": "Gobierno ofrece millonarias recompensas de hasta $ 4.000 millones por tres de los máximos jefes del ELN",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/gobierno-ofrece-millonarias-recompensas-de-hasta-4000-millones-por-tres-de-los-maximos-jefes-del-eln/202646/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-25T17:18:15.479704+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "eln"
       ]
     },
     {
@@ -251,7 +203,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-24T17:23:42.629521+00:00",
+      "fecha": "2026-12-25T17:18:15.063260+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -267,7 +219,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-24T17:23:42.629515+00:00",
+      "fecha": "2026-12-25T17:18:15.063256+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -283,7 +235,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-24T17:23:42.629505+00:00",
+      "fecha": "2026-12-25T17:18:15.063249+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -299,7 +251,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-24T17:23:42.629495+00:00",
+      "fecha": "2026-12-25T17:18:15.063241+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -315,7 +267,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-24T17:23:42.629398+00:00",
+      "fecha": "2026-12-25T17:18:15.063185+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -331,7 +283,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-24T17:23:42.629376+00:00",
+      "fecha": "2026-12-25T17:18:15.063171+00:00",
       "temas": [
         "DDHH"
       ],
@@ -347,7 +299,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-24T17:23:42.629369+00:00",
+      "fecha": "2026-12-25T17:18:15.063166+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -358,19 +310,51 @@
       ]
     },
     {
-      "id": "d2343ae51ac8",
-      "titulo": "CIDH exige a México esclarecer el asesinato de Vicente Landín, activista que denunció saqueo de arena en Baja California",
-      "resumen": "El cuerpo del activista fue hallado con impactos de bala dentro de su vehículo, en Tecate, Baja California",
-      "url": "https://www.infobae.com/mexico/2026/12/24/cidh-exige-a-mexico-esclarecer-el-asesinato-de-vicente-landin-activista-que-denuncio-saqueo-de-arena-en-baja-california/",
+      "id": "fd9de5f6d6de",
+      "titulo": "La tregua de Navidad resiste, pero ambos bandos reanudarán los combates tras la medianoche",
+      "resumen": "",
+      "url": "https://www.infobae.com/america/agencias/2026/12/25/la-tregua-de-navidad-resiste-pero-ambos-bandos-reanudaran-los-combates-tras-la-medianoche/",
       "fuente": "Infobae",
       "seccion": "Mundo (Argentina)",
       "region": "internacional",
-      "fecha": "2026-12-24T17:09:45+00:00",
+      "fecha": "2026-12-25T17:00:56+00:00",
       "temas": [
         "Internacional"
       ],
       "palabras_clave": [
-        "cidh"
+        "combates"
+      ]
+    },
+    {
+      "id": "5662436298b4",
+      "titulo": "Recompensas por la cúpula del Eln: lo que ofrece el Gobierno por la captura o muerte de Gabino, Pablito y Pablo Beltrán",
+      "resumen": "El Gobierno puso precio a tres de los nombres más históricos del comando central de esa guerrilla. Así va la ofensiva y esto se sabe de cada uno.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/recompensas-por-la-cupula-del-eln-lo-que-ofrece-el-gobierno-por-la-captura-o-muerte-de-gabino-pablito-y-pablo-beltran-3611869",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-25T12:25:13+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "eln"
+      ]
+    },
+    {
+      "id": "69ec371499dd",
+      "titulo": "Alias Chichón, señalado de abastecer de explosivos a minas ilegales de Boyacá, fue capturado",
+      "resumen": "Fue detenido en una vivienda en la que se almacenaban y manipulaban explosivos destinados a las labores de extracción minera ilegal.",
+      "url": "https://www.eltiempo.com/justicia/delitos/alias-chichon-senalado-de-abastecer-de-explosivos-a-minas-ilegales-de-boyaca-fue-capturado-3611795",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-24T17:26:49+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "explosivos"
       ]
     },
     {
@@ -470,22 +454,6 @@
       ]
     },
     {
-      "id": "48f0f24287a7",
-      "titulo": "Presidente Abelardo De La Espriella se pronunció sobre el ataque a disparos contra el esquema de Diana Bravo, directora de la SAE: 'Es inadmisible'",
-      "resumen": "El mandatario ordenó desplegar todas las capacidades del Estado para identificar, capturar y llevar ante la justicia a los responsables del atentado.",
-      "url": "https://www.eltiempo.com/justicia/delitos/presidente-abelardo-de-la-espriella-se-pronuncio-sobre-el-ataque-a-disparos-contra-el-esquema-de-diana-bravo-directora-de-la-sae-es-inadmisible-3611667",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-24T06:57:13+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
       "id": "4280a8dada35",
       "titulo": "Atacan con enjambre de drones el cantón militar de Tibú, en Norte de Santander",
       "resumen": "Ataque sería una represalia por los combates que se registran entre tropas del Ejército e integrantes del Eln.",
@@ -499,22 +467,6 @@
       ],
       "palabras_clave": [
         "combates"
-      ]
-    },
-    {
-      "id": "a7b8715386fe",
-      "titulo": "Ataques con drones, confinamientos y asesinatos de líderes sociales, los hechos de violencia que le preocupan a la CIDH en Colombia",
-      "resumen": "El organismo internacional advirtió sobre los niveles de impunidad y pidió al Estado dar respuesta integral.",
-      "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/ataques-con-drones-confinamientos-y-asesinatos-de-lideres-sociales-los-hechos-de-violencia-que-le-preocupan-a-la-cidh-en-colombia-3611589",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-23T22:09:40+00:00",
-      "temas": [
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "lideres sociales"
       ]
     },
     {
@@ -542,22 +494,6 @@
       "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
       "fecha": "2026-12-23T13:48:45+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "disidencias"
-      ]
-    },
-    {
-      "id": "57a7e8013c0d",
-      "titulo": "Presidente De La Espriella confirmó muerte de alias Óscar Barreto, máximo cabecilla de frente de las disidencias: fue dado de baja en Valle del Cauca",
-      "resumen": "El hombre era señalado por las autoridades de nueve homicidios, acciones terroristas, desplazamientos forzados y el secuestro de un estadounidense.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/presidente-abelardo-de-la-espriella-confirmo-la-muerte-de-alias-oscar-barreto-jefe-del-frente-57-de-la-segunda-marquetalia-en-el-valle-del-cauca-3611374",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-23T11:29:34+00:00",
       "temas": [
         "Conflicto armado"
       ],
