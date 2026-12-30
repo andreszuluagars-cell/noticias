@@ -1,81 +1,81 @@
 {
-  "generado_en": "2026-12-29T18:13:11.053432+00:00",
-  "total_revisadas": 315,
-  "total_relevantes": 31,
+  "generado_en": "2026-12-30T23:00:48.153668+00:00",
+  "total_revisadas": 304,
+  "total_relevantes": 36,
   "noticias": [
     {
-      "id": "e922b5687ab3",
-      "titulo": "Cuba entre la negociación y una nueva ofensiva militar de Estados Unidos: los escenarios que abre el ataque de Trump",
+      "id": "8f9c00fdc0ca",
+      "titulo": "Ecuador anuncia toque de queda nocturno en seis provincias por operativos contra el crimen",
       "resumen": "",
-      "url": "https://elcomercio.pe/mundo/centroamerica/estados-unidos-ataca-cuba-que-busca-trump-y-que-escenarios-se-abren-para-el-regimen-de-miguel-diaz-canel-noticia/",
+      "url": "https://elcomercio.pe/mundo/latinoamerica/ecuador-anuncia-toque-de-queda-nocturno-en-seis-provincias-por-operativos-contra-el-crimen-daniel-noboa-ultimas-noticia/",
       "fuente": "El Comercio",
       "seccion": "Mundo (Perú)",
       "region": "internacional",
-      "fecha": "2026-12-29T18:13:09.052658+00:00",
+      "fecha": "2026-12-30T23:00:46.186734+00:00",
       "temas": [
         "Internacional"
       ],
       "palabras_clave": [
-        "ofensiva militar"
+        "toque de queda"
       ]
     },
     {
-      "id": "5588fc258406",
-      "titulo": "“Nadie quiere que esto escale”.Un analista internacional explicó en detalle el ataque militar de Estados Unidos contra Cuba y si puede volver a ocurrir",
+      "id": "fecbb75283ae",
+      "titulo": "Paz y derechos humanos",
       "resumen": "",
-      "url": "https://lanacion.com.ar/el-mundo/un-analista-internacional-explico-en-detalle-el-ataque-militar-de-estados-unidos-contra-cuba-y-si-nid28122026/",
-      "fuente": "La Nación",
-      "seccion": "El Mundo (Argentina)",
-      "region": "internacional",
-      "fecha": "2026-12-29T18:13:08.783151+00:00",
+      "url": "https://elcolombiano.com/colombia/paz-y-derechos-humanos",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
+      "region": "nacional",
+      "fecha": "2026-12-30T23:00:02.563275+00:00",
       "temas": [
-        "Internacional"
+        "DDHH"
       ],
       "palabras_clave": [
-        "ataque militar"
+        "derechos humanos"
       ]
     },
     {
-      "id": "ff515af5f35f",
-      "titulo": "Reportan ataque con drones contra el cantón militar de Tibú",
+      "id": "c77b0500d629",
+      "titulo": "Henry Acosta: clave en paz con las Farc, pero olvidado por la historia",
       "resumen": "",
-      "url": "https://laopinion.co/judicial/reportan-ataque-con-drones-contra-el-canton-militar-de-tibu",
-      "fuente": "La Opinión",
-      "seccion": "Judicial",
+      "url": "https://elcolombiano.com/colombia/paz-y-derechos-humanos/henry-acosta-clave-paz-con-las-farc-pero-olvidado-historia-NK45293394",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-29T18:13:02.177488+00:00",
+      "fecha": "2026-12-30T23:00:02.563270+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "ataque con drones"
+        "farc"
       ]
     },
     {
-      "id": "4759f6832d8d",
-      "titulo": "Destruyen 11 unidades de minería ilegal en Antioquia: extraían 62 kilos de oro al mes para el Clan del Golfo",
+      "id": "889a9db1808d",
+      "titulo": "Sandra Ramírez sí irá a juicio por violencia sexual contra menores reclutadas por las Farc",
       "resumen": "",
-      "url": "https://elcolombiano.com/antioquia/destruyeron-unidades-de-mineria-ilegal-en-el-rio-nechi-antioquia-LB45221381",
+      "url": "https://elcolombiano.com/colombia/sandra-ramirez-juicio-abuso-sexual-menores-reclutadas-las-farc-jep-AD45312442",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.847537+00:00",
+      "fecha": "2026-12-30T23:00:02.563211+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "clan del golfo"
+        "farc"
       ]
     },
     {
-      "id": "08dfb1ba1f53",
-      "titulo": "Hasta $2.000 millones de recompensa por alias Silvana, poderosa cabecilla del ELN",
+      "id": "1a30be4df6eb",
+      "titulo": "“Esos bandidos buscan nueva guarida”: De La Espriella alerta que jefes del ELN huirían de Cuba a Nicaragua",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/silvana-cabecilla-eln-recompensa-2-000-millones-paradero-DF45266995",
+      "url": "https://elcolombiano.com/colombia/cabecillas-del-eln-huyen-de-cuba-a-nicaragua-alerta-abelardo-MA45325449",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.847479+00:00",
+      "fecha": "2026-12-30T23:00:02.563151+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -84,14 +84,14 @@
       ]
     },
     {
-      "id": "42e0f85f07ac",
-      "titulo": "De la Espriella ordenó bombardeo contra carretera ilegal de las disidencias en Naya, Cauca",
+      "id": "818bb652b2f7",
+      "titulo": "El dilema con la carretera ilegal de las disidencias que fue bombardeada en el Naya, Cauca",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/bombardeo-carretera-ilegal-disidencias-farc-naya-cauca-FL45283006",
+      "url": "https://elcolombiano.com/colombia/dilema-carretera-ejercito-bombardeo-en-el-naya-AA45324646",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.847419+00:00",
+      "fecha": "2026-12-30T23:00:02.563122+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -100,14 +100,78 @@
       ]
     },
     {
-      "id": "f1366fb97f9d",
-      "titulo": "Sube a $5.000 millones la recompensa por alias Silvana Guerrero, cabecilla del ELN",
+      "id": "3f67352e0894",
+      "titulo": "“En Colombia no van a silenciar a la prensa”: la advertencia del presidente tras atentado contra José Antonio Hurtado",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/5-000-millones-recompensa-alias-silvana-guerrero-cabecilla-eln-LL45283239",
+      "url": "https://elcolombiano.com/colombia/en-colombia-no-van-a-silenciar-a-la-prensa-la-advertencia-del-presidente-tras-atentado-contra-jose-antonio-hurtado-NB45330148",
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.847388+00:00",
+      "fecha": "2026-12-30T23:00:02.563063+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "0270cf0e2dd3",
+      "titulo": "Víctima de violencia sexual de las Farc denuncia amenazas contra testigos del caso de Sandra Ramírez en la JEP",
+      "resumen": "",
+      "url": "https://elcolombiano.com/colombia/caso-sandra-ramirez-victima-violencia-sexual-farc-denuncia-amenazas-contra-testigos-CB45334547",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
+      "region": "nacional",
+      "fecha": "2026-12-30T23:00:02.563032+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "farc"
+      ]
+    },
+    {
+      "id": "3d14be99a95c",
+      "titulo": "Seis cabecillas de las disidencias de Farc deberán responder por el magnicidio de Miguel Uribe",
+      "resumen": "",
+      "url": "https://elcolombiano.com/colombia/miguel-uribe-magnicidio-cabecillas-disidencias-farc-AG45349797",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
+      "region": "nacional",
+      "fecha": "2026-12-30T23:00:02.562957+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "f58d041c0d56",
+      "titulo": "Fuertes enfrentamientos entre usuarios de TransMilenio y manifestantes cerca de Portal Américas: “Dejen trabajar”",
+      "resumen": "",
+      "url": "https://semana.com/nacion/bogota/articulo/fuertes-enfrentamientos-entre-usuarios-de-transmilenio-y-manifestantes-cerca-de-portal-americas-dejen-trabajar/202626/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-30T23:00:02.152201+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "enfrentamientos"
+      ]
+    },
+    {
+      "id": "28bccdb07329",
+      "titulo": "“Voy a derrotarlos”: Abelardo De La Espriella se pronunció tras atentados del ELN que dejaron tres soldados muertos",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/voy-a-derrotarlos-abelardo-de-la-espriella-se-pronuncio-tras-atentados-del-eln-que-dejaron-3-soldados-muertos/202602/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-30T23:00:02.152094+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -116,83 +180,35 @@
       ]
     },
     {
-      "id": "46a99629279b",
-      "titulo": "Ejército encontró peligrosa trampa con explosivos en esta importante carretera de Colombia",
+      "id": "12fdb313f533",
+      "titulo": "MinDefensa reporta 228 integrantes de grupos armados abatidos en lo que va del Gobierno De La Espriella: este es el informe",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/ejercito-encontro-peligrosa-trampa-con-explosivos-en-esta-importante-carretera-de-colombia/202650/",
+      "url": "https://semana.com/nacion/articulo/mindefensa-reporto-228-bajas-de-integrantes-de-grupos-al-margen-de-la-ley-este-es-el-informe-completo/202614/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.760412+00:00",
+      "fecha": "2026-12-30T23:00:02.151990+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "explosivos"
+        "grupos armados"
       ]
     },
     {
-      "id": "458585c4c8a2",
-      "titulo": "Abelardo De la Espriella anunció duro golpe contra el ELN: mostró imágenes de lo que encontraron en el Chocó",
+      "id": "df666c5f77fe",
+      "titulo": "Revelan el más reciente parte médico del periodista José Antonio Hurtado, víctima de un atentado en Arauca",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/abelardo-de-la-espriella-anuncio-duro-golpe-contra-el-eln-mostro-imagenes-de-lo-que-encontraron-en-el-choco/202615/",
+      "url": "https://semana.com/nacion/bucaramanga/articulo/revelan-el-mas-reciente-parte-medico-del-periodista-jose-antonio-hurtado-victima-de-un-atentado-en-arauca/202612/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.760335+00:00",
+      "fecha": "2026-12-30T23:00:02.151978+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "eln"
-      ]
-    },
-    {
-      "id": "2e0317abbaf2",
-      "titulo": "El presidente De La Espriella reaccionó tras el ataque armado contra el periodista José Antonio Hurtado: entregó detalles",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/el-presidente-de-la-espriella-reacciono-tras-el-ataque-armado-contra-el-periodista-jose-antonio-hurtado-entrego-detalles/202637/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.760299+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "ataque armado"
-      ]
-    },
-    {
-      "id": "6ddd43d7d559",
-      "titulo": "Se enredó el proceso contra Sandra Ramírez en la JEP: frenan su llegada a la Fiscalía del tribunal de paz",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/se-enredo-el-proceso-contra-sandra-ramirez-en-la-jep-frenan-su-llegada-a-la-fiscalia-del-tribunal-de-paz/202632/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.760229+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "jep"
-      ]
-    },
-    {
-      "id": "b404f15a8021",
-      "titulo": "Defensoría del Pueblo se pronunció tras el asesinato del líder social Víctor Miguel Ángel Moreno: “Ante nuestros ojos”",
-      "resumen": "",
-      "url": "https://semana.com/nacion/articulo/defensoria-del-pueblo-se-pronuncio-tras-el-asesinato-del-lider-social-victor-miguel-angel-moreno-ante-nuestros-ojos/202611/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.760092+00:00",
-      "temas": [
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "lider social"
+        "atentado"
       ]
     },
     {
@@ -203,7 +219,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.495187+00:00",
+      "fecha": "2026-12-30T23:00:01.939272+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -219,7 +235,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.495182+00:00",
+      "fecha": "2026-12-30T23:00:01.939268+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -235,7 +251,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.495174+00:00",
+      "fecha": "2026-12-30T23:00:01.939258+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -251,7 +267,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.495166+00:00",
+      "fecha": "2026-12-30T23:00:01.939251+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -267,7 +283,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.495103+00:00",
+      "fecha": "2026-12-30T23:00:01.939198+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -283,7 +299,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.495088+00:00",
+      "fecha": "2026-12-30T23:00:01.939187+00:00",
       "temas": [
         "DDHH"
       ],
@@ -299,7 +315,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-29T18:13:01.495079+00:00",
+      "fecha": "2026-12-30T23:00:01.939178+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -310,19 +326,131 @@
       ]
     },
     {
-      "id": "f61d466a9034",
-      "titulo": "Así quedó al descubierto la red de fabricación de explosivos para drones del Eln en Chocó",
-      "resumen": "Según inteligencia militar, un señalado cabecilla habría sido designado para abastecer a tres estructuras del Frente de Guerra Occidental.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/asi-quedo-al-descubierto-la-red-de-fabricacion-de-explosivos-para-drones-del-eln-en-choco-3612551",
+      "id": "4f03ee1f1e28",
+      "titulo": "El nuevo mapa criminal de Colombia: alianzas, disputas y negocios de los grupos armados",
+      "resumen": "",
+      "url": "https://www.elespectador.com/judicial/el-nuevo-mapa-criminal-de-colombia-alianzas-disputas-y-negocios-de-los-grupos-armados/",
+      "fuente": "El Espectador",
+      "seccion": "Colombia+20",
+      "region": "nacional",
+      "fecha": "2026-12-30T23:00:01.939125+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "grupos armados"
+      ]
+    },
+    {
+      "id": "362cd336e7d9",
+      "titulo": "Defensoría lanza duro llamado al Gobierno por recortes a esquemas de protección a líderes sociales en medio de ola de violencia",
+      "resumen": "“Las decisiones de la política de protección a defensores, defensoras y líderes sociales están costando vidas”, aseguró la Defensoría.",
+      "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/defensoria-lanza-duro-llamado-al-gobierno-por-recortes-a-esquemas-de-proteccion-a-lideres-sociales-en-medio-de-ola-de-violencia-3612842",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-30T21:08:04+00:00",
+      "temas": [
+        "DDHH"
+      ],
+      "palabras_clave": [
+        "lideres sociales"
+      ]
+    },
+    {
+      "id": "9cf3c73d6b9d",
+      "titulo": "Universidad Externado abre investigación disciplinaria contra Ramiro Bejarano",
+      "resumen": "La Dirección de Talento Humano abrió el proceso contra el profesor tras una denuncia por presunta violencia de género.",
+      "url": "https://www.eltiempo.com/justicia/investigacion/universidad-externado-abre-investigacion-disciplinaria-contra-ramiro-bejarano-3612831",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-30T20:10:45+00:00",
+      "temas": [
+        "DDHH"
+      ],
+      "palabras_clave": [
+        "violencia de genero"
+      ]
+    },
+    {
+      "id": "39e57e584f12",
+      "titulo": "Las claves del caso de Sandra Ramírez y las maniobras judiciales para frenar sus procesos en la JEP",
+      "resumen": "La excompañera sentimental de ‘Tirofijo’ enfrenta la posibilidad de un juicio. ¿Qué se sabe de su paradero?",
+      "url": "https://www.eltiempo.com/justicia/jep-colombia/las-claves-del-caso-de-sandra-ramirez-y-las-maniobras-judiciales-para-frenar-sus-procesos-en-la-jep-3612797",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-30T17:37:10+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "jep"
+      ]
+    },
+    {
+      "id": "8f22e99cbc68",
+      "titulo": "Gobierno completa 15 bombardeos contra grupos armados en nueve departamentos: el último fue en Catatumbo contra el Eln",
+      "resumen": "El balance de las Fuerzas Militares registra 112 muertos en desarrollo de operaciones militares, 19 capturas y tres menores de edad recuperados.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/gobierno-completa-15-bombardeos-contra-grupos-armados-en-nueve-departamentos-el-ultimo-fue-en-catatumbo-contra-el-eln-3612760",
       "fuente": "El Tiempo",
       "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
-      "fecha": "2026-12-29T17:27:32+00:00",
+      "fecha": "2026-12-30T16:06:40+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "eln"
+      ]
+    },
+    {
+      "id": "baa75a3baf8e",
+      "titulo": "¿Qué hay detrás de la recompensa de $10.000 millones por ‘Iván Márquez’, la más alta anunciada en Colombia por un jefe guerrillero?",
+      "resumen": "Gobierno duplicó la cifra por el cabecilla de la ‘Segunda Marquetalia’, señalado de ser uno los presuntos determinadores del crimen de Miguel Uribe.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/que-hay-detras-de-la-recompensa-de-10-000-millones-por-ivan-marquez-la-mas-alta-anunciada-en-colombia-por-un-jefe-guerrillero-3612749",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-30T15:39:11+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "guerrillero"
+      ]
+    },
+    {
+      "id": "379cc971371d",
+      "titulo": "Así se encuentra la seguridad en las regiones de Colombia en la recta final del año",
+      "resumen": "Los ataques contra la Fuerza Pública y las operaciones militares contra las organizaciones armadas ilegales marcan el balance de orden público.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/asi-se-encuentra-la-seguridad-en-las-regiones-de-colombia-en-la-recta-final-del-ano-3612739",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-30T14:53:03+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "orden publico"
+      ]
+    },
+    {
+      "id": "7d5d61b11bbd",
+      "titulo": "Defensoría emitió alerta temprana por riesgo extremo para comunidades de tres municipios del Pacífico",
+      "resumen": "Según la entidad, la disputa entre el Eln y las disidencias de las Farc tiene en riesgo extremo a comunidades de Guapi, Timbiquí y López de Micay.",
+      "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/defensoria-emitio-alerta-temprana-por-riesgo-extremo-para-comunidades-de-tres-municipios-del-pacifico-3612737",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2026-12-30T14:51:04+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
       ]
     },
     {
@@ -333,7 +461,7 @@
       "fuente": "El Tiempo",
       "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
-      "fecha": "2026-12-29T16:47:45+00:00",
+      "fecha": "2026-12-29T23:21:42+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -342,14 +470,14 @@
       ]
     },
     {
-      "id": "c9f0e97e77c2",
-      "titulo": "Golpe al Eln en Chocó: destruyen complejo de fabricación de explosivos para drones",
-      "resumen": "El presidente De La Espriella informó que la infraestructura contaba con maquinaria, herramientas e insumos avaluados en más de $240.000 millones.",
-      "url": "https://www.eltiempo.com/justicia/delitos/golpe-al-eln-en-choco-destruyen-complejo-de-fabricacion-de-explosivos-para-drones-3612468",
+      "id": "f61d466a9034",
+      "titulo": "Así quedó al descubierto la red de fabricación de explosivos para drones del Eln en Chocó",
+      "resumen": "Según inteligencia militar, un señalado cabecilla habría sido designado para abastecer a tres estructuras del Frente de Guerra Occidental.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/asi-quedo-al-descubierto-la-red-de-fabricacion-de-explosivos-para-drones-del-eln-en-choco-3612551",
       "fuente": "El Tiempo",
-      "seccion": "Justicia",
+      "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
-      "fecha": "2026-12-29T13:41:35+00:00",
+      "fecha": "2026-12-29T23:11:44+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -371,54 +499,6 @@
       ],
       "palabras_clave": [
         "eln"
-      ]
-    },
-    {
-      "id": "d3631fb79d87",
-      "titulo": "El expediente detrás del bombardeo a la carretera de las disidencias de las Farc entre Cauca y Valle: CAR había ordenado su inhabilitación",
-      "resumen": "Desde 2024, las Fuerzas Militares denunciaron que la vía fue construida por las disidencias de ‘Mordisco’ y era un riesgo para la seguridad de Cali.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/el-expediente-detras-del-polemico-bombardeo-a-la-carretera-de-el-naya-cauca-se-habia-ordenado-su-inhabilitacion-3612248",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-28T23:50:15+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "disidencias"
-      ]
-    },
-    {
-      "id": "de7694cda9e4",
-      "titulo": "Incautan media tonelada de cocaína que pertenecería al Eln en Norte de Santander",
-      "resumen": "En una operación en el municipio de Santiago, las autoridades destruyeron un laboratorio e incautaron otros 414 galones del alcaloide en suspensión.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/incautan-media-tonelada-de-cocaina-que-perteneceria-al-eln-en-norte-de-santander-3612308",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-28T17:15:05+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "eln"
-      ]
-    },
-    {
-      "id": "332a169a3791",
-      "titulo": "Soldados israelíes matan a una niña de 11 años en Gaza cuando volvía de la escuela",
-      "resumen": "Otros dos palestinos, entre ellos un adolescente de 16 años, fallecieron este domingo en distintos ataques en la Franja, mientras continúan los bombardeos pese al alto el fuego Leer",
-      "url": "https://www.elmundo.es/internacional/2026/12/27/6b313ebf21efa081538b45a2.html",
-      "fuente": "El Mundo",
-      "seccion": "Internacional (España)",
-      "region": "internacional",
-      "fecha": "2026-12-27T16:37:24+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "alto el fuego"
       ]
     },
     {
