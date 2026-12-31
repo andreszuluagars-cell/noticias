@@ -1,22 +1,38 @@
 {
-  "generado_en": "2026-12-30T23:00:48.153668+00:00",
-  "total_revisadas": 304,
-  "total_relevantes": 36,
+  "generado_en": "2026-12-31T18:00:35.157080+00:00",
+  "total_revisadas": 292,
+  "total_relevantes": 41,
   "noticias": [
     {
-      "id": "8f9c00fdc0ca",
-      "titulo": "Ecuador anuncia toque de queda nocturno en seis provincias por operativos contra el crimen",
+      "id": "b2d93bfb1302",
+      "titulo": "Ejército halló depósito con explosivos del Eln en Santiago",
       "resumen": "",
-      "url": "https://elcomercio.pe/mundo/latinoamerica/ecuador-anuncia-toque-de-queda-nocturno-en-seis-provincias-por-operativos-contra-el-crimen-daniel-noboa-ultimas-noticia/",
-      "fuente": "El Comercio",
-      "seccion": "Mundo (Perú)",
-      "region": "internacional",
-      "fecha": "2026-12-30T23:00:46.186734+00:00",
+      "url": "https://laopinion.co/judicial/ejercito-hallo-deposito-con-explosivos-del-eln-en-santiago",
+      "fuente": "La Opinión",
+      "seccion": "Judicial",
+      "region": "nacional",
+      "fecha": "2026-12-31T18:00:32.495185+00:00",
       "temas": [
-        "Internacional"
+        "Conflicto armado"
       ],
       "palabras_clave": [
-        "toque de queda"
+        "eln"
+      ]
+    },
+    {
+      "id": "7090b8095d39",
+      "titulo": "Ataque con drones contra el Ejército en El Zulia dejó un soldado herido",
+      "resumen": "",
+      "url": "https://laopinion.co/judicial/ataque-con-drones-contra-el-ejercito-en-el-zulia-dejo-un-soldado-herido",
+      "fuente": "La Opinión",
+      "seccion": "Judicial",
+      "region": "nacional",
+      "fecha": "2026-12-31T18:00:32.495146+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "ataque con drones"
       ]
     },
     {
@@ -27,7 +43,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:02.563275+00:00",
+      "fecha": "2026-12-31T18:00:32.204088+00:00",
       "temas": [
         "DDHH"
       ],
@@ -43,7 +59,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:02.563270+00:00",
+      "fecha": "2026-12-31T18:00:32.204085+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -59,7 +75,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:02.563211+00:00",
+      "fecha": "2026-12-31T18:00:32.204045+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -75,7 +91,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:02.563151+00:00",
+      "fecha": "2026-12-31T18:00:32.204005+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -91,7 +107,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:02.563122+00:00",
+      "fecha": "2026-12-31T18:00:32.203987+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -107,7 +123,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:02.563063+00:00",
+      "fecha": "2026-12-31T18:00:32.203947+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -123,7 +139,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:02.563032+00:00",
+      "fecha": "2026-12-31T18:00:32.203925+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -139,7 +155,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:02.562957+00:00",
+      "fecha": "2026-12-31T18:00:32.203855+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -148,67 +164,99 @@
       ]
     },
     {
-      "id": "f58d041c0d56",
-      "titulo": "Fuertes enfrentamientos entre usuarios de TransMilenio y manifestantes cerca de Portal Américas: “Dejen trabajar”",
+      "id": "10dbeffa2d5b",
+      "titulo": "Atacan sede de la Fiscalía con explosivos en Villagarzón, Putumayo: esto es lo que se sabe",
       "resumen": "",
-      "url": "https://semana.com/nacion/bogota/articulo/fuertes-enfrentamientos-entre-usuarios-de-transmilenio-y-manifestantes-cerca-de-portal-americas-dejen-trabajar/202626/",
+      "url": "https://semana.com/nacion/articulo/atacan-sede-de-la-fiscalia-con-explosivos-en-villagarzon-putumayo-esto-es-lo-que-se-sabe/202646/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:02.152201+00:00",
+      "fecha": "2026-12-31T18:00:32.140526+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "enfrentamientos"
+        "explosivos"
       ]
     },
     {
-      "id": "28bccdb07329",
-      "titulo": "“Voy a derrotarlos”: Abelardo De La Espriella se pronunció tras atentados del ELN que dejaron tres soldados muertos",
+      "id": "3431f487206c",
+      "titulo": "El llamado al presidente por el menor herido en ataque con drones en el Catatumbo: “También tiene el derecho de vivir”",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/voy-a-derrotarlos-abelardo-de-la-espriella-se-pronuncio-tras-atentados-del-eln-que-dejaron-3-soldados-muertos/202602/",
+      "url": "https://semana.com/nacion/cucuta/articulo/el-llamado-al-presidente-por-el-menor-herido-en-ataque-con-drones-en-el-catatumbo-tambien-tiene-el-derecho-de-vivir/202638/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:02.152094+00:00",
+      "fecha": "2026-12-31T18:00:32.140512+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "eln"
+        "ataque con drones"
       ]
     },
     {
-      "id": "12fdb313f533",
-      "titulo": "MinDefensa reporta 228 integrantes de grupos armados abatidos en lo que va del Gobierno De La Espriella: este es el informe",
+      "id": "0b0980d41c3e",
+      "titulo": "Fiscalía condena atentado terrorista en Putumayo y ordena trasladar su despacho a Mocoa",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/mindefensa-reporto-228-bajas-de-integrantes-de-grupos-al-margen-de-la-ley-este-es-el-informe-completo/202614/",
+      "url": "https://semana.com/nacion/articulo/fiscalia-condena-atentado-terrorista-en-putumayo-y-ordena-trasladar-su-despacho-a-mocoa/202636/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:02.151990+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "grupos armados"
-      ]
-    },
-    {
-      "id": "df666c5f77fe",
-      "titulo": "Revelan el más reciente parte médico del periodista José Antonio Hurtado, víctima de un atentado en Arauca",
-      "resumen": "",
-      "url": "https://semana.com/nacion/bucaramanga/articulo/revelan-el-mas-reciente-parte-medico-del-periodista-jose-antonio-hurtado-victima-de-un-atentado-en-arauca/202612/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2026-12-30T23:00:02.151978+00:00",
+      "fecha": "2026-12-31T18:00:32.140453+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "atentado"
+      ]
+    },
+    {
+      "id": "13f8fe0d7461",
+      "titulo": "Disidencias hostigan al Ejército en Miranda, Cauca: reportan fuertes explosiones y ráfagas de fusil",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/disidencias-hostigan-al-ejercito-en-miranda-cauca-reportan-fuertes-explosiones-y-rafagas-de-fusil/202653/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-31T18:00:32.140411+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "f0bbd2a82216",
+      "titulo": "Pánico por amenaza de explosivos en la vía Bogotá-Girardot: hombre abandonó moto cerca del peaje",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/panico-por-amenaza-de-explosivos-en-la-via-bogota-girardot-hombre-abandono-moto-cerca-del-peaje/202621/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-31T18:00:32.140404+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "explosivos"
+      ]
+    },
+    {
+      "id": "f1898eef2529",
+      "titulo": "Reabren el paso en la vía Bogotá-Girardot tras amenaza de explosivos en peaje: “Se retoma la normalidad”",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/reabren-el-paso-en-la-via-bogota-girardot-tras-amenaza-de-explosivos-en-peaje-se-retoma-la-normalidad/202613/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2026-12-31T18:00:32.140381+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "explosivos"
       ]
     },
     {
@@ -219,7 +267,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:01.939272+00:00",
+      "fecha": "2026-12-31T18:00:31.350977+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -235,7 +283,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:01.939268+00:00",
+      "fecha": "2026-12-31T18:00:31.350975+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -251,7 +299,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:01.939258+00:00",
+      "fecha": "2026-12-31T18:00:31.350969+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -267,7 +315,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:01.939251+00:00",
+      "fecha": "2026-12-31T18:00:31.350963+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -283,7 +331,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:01.939198+00:00",
+      "fecha": "2026-12-31T18:00:31.350920+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -299,7 +347,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:01.939187+00:00",
+      "fecha": "2026-12-31T18:00:31.350912+00:00",
       "temas": [
         "DDHH"
       ],
@@ -315,7 +363,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:01.939178+00:00",
+      "fecha": "2026-12-31T18:00:31.350905+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -333,7 +381,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2026-12-30T23:00:01.939125+00:00",
+      "fecha": "2026-12-31T18:00:31.350847+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -342,51 +390,115 @@
       ]
     },
     {
-      "id": "362cd336e7d9",
-      "titulo": "Defensoría lanza duro llamado al Gobierno por recortes a esquemas de protección a líderes sociales en medio de ola de violencia",
-      "resumen": "“Las decisiones de la política de protección a defensores, defensoras y líderes sociales están costando vidas”, aseguró la Defensoría.",
-      "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/defensoria-lanza-duro-llamado-al-gobierno-por-recortes-a-esquemas-de-proteccion-a-lideres-sociales-en-medio-de-ola-de-violencia-3612842",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-30T21:08:04+00:00",
+      "id": "8ec4d25d5338",
+      "titulo": "Ejército israelí apoya a tres comandantes investigados por usar escudos humanos palestinos",
+      "resumen": "",
+      "url": "https://www.infobae.com/america/agencias/2026/12/31/ejercito-israeli-apoya-a-tres-comandantes-investigados-por-usar-escudos-humanos-palestinos/",
+      "fuente": "Infobae",
+      "seccion": "Mundo (Argentina)",
+      "region": "internacional",
+      "fecha": "2026-12-31T17:46:05+00:00",
       "temas": [
-        "DDHH"
+        "Internacional"
       ],
       "palabras_clave": [
-        "lideres sociales"
+        "escudos humanos"
       ]
     },
     {
-      "id": "9cf3c73d6b9d",
-      "titulo": "Universidad Externado abre investigación disciplinaria contra Ramiro Bejarano",
-      "resumen": "La Dirección de Talento Humano abrió el proceso contra el profesor tras una denuncia por presunta violencia de género.",
-      "url": "https://www.eltiempo.com/justicia/investigacion/universidad-externado-abre-investigacion-disciplinaria-contra-ramiro-bejarano-3612831",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-30T20:10:45+00:00",
+      "id": "bd1cb8c0646a",
+      "titulo": "Un dron ruso mata a un niño en Járkov y Ucrania denuncia 674 violaciones de la tregua",
+      "resumen": "\"No hay un alto el fuego total. Los rusos siguen violando la tregua en todos los sectores del frente. Hay bajas\" Leer",
+      "url": "https://www.elmundo.es/internacional/2026/12/31/6b366dfce85ececb738b4589.html",
+      "fuente": "El Mundo",
+      "seccion": "Internacional (España)",
+      "region": "internacional",
+      "fecha": "2026-12-31T17:25:10+00:00",
       "temas": [
-        "DDHH"
+        "Internacional"
       ],
       "palabras_clave": [
-        "violencia de genero"
+        "alto el fuego"
       ]
     },
     {
-      "id": "39e57e584f12",
-      "titulo": "Las claves del caso de Sandra Ramírez y las maniobras judiciales para frenar sus procesos en la JEP",
-      "resumen": "La excompañera sentimental de ‘Tirofijo’ enfrenta la posibilidad de un juicio. ¿Qué se sabe de su paradero?",
-      "url": "https://www.eltiempo.com/justicia/jep-colombia/las-claves-del-caso-de-sandra-ramirez-y-las-maniobras-judiciales-para-frenar-sus-procesos-en-la-jep-3612797",
+      "id": "99e7fc52a62f",
+      "titulo": "Israel investiga a tres oficiales por presunto uso de palestinos como escudos humanos en Gaza",
+      "resumen": "Según medios, militares israelíes obligaron a civiles gazatíes a inspeccionar túneles o edificios que podían haber sido minados por Hamás antes de que ellos mismos entraran, o incluso a manipular explosivos sin equipo ni formación Leer",
+      "url": "https://www.elmundo.es/internacional/2026/12/31/6b3667b921efa023508b459d.html",
+      "fuente": "El Mundo",
+      "seccion": "Internacional (España)",
+      "region": "internacional",
+      "fecha": "2026-12-31T14:41:40+00:00",
+      "temas": [
+        "Internacional"
+      ],
+      "palabras_clave": [
+        "escudos humanos"
+      ]
+    },
+    {
+      "id": "cc9d4b6dbf46",
+      "titulo": "Atentado contra la Fiscalía en Villagarzón, Putumayo, obliga al traslado de su despacho a Mocoa",
+      "resumen": "Ataque dejó daños materiales en la sede de la entidad en ese departamento. Una fiscal especializada contra la criminalidad asumirá la investigación.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/atentado-contra-la-fiscalia-en-villagarzon-putumayo-obliga-al-traslado-de-su-despacho-a-mocoa-3612967",
       "fuente": "El Tiempo",
-      "seccion": "Justicia",
+      "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
-      "fecha": "2026-12-30T17:37:10+00:00",
+      "fecha": "2026-12-31T14:00:56+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
-        "jep"
+        "atentado"
+      ]
+    },
+    {
+      "id": "283dad7e776e",
+      "titulo": "Nuevo atentado contra el Ejército en Norte de Santander deja un soldado herido",
+      "resumen": "El ataque se suma al registrado recientemente en Ocaña, atribuido al Eln, en el que fueron asesinados dos militares y varios más resultaron heridos.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/nuevo-atentado-contra-el-ejercito-en-norte-de-santander-deja-un-soldado-herido-3612951",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-31T13:17:30+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "eln"
+      ]
+    },
+    {
+      "id": "0e1bd74ee47f",
+      "titulo": "Ejército rechaza atentado terrorista en Ataco, Tolima, y mantiene operaciones en la zona",
+      "resumen": "La Quinta División informó que tropas de la Sexta Brigada adelantan operaciones para identificar y ubicar a los responsables del ataque.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/ejercito-rechaza-atentado-terrorista-en-ataco-tolima-y-mantiene-operaciones-en-la-zona-3612935",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-31T12:25:27+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "4d70cefaaf69",
+      "titulo": "Fuerzas Militares reportan 5.447 afectaciones a grupos armados en menos de cinco meses de gobierno",
+      "resumen": "El balance incluye 4.817 capturas, 226 muertes en operaciones militares, 15 ataques aéreos y la recuperación de 154 menores reclutados por armados.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/fuerzas-militares-reportan-5-447-afectaciones-a-grupos-armados-en-menos-de-cinco-meses-de-gobierno-3612933",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2026-12-31T12:03:51+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "grupos armados"
       ]
     },
     {
@@ -397,7 +509,7 @@
       "fuente": "El Tiempo",
       "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
-      "fecha": "2026-12-30T16:06:40+00:00",
+      "fecha": "2026-12-31T02:37:20+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -413,12 +525,28 @@
       "fuente": "El Tiempo",
       "seccion": "Justicia / Conflicto y narcotráfico",
       "region": "nacional",
-      "fecha": "2026-12-30T15:39:11+00:00",
+      "fecha": "2026-12-31T02:35:23+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "guerrillero"
+      ]
+    },
+    {
+      "id": "2cca3488a512",
+      "titulo": "Cómo Elon Musk se convirtió en una superpotencia unipersonal en la guerra de Ucrania",
+      "resumen": "El fundador de SpaceX, que domina el internet satelital, ha enfrentado amenazas de Rusia, desafiado al Pentágono y dejado a los líderes mundiales disputándose su favor Leer",
+      "url": "https://www.elmundo.es/internacional/2026/12/30/6b353d25fc6c83c8798b45b5.html",
+      "fuente": "El Mundo",
+      "seccion": "Internacional (España)",
+      "region": "internacional",
+      "fecha": "2026-12-31T01:20:52+00:00",
+      "temas": [
+        "Internacional"
+      ],
+      "palabras_clave": [
+        "guerra de ucrania"
       ]
     },
     {
@@ -438,67 +566,19 @@
       ]
     },
     {
-      "id": "7d5d61b11bbd",
-      "titulo": "Defensoría emitió alerta temprana por riesgo extremo para comunidades de tres municipios del Pacífico",
-      "resumen": "Según la entidad, la disputa entre el Eln y las disidencias de las Farc tiene en riesgo extremo a comunidades de Guapi, Timbiquí y López de Micay.",
-      "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/defensoria-emitio-alerta-temprana-por-riesgo-extremo-para-comunidades-de-tres-municipios-del-pacifico-3612737",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia",
-      "region": "nacional",
-      "fecha": "2026-12-30T14:51:04+00:00",
+      "id": "8080de300eeb",
+      "titulo": "Amnistía Internacional alerta de detenciones arbitrarias y hostigamiento a opositores en Cuba tras el ataque de EEUU",
+      "resumen": "La organización denunció que, según la información documentada por organizaciones locales a las que concede \"la máxima credibilidad\", en las últimas horas se han producido detenciones de opositores y defensores de derechos humanos Leer",
+      "url": "https://www.elmundo.es/internacional/2026/12/30/6b350766fdddff97348b459f.html",
+      "fuente": "El Mundo",
+      "seccion": "Internacional (España)",
+      "region": "internacional",
+      "fecha": "2026-12-30T13:31:17+00:00",
       "temas": [
-        "Conflicto armado"
+        "Internacional"
       ],
       "palabras_clave": [
-        "disidencias"
-      ]
-    },
-    {
-      "id": "57b5d5bbcc8a",
-      "titulo": "Este es el hombre señalado de ser el cerebro detrás del manejo de explosivos y drones de las disidencias de ‘Iván Mordisco’",
-      "resumen": "Informes de inteligencia revelan su papel en la coordinación de operaciones, el entrenamiento de combatientes en Cauca y Valle del Cauca.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/este-es-el-hombre-senalado-de-ser-el-cerebro-detras-del-manejo-de-explosivos-y-drones-de-las-disidencias-de-ivan-mordisco-3612532",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-29T23:21:42+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "disidencias"
-      ]
-    },
-    {
-      "id": "f61d466a9034",
-      "titulo": "Así quedó al descubierto la red de fabricación de explosivos para drones del Eln en Chocó",
-      "resumen": "Según inteligencia militar, un señalado cabecilla habría sido designado para abastecer a tres estructuras del Frente de Guerra Occidental.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/asi-quedo-al-descubierto-la-red-de-fabricacion-de-explosivos-para-drones-del-eln-en-choco-3612551",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-29T23:11:44+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "eln"
-      ]
-    },
-    {
-      "id": "031f35f94dfc",
-      "titulo": "Siguen activas las notificaciones rojas de Interpol contra la cúpula del Eln que estaría en Cuba",
-      "resumen": "El Gobierno exigió a La Habana su entrega en momentos en que la dirigencia del Eln estaría buscando trasladarse a Nicaragua.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/siguen-activas-las-notificaciones-rojas-de-interpol-contra-la-cupula-del-eln-que-estaria-en-cuba-3612461",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-29T13:27:27+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "eln"
+        "derechos humanos"
       ]
     },
     {
