@@ -1,40 +1,8 @@
 {
-  "generado_en": "2027-01-01T18:24:38.653637+00:00",
-  "total_revisadas": 291,
-  "total_relevantes": 44,
+  "generado_en": "2027-01-02T16:59:38.075519+00:00",
+  "total_revisadas": 306,
+  "total_relevantes": 48,
   "noticias": [
-    {
-      "id": "b3884374fa1d",
-      "titulo": "Noboa decreta el toque de queda nocturno anunciado para siete días de enero en Ecuador",
-      "resumen": "",
-      "url": "https://elcomercio.pe/mundo/latinoamerica/daniel-noboa-decreta-el-toque-de-queda-nocturno-anunciado-para-siete-dias-de-enero-en-ecuador-ultimas-noticia/",
-      "fuente": "El Comercio",
-      "seccion": "Mundo (Perú)",
-      "region": "internacional",
-      "fecha": "2027-01-01T18:24:36.785301+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "toque de queda"
-      ]
-    },
-    {
-      "id": "b2d93bfb1302",
-      "titulo": "Ejército halló depósito con explosivos del Eln en Santiago",
-      "resumen": "",
-      "url": "https://laopinion.co/judicial/ejercito-hallo-deposito-con-explosivos-del-eln-en-santiago",
-      "fuente": "La Opinión",
-      "seccion": "Judicial",
-      "region": "nacional",
-      "fecha": "2027-01-01T18:24:33.914703+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "eln"
-      ]
-    },
     {
       "id": "7090b8095d39",
       "titulo": "Ataque con drones contra el Ejército en El Zulia dejó un soldado herido",
@@ -43,7 +11,7 @@
       "fuente": "La Opinión",
       "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:33.914681+00:00",
+      "fecha": "2027-01-02T16:59:34.385965+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -52,83 +20,19 @@
       ]
     },
     {
-      "id": "3f67352e0894",
-      "titulo": "“En Colombia no van a silenciar a la prensa”: la advertencia del presidente tras atentado contra José Antonio Hurtado",
+      "id": "b102abb534fc",
+      "titulo": "Ejército destruyó tres explosivos que habría instalado el Eln en Sardinata",
       "resumen": "",
-      "url": "https://elcolombiano.com/colombia/en-colombia-no-van-a-silenciar-a-la-prensa-la-advertencia-del-presidente-tras-atentado-contra-jose-antonio-hurtado-NB45330148",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
+      "url": "https://laopinion.co/judicial/ejercito-destruyo-tres-explosivos-que-habria-instalado-el-eln-en-sardinata",
+      "fuente": "La Opinión",
+      "seccion": "Judicial",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:33.237812+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "atentado"
-      ]
-    },
-    {
-      "id": "0270cf0e2dd3",
-      "titulo": "Víctima de violencia sexual de las Farc denuncia amenazas contra testigos del caso de Sandra Ramírez en la JEP",
-      "resumen": "",
-      "url": "https://elcolombiano.com/colombia/caso-sandra-ramirez-victima-violencia-sexual-farc-denuncia-amenazas-contra-testigos-CB45334547",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2027-01-01T18:24:33.237793+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "farc"
-      ]
-    },
-    {
-      "id": "3d14be99a95c",
-      "titulo": "Seis cabecillas de las disidencias de Farc deberán responder por el magnicidio de Miguel Uribe",
-      "resumen": "",
-      "url": "https://elcolombiano.com/colombia/miguel-uribe-magnicidio-cabecillas-disidencias-farc-AG45349797",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2027-01-01T18:24:33.237752+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "disidencias"
-      ]
-    },
-    {
-      "id": "962c0576b031",
-      "titulo": "Dos soldados murieron en ataque del ELN con drones en Ocaña, Norte de Santander",
-      "resumen": "",
-      "url": "https://elcolombiano.com/colombia/soldados-muertos-ataque-eln-con-drones-ocana-norte-de-santander-DH45351002",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2027-01-01T18:24:33.237733+00:00",
+      "fecha": "2027-01-02T16:59:34.385928+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "eln"
-      ]
-    },
-    {
-      "id": "247e6d0bdc06",
-      "titulo": "Asesinaron en ataque con drones a un soldado y dejaron a dos heridos en Amalfi, Antioquia",
-      "resumen": "",
-      "url": "https://elcolombiano.com/antioquia/un-soldado-muerto-y-cuatro-mas-heridos-en-ataques-en-amalfi-y-angelopolis-antioquia-EH45351063",
-      "fuente": "El Colombiano",
-      "seccion": "Conflicto armado",
-      "region": "nacional",
-      "fecha": "2027-01-01T18:24:33.237712+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "ataque con drones"
       ]
     },
     {
@@ -139,7 +43,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:33.237693+00:00",
+      "fecha": "2027-01-02T16:59:33.990239+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -155,7 +59,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:33.237672+00:00",
+      "fecha": "2027-01-02T16:59:33.990181+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -171,7 +75,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:33.237651+00:00",
+      "fecha": "2027-01-02T16:59:33.990155+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -187,7 +91,7 @@
       "fuente": "El Colombiano",
       "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:33.237627+00:00",
+      "fecha": "2027-01-02T16:59:33.990127+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -196,30 +100,14 @@
       ]
     },
     {
-      "id": "db60ea4895f9",
-      "titulo": "Defensoría del Pueblo alerta sobre funcionarios del Estado en riesgo tras crimen de Pedro Antonio Ordóñez",
+      "id": "8b916e6bd7da",
+      "titulo": "Trágico comienzo de año en Colombia: atentado con explosivos contra batallón militar en Pamplona dejó dos muertos",
       "resumen": "",
-      "url": "https://semana.com/nacion/cali/articulo/defensoria-del-pueblo-alerta-sobre-funcionarios-del-estado-en-riesgo-tras-crimen-de-pedro-antonio-ordonez/202621/",
-      "fuente": "Semana",
-      "seccion": "Nación",
+      "url": "https://elcolombiano.com/colombia/atentado-explosivos-batallon-militar-pamplona-norte-de-santander-dos-muertos-cuatro-heridos-NL45392096",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:32.753850+00:00",
-      "temas": [
-        "DDHH"
-      ],
-      "palabras_clave": [
-        "defensoria del pueblo"
-      ]
-    },
-    {
-      "id": "bd763ee6cff7",
-      "titulo": "Primer atentado de 2027 en Colombia: atacan con explosivos batallón militar en Pamplona; el Ejército se pronunció",
-      "resumen": "",
-      "url": "https://semana.com/nacion/cucuta/articulo/primer-atentado-del-2027-atacan-batallon-del-ejercito-en-norte-de-santander-y-habria-una-persona-muerta/202743/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2027-01-01T18:24:32.753767+00:00",
+      "fecha": "2027-01-02T16:59:33.990077+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -228,30 +116,14 @@
       ]
     },
     {
-      "id": "3fff0a6b2c57",
-      "titulo": "Impactantes imágenes del ataque con explosivos a batallón militar en Norte de Santander: videos muestran cómo quedó todo",
+      "id": "1d4573a85d73",
+      "titulo": "“La intención de los bandidos era más grande”: alcalde de Pamplona reveló nuevos detalles del atentado con explosivos",
       "resumen": "",
-      "url": "https://semana.com/nacion/cucuta/articulo/impactantes-imagenes-del-ataque-con-explosivos-a-batallon-militar-en-norte-de-santander-videos-muestran-como-quedo-todo/202732/",
-      "fuente": "Semana",
-      "seccion": "Nación",
+      "url": "https://elcolombiano.com/colombia/alcalde-pamplona-habla-atentado-explosivos-mogollon-LL45395394",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:32.753744+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "explosivos"
-      ]
-    },
-    {
-      "id": "291d026c2852",
-      "titulo": "Abelardo De La Espriella entrega primer balance sobre cruel atentado en Pamplona: dos civiles fueron asesinados",
-      "resumen": "",
-      "url": "https://semana.com/nacion/cucuta/articulo/abelardo-de-la-espriella-entrega-primer-balance-sobre-cruel-atentado-en-pamplona-dos-civiles-fueron-asesinados/202706/",
-      "fuente": "Semana",
-      "seccion": "Nación",
-      "region": "nacional",
-      "fecha": "2027-01-01T18:24:32.753736+00:00",
+      "fecha": "2027-01-02T16:59:33.990051+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -260,19 +132,151 @@
       ]
     },
     {
-      "id": "6850eea53db6",
-      "titulo": "Abelardo De La Espriella anuncia primer golpe a disidencias de Iván Mordisco en 2027: confirma importante captura",
+      "id": "958d545a5a86",
+      "titulo": "Cayó en Guaviare alias Orejas, señalado responsable del atentado al peaje de Villanueva y explosivos en Casanare",
       "resumen": "",
-      "url": "https://semana.com/nacion/articulo/abelardo-de-la-espriella-anuncia-primer-golpe-a-disidencias-de-ivan-mordisco-en-el-2027-confirma-importante-captura/202732/",
+      "url": "https://elcolombiano.com/colombia/detenido-alias-orejas-guaviare-responsable-atentado-peaje-villanueva-explosivos-casanare-DL45397253",
+      "fuente": "El Colombiano",
+      "seccion": "Conflicto armado",
+      "region": "nacional",
+      "fecha": "2027-01-02T16:59:33.990024+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "7574e2f42f59",
+      "titulo": "Dos muertos y viviendas destruidas: Gobernación confirmó el saldo del atentado en Pamplona este 1 de enero",
+      "resumen": "",
+      "url": "https://semana.com/nacion/cucuta/articulo/dos-muertos-y-viviendas-destruidas-gobernacion-confirmo-el-saldo-del-atentado-en-pamplona-este-1-de-enero/202742/",
       "fuente": "Semana",
       "seccion": "Nación",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:32.753716+00:00",
+      "fecha": "2027-01-02T16:59:33.844162+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "34d736276586",
+      "titulo": "Defensoría del Pueblo rechaza atentado en Pamplona que dejó dos civiles muertos y exige respeto al DIH",
+      "resumen": "",
+      "url": "https://semana.com/nacion/cucuta/articulo/defensoria-del-pueblo-rechaza-atentado-en-pamplona-que-dejo-dos-civiles-muertos-y-exige-respeto-al-dih/202703/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2027-01-02T16:59:33.844132+00:00",
+      "temas": [
+        "Conflicto armado",
+        "DDHH",
+        "DIH"
+      ],
+      "palabras_clave": [
+        "atentado",
+        "defensoria del pueblo",
+        "dih"
+      ]
+    },
+    {
+      "id": "e8d85c050c4d",
+      "titulo": "Abelardo De La Espriella ofrece recompensa de $10.000 millones por alias Antonio García, máximo jefe del ELN",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/abelardo-de-la-espriella-ofrece-recompensa-de-10000-millones-por-alias-antonio-garcia-maximo-jefe-del-eln/202751/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2027-01-02T16:59:33.844017+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "eln"
+      ]
+    },
+    {
+      "id": "a44dd92341de",
+      "titulo": "Alcalde de Pamplona cuenta lo que vivió durante atentado y cómo salvó a su mamá de 84 años",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/alcalde-de-pamplona-cuenta-lo-que-vivio-durante-atentado-y-como-salvo-a-su-mama-de-84-anos/202706/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2027-01-02T16:59:33.843997+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "46aa8bf7efa1",
+      "titulo": "Golpe a las disidencias de Iván Mordisco: autoridades frustran carro bomba en Guaviare y hallan caleta con explosivos en Tolima",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/golpe-a-las-disidencias-de-ivan-mordisco-autoridades-frustran-carro-bomba-en-guaviare-y-hallan-caleta-con-explosivos-en-tolima/202705/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2027-01-02T16:59:33.843987+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "disidencias"
+      ]
+    },
+    {
+      "id": "ed5b2834ff41",
+      "titulo": "Identifican a las dos mujeres que murieron en el atentado contra batallón del Ejército en Pamplona",
+      "resumen": "",
+      "url": "https://semana.com/nacion/cucuta/articulo/identifican-a-las-dos-mujeres-que-murieron-en-el-atentado-contra-batallon-del-ejercito-en-pamplona/202709/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2027-01-02T16:59:33.843976+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "824366ffe9e9",
+      "titulo": "Ejército frustró un nuevo ataque terrorista este 2 de enero de las disidencias de Iván Mordisco, revela el presidente",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/ejercito-frustro-un-nuevo-ataque-terrorista-este-2-de-enero-de-las-disidencias-de-ivan-mordisco-revela-el-presidente/202710/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2027-01-02T16:59:33.843956+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "8d57cac023a6",
+      "titulo": "Alerta en Suárez, Cauca, por camión abandonado con presuntos explosivos en vía a La Salvajina",
+      "resumen": "",
+      "url": "https://semana.com/nacion/articulo/alerta-en-suarez-cauca-por-camion-abandonado-con-presuntos-explosivos-en-via-a-la-salvajina/202740/",
+      "fuente": "Semana",
+      "seccion": "Nación",
+      "region": "nacional",
+      "fecha": "2027-01-02T16:59:33.843915+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "explosivos"
       ]
     },
     {
@@ -283,7 +287,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:31.305384+00:00",
+      "fecha": "2027-01-02T16:59:33.531489+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -299,7 +303,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:31.305381+00:00",
+      "fecha": "2027-01-02T16:59:33.531485+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -315,7 +319,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:31.305375+00:00",
+      "fecha": "2027-01-02T16:59:33.531477+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -331,7 +335,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:31.305369+00:00",
+      "fecha": "2027-01-02T16:59:33.531470+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -347,7 +351,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:31.305321+00:00",
+      "fecha": "2027-01-02T16:59:33.531418+00:00",
       "temas": [
         "Conflicto armado"
       ],
@@ -363,7 +367,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:31.305314+00:00",
+      "fecha": "2027-01-02T16:59:33.531408+00:00",
       "temas": [
         "DDHH"
       ],
@@ -379,7 +383,7 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:31.305307+00:00",
+      "fecha": "2027-01-02T16:59:33.531399+00:00",
       "temas": [
         "Conflicto armado",
         "DDHH"
@@ -397,12 +401,156 @@
       "fuente": "El Espectador",
       "seccion": "Colombia+20",
       "region": "nacional",
-      "fecha": "2027-01-01T18:24:31.305269+00:00",
+      "fecha": "2027-01-02T16:59:33.531340+00:00",
       "temas": [
         "Conflicto armado"
       ],
       "palabras_clave": [
         "grupos armados"
+      ]
+    },
+    {
+      "id": "dbf8e465b4bd",
+      "titulo": "Matan a tres policías en Hidalgo y secuestran a otros tres más por captura de hombre que realizó disparos al aire",
+      "resumen": "En la madrugada en el municipio de Pisaflores ocurrió el ataque armado y la desaparición de los agentes de seguridad",
+      "url": "https://www.infobae.com/mexico/2027/01/02/matan-a-tres-policias-en-hidalgo-y-secuestran-a-otros-tres-mas-por-captura-de-hombre-que-realizo-disparos-al-aire/",
+      "fuente": "Infobae",
+      "seccion": "Mundo (Argentina)",
+      "region": "internacional",
+      "fecha": "2027-01-02T16:53:59+00:00",
+      "temas": [
+        "Internacional"
+      ],
+      "palabras_clave": [
+        "ataque armado"
+      ]
+    },
+    {
+      "id": "b2899b115f46",
+      "titulo": "Canadá pide un alto el fuego inmediato tras la reanudación de los ataques contra Irán",
+      "resumen": "",
+      "url": "https://www.infobae.com/america/agencias/2027/01/02/canada-pide-un-alto-el-fuego-inmediato-tras-la-reanudacion-de-los-ataques-contra-iran/",
+      "fuente": "Infobae",
+      "seccion": "Mundo (Argentina)",
+      "region": "internacional",
+      "fecha": "2027-01-02T16:45:18+00:00",
+      "temas": [
+        "Internacional"
+      ],
+      "palabras_clave": [
+        "alto el fuego"
+      ]
+    },
+    {
+      "id": "6efd6834e893",
+      "titulo": "Mamá de Carlos Emilio, joven desaparecido en Sinaloa, pide a Sheinbaum responder a la CIDH sobre avances en la investigación",
+      "resumen": "La CIDH envió al Estado mexicano una solicitud de medidas cautelares y le dio 10 días para contestar",
+      "url": "https://www.infobae.com/mexico/2027/01/02/mama-de-carlos-emilio-joven-desaparecido-en-sinaloa-pide-a-sheinbaum-responder-a-la-cidh-sobre-avances-en-la-investigacion/",
+      "fuente": "Infobae",
+      "seccion": "Mundo (Argentina)",
+      "region": "internacional",
+      "fecha": "2027-01-02T16:36:06+00:00",
+      "temas": [
+        "Internacional"
+      ],
+      "palabras_clave": [
+        "cidh"
+      ]
+    },
+    {
+      "id": "a18f1a97f332",
+      "titulo": "Laura Gélvez, la primera lideresa asesinada en Colombia en 2027: murió en atentado a Batallón en Pamplona",
+      "resumen": "Según el reporte de Indepaz, la mujer era integrante del Pacto Histórico y hacía parte del colectivo ‘Por Amor a Pamplona’.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/laura-gelvez-la-primera-lideresa-asesinada-en-colombia-en-2027-murio-en-atentado-a-batallon-en-pamplona-3613232",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2027-01-02T16:13:58+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "atentado"
+      ]
+    },
+    {
+      "id": "bfdfe1bf4ac2",
+      "titulo": "‘Antonio García’, el poderoso cabecilla del Eln por el que ofrecen millonaria recompensa: ¿Dónde está?",
+      "resumen": "Es el máximo comandante del Eln y uno de los hombres más buscados por el Gobierno. La recompensa por su paradero asciende a los $10.000 millones.",
+      "url": "https://www.eltiempo.com/justicia/investigacion/antonio-garcia-el-poderoso-cabecilla-del-eln-por-el-que-ofrecen-millonaria-recompensa-donde-esta-3613216",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2027-01-02T13:34:23+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "eln"
+      ]
+    },
+    {
+      "id": "b0a51f67b5ed",
+      "titulo": "Presidente Abelardo De La Espriella ofrece recompensa de $10.000 millones por alias Antonio García, máximo jefe del Eln",
+      "resumen": "El ofrecimiento busca obtener información que permita localizar al máximo cabecilla del Ejército de Liberación Nacional.",
+      "url": "https://www.eltiempo.com/justicia/delitos/presidente-abelardo-de-la-espriella-ofrece-recompensa-de-10-000-millones-por-alias-antonio-garcia-maximo-jefe-del-eln-3613212",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2027-01-02T13:15:39+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "eln"
+      ]
+    },
+    {
+      "id": "2d1296b3c33d",
+      "titulo": "Frustran presunto atentado con carro bomba en Guaviare: Gobierno apunta a disidencias de ‘Iván Mordisco’",
+      "resumen": "El presidente Abelardo De La Espriella señaló a alias ‘Pescado’ de haber ordenado la acción criminal.",
+      "url": "https://www.eltiempo.com/justicia/delitos/frustran-presunto-atentado-con-carro-bomba-en-guaviare-gobierno-apunta-a-disidencias-de-ivan-mordisco-3613214",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia",
+      "region": "nacional",
+      "fecha": "2027-01-02T13:09:35+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "disidencias"
+      ]
+    },
+    {
+      "id": "80c7e644907f",
+      "titulo": "Con bombardeo en La Guajira, operaciones aéreas del gobierno De La Espriella dejarían más de 140 muertos",
+      "resumen": "En menos de cinco meses, el Gobierno completa 16 bombardeos contra los grupos armados ilegales. El balance incluye 19 capturas.",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/con-bombardeo-en-la-guajira-operaciones-aereas-del-gobierno-de-la-espriella-dejarian-mas-de-140-muertos-3613143",
+      "fuente": "El Tiempo",
+      "seccion": "Justicia / Conflicto y narcotráfico",
+      "region": "nacional",
+      "fecha": "2027-01-02T11:42:48+00:00",
+      "temas": [
+        "Conflicto armado"
+      ],
+      "palabras_clave": [
+        "grupos armados"
+      ]
+    },
+    {
+      "id": "be125b38edad",
+      "titulo": "\"No ha cambiado nada\": el vacío tras la sentencia histórica contra Birmania por el genocidio rohinyá",
+      "resumen": "El fallo de la CIJ por el exterminio de 2017 en Rakáin es un reconocimiento crucial para las víctimas que, sin embargo, choca con la cruda realidad: la represión de la junta, los discursos de odio y la indiferencia de los rebeldes que controlan la región Leer",
+      "url": "https://www.elmundo.es/internacional/2027/01/02/6b350b53fc6c836c148b45ae.html",
+      "fuente": "El Mundo",
+      "seccion": "Internacional (España)",
+      "region": "internacional",
+      "fecha": "2027-01-01T23:03:49+00:00",
+      "temas": [
+        "Internacional"
+      ],
+      "palabras_clave": [
+        "genocidio"
       ]
     },
     {
@@ -421,22 +569,6 @@
       "palabras_clave": [
         "derecho internacional humanitario",
         "eln"
-      ]
-    },
-    {
-      "id": "06513651fe7f",
-      "titulo": "Piden a grupos armados colombianos respetar el DIH tras ataque en que murieron dos civiles",
-      "resumen": "",
-      "url": "https://www.infobae.com/america/agencias/2027/01/01/piden-a-grupos-armados-colombianos-respetar-el-dih-tras-ataque-en-que-murieron-dos-civiles/",
-      "fuente": "Infobae",
-      "seccion": "Mundo (Argentina)",
-      "region": "internacional",
-      "fecha": "2027-01-01T18:01:14+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "grupos armados"
       ]
     },
     {
@@ -565,70 +697,6 @@
       ],
       "palabras_clave": [
         "atentado"
-      ]
-    },
-    {
-      "id": "4d70cefaaf69",
-      "titulo": "Fuerzas Militares reportan 5.447 afectaciones a grupos armados en menos de cinco meses de gobierno",
-      "resumen": "El balance incluye 4.817 capturas, 226 muertes en operaciones militares, 15 ataques aéreos y la recuperación de 154 menores reclutados por armados.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/fuerzas-militares-reportan-5-447-afectaciones-a-grupos-armados-en-menos-de-cinco-meses-de-gobierno-3612933",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-31T12:03:51+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "grupos armados"
-      ]
-    },
-    {
-      "id": "8f22e99cbc68",
-      "titulo": "Gobierno completa 15 bombardeos contra grupos armados en nueve departamentos: el último fue en Catatumbo contra el Eln",
-      "resumen": "El balance de las Fuerzas Militares registra 112 muertos en desarrollo de operaciones militares, 19 capturas y tres menores de edad recuperados.",
-      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/gobierno-completa-15-bombardeos-contra-grupos-armados-en-nueve-departamentos-el-ultimo-fue-en-catatumbo-contra-el-eln-3612760",
-      "fuente": "El Tiempo",
-      "seccion": "Justicia / Conflicto y narcotráfico",
-      "region": "nacional",
-      "fecha": "2026-12-31T02:37:20+00:00",
-      "temas": [
-        "Conflicto armado"
-      ],
-      "palabras_clave": [
-        "eln"
-      ]
-    },
-    {
-      "id": "2cca3488a512",
-      "titulo": "Cómo Elon Musk se convirtió en una superpotencia unipersonal en la guerra de Ucrania",
-      "resumen": "El fundador de SpaceX, que domina el internet satelital, ha enfrentado amenazas de Rusia, desafiado al Pentágono y dejado a los líderes mundiales disputándose su favor Leer",
-      "url": "https://www.elmundo.es/internacional/2026/12/30/6b353d25fc6c83c8798b45b5.html",
-      "fuente": "El Mundo",
-      "seccion": "Internacional (España)",
-      "region": "internacional",
-      "fecha": "2026-12-31T01:20:52+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "guerra de ucrania"
-      ]
-    },
-    {
-      "id": "8080de300eeb",
-      "titulo": "Amnistía Internacional alerta de detenciones arbitrarias y hostigamiento a opositores en Cuba tras el ataque de EEUU",
-      "resumen": "La organización denunció que, según la información documentada por organizaciones locales a las que concede \"la máxima credibilidad\", en las últimas horas se han producido detenciones de opositores y defensores de derechos humanos Leer",
-      "url": "https://www.elmundo.es/internacional/2026/12/30/6b350766fdddff97348b459f.html",
-      "fuente": "El Mundo",
-      "seccion": "Internacional (España)",
-      "region": "internacional",
-      "fecha": "2026-12-30T13:31:17+00:00",
-      "temas": [
-        "Internacional"
-      ],
-      "palabras_clave": [
-        "derechos humanos"
       ]
     },
     {
